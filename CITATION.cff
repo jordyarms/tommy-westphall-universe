@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below, and keep the attribution in README.md (CC BY-SA 4.0)."
+type: dataset
+title: "Tommy Westphall universe crossover graph"
+version: "westphall-68f2673"
+date-released: "2026-12-27"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/jordyarms/tommy-westphall-universe"
+authors:
+  - name: "the assembler"
+references:
+  - type: website
+    title: "Tommy Westphall Universe wiki"
+    url: "https://tommywestphall.fandom.com"
+    authors:
+      - name: "Fandom contributors"
+    license: CC-BY-SA-3.0
+  - type: website
+    title: "The Tommy Westphall Universe master list"
+    url: "https://thetommywestphall.wordpress.com/the-master-list/"
+    authors:
+      - name: "Keith Gow"
+      - name: "Ash Crowe"
+  - type: database
+    title: "Wikidata"
+    url: "https://www.wikidata.org"
+    license: CC0-1.0
+  - type: database
+    title: "TVmaze"
+    url: "https://www.tvmaze.com"
+    license: CC-BY-SA-4.0

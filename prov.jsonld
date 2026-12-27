@@ -1,0 +1,1564 @@
+{
+ "@context": {
+  "prov": "http://www.w3.org/ns/prov#",
+  "xsd": "http://www.w3.org/2001/XMLSchema#",
+  "schema": "https://schema.org/",
+  "dct": "http://purl.org/dc/terms/",
+  "wp": "urn:westphall:westphall-68f2673:",
+  "sha256": "wp:sha256",
+  "rows": "wp:rows",
+  "commit": "wp:commit",
+  "digest": "wp:digest",
+  "prompt_sha256": "wp:promptSha256",
+  "results_sha256": "wp:resultsSha256",
+  "options": "wp:modelOptions",
+  "job": "wp:queueJob",
+  "command": "wp:command",
+  "state": "wp:state",
+  "recorded_in_commit": "wp:recordedInCommit",
+  "recorded_at": "wp:recordedAt",
+  "rows_made": "wp:rowsMade",
+  "note": "wp:note"
+ },
+ "@graph": [
+  {
+   "@id": "wp:agent/maintainer",
+   "@type": "prov:Person",
+   "schema:name": "the assembler",
+   "schema:roleName": "assembler",
+   "note": "assembled the dataset: directed the work and chose what to accept"
+  },
+  {
+   "@id": "wp:agent/scripts",
+   "@type": "prov:SoftwareAgent",
+   "schema:name": "the project's scripts (tools/*.py)",
+   "commit": "68f2673",
+   "prov:actedOnBehalfOf": {
+    "@id": "wp:agent/maintainer"
+   }
+  },
+  {
+   "@id": "wp:agent/qwen3-30b-a3b",
+   "@type": "prov:SoftwareAgent",
+   "schema:name": "qwen3:30b-a3b",
+   "schema:description": "qwen3moe 30.5B Q4_K_M, self-hosted Ollama on the project's workbench",
+   "digest": "ad815644918f0eaab341c12b67837cc6dd4562342cdaf118f83d5d554cb37226",
+   "prov:actedOnBehalfOf": {
+    "@id": "wp:agent/maintainer"
+   }
+  },
+  {
+   "@id": "wp:agent/qwen3-8b",
+   "@type": "prov:SoftwareAgent",
+   "schema:name": "qwen3:8b",
+   "schema:description": "qwen3 8.2B Q4_K_M, self-hosted Ollama on the project's workbench",
+   "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+   "prov:actedOnBehalfOf": {
+    "@id": "wp:agent/maintainer"
+   }
+  },
+  {
+   "@id": "wp:agent/claude-opus-5-5",
+   "@type": "prov:SoftwareAgent",
+   "schema:name": "Claude Opus 5.5 (claude-opus-5-5), Anthropic",
+   "note": "read doubtful claims against the source text; its readings are kept apart from people's reviews",
+   "prov:actedOnBehalfOf": {
+    "@id": "wp:agent/maintainer"
+   }
+  },
+  {
+   "@id": "wp:source/fandom-westphall",
+   "@type": "prov:Entity",
+   "dct:title": "Tommy Westphall Universe wiki (Fandom)",
+   "dct:creator": "Fandom contributors",
+   "dct:license": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "prov:atLocation": "https://tommywestphall.fandom.com",
+   "prov:generatedAtTime": {
+    "@value": "2026-12-19",
+    "@type": "xsd:dateTime"
+   }
+  },
+  {
+   "@id": "wp:source/gc-key-2016",
+   "@type": "prov:Entity",
+   "dct:title": "Gow and Crowe crossover grid key, 2016",
+   "dct:creator": "Keith Gow and Ash Crowe",
+   "dct:license": "All rights reserved",
+   "prov:atLocation": "https://thetommywestphall.wordpress.com/the-master-list/",
+   "prov:generatedAtTime": {
+    "@value": "2026-12-19",
+    "@type": "xsd:dateTime"
+   }
+  },
+  {
+   "@id": "wp:source/gc-list-2015",
+   "@type": "prov:Entity",
+   "dct:title": "Gow and Crowe show list, 2015",
+   "dct:creator": "Keith Gow and Ash Crowe",
+   "dct:license": "All rights reserved",
+   "prov:atLocation": "https://thetommywestphall.wordpress.com/the-master-list/",
+   "prov:generatedAtTime": {
+    "@value": "2026-12-19",
+    "@type": "xsd:dateTime"
+   }
+  },
+  {
+   "@id": "wp:source/gc-list-2016",
+   "@type": "prov:Entity",
+   "dct:title": "Gow and Crowe show list, 2016",
+   "dct:creator": "Keith Gow and Ash Crowe",
+   "dct:license": "All rights reserved",
+   "prov:atLocation": "https://thetommywestphall.wordpress.com/the-master-list/",
+   "prov:generatedAtTime": {
+    "@value": "2026-12-19",
+    "@type": "xsd:dateTime"
+   }
+  },
+  {
+   "@id": "wp:source/imdb",
+   "@type": "prov:Entity",
+   "dct:title": "IMDb",
+   "dct:creator": "IMDb.com, Inc.",
+   "dct:license": "https://developer.imdb.com/non-commercial-datasets/",
+   "prov:atLocation": "https://www.imdb.com"
+  },
+  {
+   "@id": "wp:source/tvmaze",
+   "@type": "prov:Entity",
+   "dct:title": "TVmaze",
+   "dct:creator": "TVmaze contributors",
+   "dct:license": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "prov:atLocation": "https://www.tvmaze.com"
+  },
+  {
+   "@id": "wp:source/wikidata",
+   "@type": "prov:Entity",
+   "dct:title": "Wikidata",
+   "dct:creator": "Wikidata contributors",
+   "dct:license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "prov:atLocation": "https://www.wikidata.org"
+  },
+  {
+   "@id": "wp:act/capture-fandom-westphall",
+   "@type": "prov:Activity",
+   "dct:description": "capture of Tommy Westphall Universe wiki: full page text",
+   "prov:startedAtTime": {
+    "@value": "2026-12-19T22:59:31+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "prov:endedAtTime": {
+    "@value": "2026-12-19T23:22:16+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "rows_made": 98,
+   "prov:used": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    }
+   ],
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/scripts"
+   },
+   "note": "each wiki page at a revision (claims.csv url gives it, with oldid); each Gow and Crowe file with its sha256 in the project's capture record. Captured copies are research copies and are not distributed."
+  },
+  {
+   "@id": "wp:act/capture-gow-crowe-wordpress",
+   "@type": "prov:Activity",
+   "dct:description": "capture of The Tommy Westphall Universe blog, with 2013-2016 lists, keys and grids",
+   "prov:startedAtTime": {
+    "@value": "2026-12-19T22:59:31+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "prov:endedAtTime": {
+    "@value": "2026-12-19T23:13:40+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "rows_made": 13,
+   "prov:used": [
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    }
+   ],
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/scripts"
+   },
+   "note": "each wiki page at a revision (claims.csv url gives it, with oldid); each Gow and Crowe file with its sha256 in the project's capture record. Captured copies are research copies and are not distributed."
+  },
+  {
+   "@id": "wp:act/claims-script",
+   "@type": "prov:Activity",
+   "dct:description": "claims taken from wiki page text by rule (a link to one work, a page about a thing, a link to a thing)",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/capture-fandom-westphall"
+    },
+    {
+     "@id": "wp:act/capture-gow-crowe-wordpress"
+    }
+   ],
+   "recorded_in_commit": "b228934",
+   "recorded_at": {
+    "@value": "2026-12-20T11:24:34-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "tools/extract_fandom.py",
+     "sha256": "6b8cc683c9f0ba6715066987b88f14cd7ec8a34ecdc4eba48f5036773c6828a8"
+    },
+    {
+     "path": "tools/extract_gow_crowe.py",
+     "sha256": "34d49e3c011ccb20eee388b0254d8c7b46fb227d0c041d762590f3c305c7ba98"
+    },
+    {
+     "path": "tools/export_claims.py",
+     "sha256": "d7ec676f0639c5a1c33bb3c210ee0d1fd1f08e34811ff2215d6b81bd513f7941"
+    },
+    {
+     "path": "extracted/fandom-westphall/claims.csv",
+     "sha256": "be68ce4546383853a9d986e80f17115e76f563e79f4c33e2b86deca87b709dc7"
+    }
+   ],
+   "rows_made": 8266
+  },
+  {
+   "@id": "wp:act/claims-fandom-qwen3-8b",
+   "@type": "prov:Activity",
+   "dct:description": "claims taken from wiki passages the rules could not settle, by qwen3:8b",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/qwen3-8b"
+    },
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/capture-fandom-westphall"
+    }
+   ],
+   "recorded_in_commit": "5d9fd50",
+   "recorded_at": {
+    "@value": "2026-12-24T22:51:28-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "prompt_sha256": "5ff3109753b22b676b057d273819adc3d64cbe987546b4a37b6ac1b51808e31e",
+   "options": {
+    "temperature": 0,
+    "seed": 1,
+    "num_ctx": 4096,
+    "num_predict": 2048
+   },
+   "results_sha256": "1fa2b72bb5a6585c6d1c2e01466783b6849b777e9379a3066d779310ec836a70",
+   "wp:files": [
+    {
+     "path": "tools/claims_job.py",
+     "sha256": "e60cbe0bc8cf95da0a0d1c5cfc6da7a00794e4a0d7c39b3089ce5b58cea8df45"
+    },
+    {
+     "path": "tools/export_claims.py",
+     "sha256": "d7ec676f0639c5a1c33bb3c210ee0d1fd1f08e34811ff2215d6b81bd513f7941"
+    }
+   ],
+   "rows_made": 2148,
+   "note": "run on 2026-12-20, before the queue: no job record"
+  },
+  {
+   "@id": "wp:act/claims-key-qwen3-8b",
+   "@type": "prov:Activity",
+   "dct:description": "claims taken from the Gow and Crowe 2016 key, by qwen3:8b",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/qwen3-8b"
+    },
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/capture-gow-crowe-wordpress"
+    }
+   ],
+   "recorded_in_commit": "5d9fd50",
+   "recorded_at": {
+    "@value": "2026-12-24T22:51:28-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "prompt_sha256": "fdb6975ac6c9b21776357d4814d2693db951be2950dbe58ac66ad43bd1f5f59f",
+   "options": {
+    "temperature": 0,
+    "seed": 1,
+    "num_ctx": 4096,
+    "num_predict": 2048
+   },
+   "results_sha256": "b1a87db08c3472df27b94cf8fad04131efa8d9be3bebb7f41ceccf1537330664",
+   "wp:files": [
+    {
+     "path": "tools/claims_job.py",
+     "sha256": "e60cbe0bc8cf95da0a0d1c5cfc6da7a00794e4a0d7c39b3089ce5b58cea8df45"
+    },
+    {
+     "path": "tools/export_claims.py",
+     "sha256": "d7ec676f0639c5a1c33bb3c210ee0d1fd1f08e34811ff2215d6b81bd513f7941"
+    }
+   ],
+   "rows_made": 495,
+   "note": "run on 2026-12-20, before the queue: no job record"
+  },
+  {
+   "@id": "wp:act/connectors-qwen3-30b-a3b",
+   "@type": "prov:Activity",
+   "dct:description": "what links the works in each claim (connectors, how they appear, lineage), read by qwen3:30b-a3b",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/qwen3-30b-a3b"
+    },
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/claims-script"
+    },
+    {
+     "@id": "wp:act/claims-fandom-qwen3-8b"
+    },
+    {
+     "@id": "wp:act/claims-key-qwen3-8b"
+    }
+   ],
+   "prov:startedAtTime": {
+    "@value": "2026-12-25T02:16:49+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "prov:endedAtTime": {
+    "@value": "2026-12-25T13:51:35+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "recorded_in_commit": "04832f9",
+   "recorded_at": {
+    "@value": "2026-12-26T19:36:59-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "prompt_sha256": "f0370ac9944086b7dd98c44cda8859f5fa379e3fa4f3a93fd21ffa093a06baa9",
+   "options": {
+    "temperature": 0,
+    "seed": 1,
+    "num_ctx": 4096,
+    "num_predict": 2048
+   },
+   "results_sha256": "c0e63e6ae1f140caf1e4695623c2f9840e72931c6b58e54d6c2ba8681ff1bc90",
+   "wp:files": [
+    {
+     "path": "tools/connectors_job.py",
+     "sha256": "f30966115508ff83ade6d82715f932444a78d58a1dc5d27539d672c16f9b2577"
+    },
+    {
+     "path": "tools/claims_job.py",
+     "sha256": "e60cbe0bc8cf95da0a0d1c5cfc6da7a00794e4a0d7c39b3089ce5b58cea8df45"
+    }
+   ],
+   "job": [
+    {
+     "@id": "wp:job/westphall-13",
+     "command": "python3 -I tools/connectors_job.py full --part key --model qwen3:30b-a3b",
+     "state": "success",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T02:16:49+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T03:24:04+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-14",
+     "command": "python3 -I tools/connectors_job.py full --part wiki --model qwen3:30b-a3b --limit 900",
+     "state": "cancelled",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T03:24:05+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T04:52:51+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-23",
+     "command": "python3 -I tools/merge_results.py ~/westphall/jobs/claims-connectors/results-qwen3-30b-a3b.jsonl jobs/claims-connectors/results-qwen3-30b-a3b.jsonl && python3 -I tools/connectors_job.py full --part wiki --model qwen3:30b-a3b --limit 40 --parallel 4",
+     "state": "cancelled",
+     "prov:startedAtTime": null,
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T03:52:28+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-24",
+     "command": "python3 -I tools/merge_results.py ~/westphall/jobs/claims-connectors/results-qwen3-30b-a3b.jsonl jobs/claims-connectors/results-qwen3-30b-a3b.jsonl && { python3 -I tools/connectors_job.py full --part wiki --model qwen3:30b-a3b --limit 40 --parallel 4; c=$?; [ $c -eq 75 ] && exit 0; exit $c; }",
+     "state": "success",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T05:32:21+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T05:35:56+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-25",
+     "command": "python3 -I tools/connectors_job.py full --part wiki --model qwen3:30b-a3b --limit 1400 --parallel 4",
+     "state": "success",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T05:36:36+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T09:59:56+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-26",
+     "command": "python3 -I tools/connectors_job.py full --part wiki --model qwen3:30b-a3b --parallel 4",
+     "state": "success",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T10:02:02+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T10:13:39+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-28",
+     "command": "python3 -I tools/connectors_job.py full --part wiki --model qwen3:30b-a3b --parallel 4",
+     "state": "cancelled",
+     "prov:startedAtTime": null,
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T13:14:59+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-29",
+     "command": "python3 -I tools/connectors_job.py full --part wiki --model qwen3:30b-a3b --parallel 4",
+     "state": "success",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T13:35:57+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T13:51:35+00:00",
+      "@type": "xsd:dateTime"
+     }
+    }
+   ],
+   "rows_made": 11810
+  },
+  {
+   "@id": "wp:act/connectors-script",
+   "@type": "prov:Activity",
+   "dct:description": "connectors and lineage read by rule (one connector named by a page or link; lineage wording)",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/claims-script"
+    },
+    {
+     "@id": "wp:act/claims-fandom-qwen3-8b"
+    },
+    {
+     "@id": "wp:act/claims-key-qwen3-8b"
+    }
+   ],
+   "recorded_in_commit": "04832f9",
+   "recorded_at": {
+    "@value": "2026-12-26T19:36:59-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "tools/connectors_job.py",
+     "sha256": "f30966115508ff83ade6d82715f932444a78d58a1dc5d27539d672c16f9b2577"
+    }
+   ],
+   "rows_made": 6362
+  },
+  {
+   "@id": "wp:act/reading-connectors",
+   "@type": "prov:Activity",
+   "dct:description": "doubtful claims read against the source text by Claude; these readings take precedence over the model. Works the wiki lists under an author (connections by authors) are appearances with mode author, kept for analysis and never a link. Lineage that Wikidata records but no source stated was read against the wiki: only pairs the wiki text itself states (a title the passage links may stand as an end) became lineage; the rest stay in wikidata-lineage-leads.csv",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/claims-script"
+    },
+    {
+     "@id": "wp:act/claims-fandom-qwen3-8b"
+    },
+    {
+     "@id": "wp:act/claims-key-qwen3-8b"
+    }
+   ],
+   "recorded_in_commit": "5c46a21",
+   "recorded_at": {
+    "@value": "2026-12-26T20:59:06-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "jobs/claims-connectors/reading.txt",
+     "sha256": "b3ffa99f504f57997343d387b07d31ff711a1dde61f579f30bdf26d8111c4e01"
+    },
+    {
+     "path": "jobs/claims-connectors/kinds.txt",
+     "sha256": "001af7d9c2def85800c9e8e580d0ad9f1adf21e933f16a3f986af4587651e867"
+    }
+   ],
+   "rows_made": 1271
+  },
+  {
+   "@id": "wp:act/roles-qwen3-30b-a3b",
+   "@type": "prov:Activity",
+   "dct:description": "each character connector's role kind (fictional, historical, legendary, generic, self, not a role), by qwen3:30b-a3b",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/qwen3-30b-a3b"
+    },
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/connectors-qwen3-30b-a3b"
+    }
+   ],
+   "prov:startedAtTime": {
+    "@value": "2026-12-25T15:06:12+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "prov:endedAtTime": {
+    "@value": "2026-12-25T16:17:08+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "recorded_in_commit": "61f112d",
+   "recorded_at": {
+    "@value": "2026-12-25T11:20:02-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "prompt_sha256": "b0809d0aeca929bcd7f4137b0c55b57bd6c6b30a8358274ec03fe8944f7b0f7c",
+   "options": {
+    "temperature": 0,
+    "seed": 1,
+    "num_ctx": 4096,
+    "num_predict": 2048
+   },
+   "results_sha256": "39e5f46be1ad4d7d1b1181159514e33ad7b64dfdbdd55047c101a2581a1b90ef",
+   "wp:files": [
+    {
+     "path": "tools/roles_job.py",
+     "sha256": "36a6ca863070803ebed09a36a7a9321397eca2b607e8f3ef7f247a8ad47c5218"
+    }
+   ],
+   "job": [
+    {
+     "@id": "wp:job/westphall-31",
+     "command": "python3 -I tools/roles_job.py full --model qwen3:30b-a3b --limit 40 --parallel 4",
+     "state": "failed",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T15:06:12+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T15:07:40+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-32",
+     "command": "python3 -I tools/roles_job.py full --model qwen3:30b-a3b --limit 40 --parallel 4",
+     "state": "failed",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T15:08:55+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T15:10:09+00:00",
+      "@type": "xsd:dateTime"
+     }
+    },
+    {
+     "@id": "wp:job/westphall-33",
+     "command": "python3 -I tools/roles_job.py full --model qwen3:30b-a3b --parallel 4",
+     "state": "success",
+     "prov:startedAtTime": {
+      "@value": "2026-12-25T15:19:42+00:00",
+      "@type": "xsd:dateTime"
+     },
+     "prov:endedAtTime": {
+      "@value": "2026-12-25T16:17:08+00:00",
+      "@type": "xsd:dateTime"
+     }
+    }
+   ],
+   "rows_made": 1890
+  },
+  {
+   "@id": "wp:act/reading-roles",
+   "@type": "prov:Activity",
+   "dct:description": "role kinds the model doubted, read by Claude",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/roles-qwen3-30b-a3b"
+    }
+   ],
+   "recorded_in_commit": "1cabdd5",
+   "recorded_at": {
+    "@value": "2026-12-26T19:53:01-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "jobs/claims-roles/reading.txt",
+     "sha256": "21f0e41a12cf9ff7945ed91c640a4ed180dccf02d8744e7f0aed475ffff88c1b"
+    },
+    {
+     "path": "jobs/connectors/roles.txt",
+     "sha256": "a32cb76d69b5ffac83f17d6d2980aa1988fdbbba1122afdcb49b46b1da6e7d77"
+    }
+   ],
+   "rows_made": 183
+  },
+  {
+   "@id": "wp:act/reading-works",
+   "@type": "prov:Activity",
+   "dct:description": "names read as standing for another work (a ship or station named for its series)",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/claims-script"
+    },
+    {
+     "@id": "wp:act/claims-fandom-qwen3-8b"
+    },
+    {
+     "@id": "wp:act/claims-key-qwen3-8b"
+    }
+   ],
+   "recorded_in_commit": "3289cd7",
+   "recorded_at": {
+    "@value": "2026-12-26T21:07:34-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "jobs/works/reading.txt",
+     "sha256": "f73ce0542e600c8918ebbf397f760ee25635e9386847db7adf1c9d60e7b659df"
+    }
+   ]
+  },
+  {
+   "@id": "wp:act/wikidata-match",
+   "@type": "prov:Activity",
+   "dct:description": "works matched to Wikidata items by title, type and year; external ids (IMDb, TMDB, TVmaze, EIDR) from the items",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "recorded_in_commit": "1640acf",
+   "recorded_at": {
+    "@value": "2026-12-26T16:19:54-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "tools/reconcile_works.py",
+     "sha256": "ef2a5ce11e20768fb821d885fbd192c32af2c6b2c3248636ffb64d8459a2c18b"
+    },
+    {
+     "path": "extracted/wikidata/matches.csv",
+     "sha256": "17e10975326c2b238fbd76278470a35e1640e5ec24f561e164f2db2e6bd23346"
+    },
+    {
+     "path": "extracted/wikidata/items.jsonl",
+     "sha256": "d703cbc39748133a994379c38dae8154ccba0777e487640af030ca988ddbd818"
+    }
+   ],
+   "rows_made": 4161,
+   "note": "queried the Wikidata API with titles, types and years only"
+  },
+  {
+   "@id": "wp:act/reading-wikidata",
+   "@type": "prov:Activity",
+   "dct:description": "works the matcher held, read by Claude against the passages naming them: a Wikidata item chosen from the fetched candidates (reconciliation, exact-label, full-text, title-and-year and name searches, titles only), no item, or not a work (a character, a thing); unconfirmed until a person reviews them",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/wikidata-match"
+    }
+   ],
+   "recorded_in_commit": "1640acf",
+   "recorded_at": {
+    "@value": "2026-12-26T16:19:54-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "jobs/wikidata/reading.txt",
+     "sha256": "c8664270f82819d8c22328415a6ccd74ccd6c6e5391d7e7283c26a125ffceeef"
+    },
+    {
+     "path": "tools/wikidata_context.py",
+     "sha256": "fa9aeaf22d233689bf6dd793069c3bf63ddb01260e73454a27f5d3e009483af6"
+    },
+    {
+     "path": "tools/reconcile_works.py",
+     "sha256": "ef2a5ce11e20768fb821d885fbd192c32af2c6b2c3248636ffb64d8459a2c18b"
+    },
+    {
+     "path": "tools/wikidata_triage.py",
+     "sha256": "e94b9f0d3f1a3ceefb5f3adb2ea7571c0cef8ff9dc8d876d262e9e23a7b4e188"
+    },
+    {
+     "path": "extracted/wikidata/search.jsonl",
+     "sha256": "009f88651d4c95c98c35a4d58456c76222bf28381970347fee9d1741a9f1e97d"
+    }
+   ],
+   "rows_made": 626,
+   "note": "the candidates were fetched from the Wikidata API with titles, types and years only"
+  },
+  {
+   "@id": "wp:act/reading-connector-names",
+   "@type": "prov:Activity",
+   "dct:description": "connector names read as one connector (spelling, punctuation, a title such as Dr., a short name in the same home work, fuller wording of a brand or publication) or a group name read as its members; connectors.csv scope 'reading'), by Claude; unconfirmed until a person reviews them",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/claims-script"
+    },
+    {
+     "@id": "wp:act/claims-fandom-qwen3-8b"
+    },
+    {
+     "@id": "wp:act/claims-key-qwen3-8b"
+    }
+   ],
+   "recorded_in_commit": "222cef9",
+   "recorded_at": {
+    "@value": "2026-12-26T15:09:13-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "jobs/connectors/names.txt",
+     "sha256": "12f1b4058a0dfb45e85b0aa18c9f9bb1a749682644f12f16e98d7c249d399fa9"
+    }
+   ],
+   "rows_made": 250
+  },
+  {
+   "@id": "wp:act/episodes-recover",
+   "@type": "prov:Activity",
+   "dct:description": "episodes a wiki passage names right after the show's link but the connectors run left blank, recovered by rule",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/connectors-qwen3-30b-a3b"
+    }
+   ],
+   "recorded_in_commit": "3289cd7",
+   "recorded_at": {
+    "@value": "2026-12-26T21:07:34-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "tools/episodes.py",
+     "sha256": "787235d863db38bf661c058b2035391c67e62e3f993ff55d278cc670c4fdb8f2"
+    },
+    {
+     "path": "extracted/episodes/recovered.csv",
+     "sha256": "c2d1a1ebdd893bbaeabecd760c1a2aa0c9e18cc2d5033396c1bb631eff193ab3"
+    }
+   ],
+   "rows_made": 447
+  },
+  {
+   "@id": "wp:act/episodes-match",
+   "@type": "prov:Activity",
+   "dct:description": "episodes matched by title, alias, season and number, or (after exact titles in both lists) the title without its part number, within the series' episode list on Wikidata (episode items, IMDb ids) or, where Wikidata has none that fits, on TVmaze (CC BY-SA 4.0)",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/wikidata-match"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    }
+   ],
+   "recorded_in_commit": "3289cd7",
+   "recorded_at": {
+    "@value": "2026-12-26T21:07:34-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "tools/episodes.py",
+     "sha256": "787235d863db38bf661c058b2035391c67e62e3f993ff55d278cc670c4fdb8f2"
+    },
+    {
+     "path": "extracted/wikidata/episodes.jsonl",
+     "sha256": "bc0a02f2de29e23d119a9d13e8832cf79d5d57964571ee4584a8dcf0e529be5f"
+    },
+    {
+     "path": "extracted/tvmaze/episodes.jsonl",
+     "sha256": "bfdd2faaab3997ae1d7432a6881e9a9f991ce5ab9eb225eb8d23f078b515bf9c"
+    },
+    {
+     "path": "extracted/wikidata/episode-matches.csv",
+     "sha256": "ccee4632fb1c1afb12f38c1587f2d0dfd48a7db1952c71efd319f8e2309be561"
+    },
+    {
+     "path": "extracted/wikidata/tvmaze-episode-items.jsonl",
+     "sha256": "94575a2db4b10cdc24535ed275ee945b87179fd85b5f72229a22da3d626b91c0"
+    }
+   ],
+   "rows_made": 2682,
+   "note": "queried the Wikidata Query Service with series QIDs, and with TVmaze episode ids for the items that carry them (P11294, giving their IMDb ids), and TVmaze with show or IMDb series ids only; matching was local"
+  },
+  {
+   "@id": "wp:act/episodes-imdb",
+   "@type": "prov:Activity",
+   "dct:description": "IMDb episode ids, for links back to IMDb: the series' IMDb episode with the same season and number and a title that agrees (a title may carry more, like \"Chapter Nine:\" or a date), else the only episode of the series with that title (329 added, 1,297 of Wikidata's confirmed); and an episode neither Wikidata nor TVmaze lists, by its exact title on IMDb or by Claude's reading (26, ids only); Wikidata's id is replaced only where IMDb lists it under the series with another title",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/episodes-match"
+    },
+    {
+     "@id": "wp:source/imdb"
+    }
+   ],
+   "recorded_in_commit": "3289cd7",
+   "recorded_at": {
+    "@value": "2026-12-26T21:07:34-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "tools/episodes.py",
+     "sha256": "787235d863db38bf661c058b2035391c67e62e3f993ff55d278cc670c4fdb8f2"
+    },
+    {
+     "path": "extracted/imdb/episodes.tsv",
+     "sha256": "37aa607b0478511f091d4bdf10798347f5e8b04367dc3beb94e1552d994eb091"
+    },
+    {
+     "path": "extracted/imdb/works.csv",
+     "sha256": "e712c46f3fcabd866a77891fd77a26305f8ee17b21d806f48efe8f81ca21bb0d"
+    },
+    {
+     "path": "jobs/works/imdb.txt",
+     "sha256": "7736204c8cf1cbd7a66a9ae442be4a945ebac6e5607b7869ea1288bbe2c54e2a"
+    }
+   ],
+   "note": "Works Wikidata gives no IMDb id take one by title and year (or title alone where distinct) and type, with Claude's reading of doubtful ones (jobs/works/imdb.txt; 118, extracted/imdb/works.csv). IMDb's title.episode and title.basics datasets (non-commercial terms), downloaded 2026-12-26 and cut to our 915 series; nothing was sent to IMDb. Only the episode ids are released"
+  },
+  {
+   "@id": "wp:act/reading-episodes",
+   "@type": "prov:Activity",
+   "dct:description": "episodes the matcher could not settle (a misspelt or shortened title, an episode number, one segment of an anthology episode, two episodes sharing one), read by Claude against the fetched episode lists; unconfirmed until a person reviews them",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/episodes-match"
+    }
+   ],
+   "recorded_in_commit": "591f4f2",
+   "recorded_at": {
+    "@value": "2026-12-26T21:01:14-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "jobs/episodes/reading.txt",
+     "sha256": "48b9495e794c5f80adf2bc8b8828658992d5b3258903bea28c91042cda236e7c"
+    }
+   ],
+   "rows_made": 132
+  },
+  {
+   "@id": "wp:act/wikidata-facts",
+   "@type": "prov:Activity",
+   "dct:description": "what Wikidata says of matched works, compared with ours by rule: lineage (follows, followed by, spin-off, based on, derivative work, series, franchise) as agrees or silent; characters whose name or alias is among those Wikidata lists for the home work (a single match gives the connector its item; where several fit, Claude's reading picks one of them); performers as written found in the work's cast (with item and IMDb name id); for directed lineage, whether Wikidata puts the same work first",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    },
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/wikidata-match"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "recorded_in_commit": "1cabdd5",
+   "recorded_at": {
+    "@value": "2026-12-26T19:53:01-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "tools/wikidata_facts.py",
+     "sha256": "8034661410b6b8306cc9aff5d7e0dd330bd601831f4cbc51dfe5d2c11ebe677f"
+    },
+    {
+     "path": "extracted/wikidata/work-facts.jsonl",
+     "sha256": "767b14dc478f91b4032907f67139792b4a016bf9ee34d8cacb5833d7d404236f"
+    },
+    {
+     "path": "extracted/wikidata/lineage-check.csv",
+     "sha256": "e9929d93341bd863c6dd72d996b3f4243ad9fb10d640f318fc509c0d07e397bf"
+    },
+    {
+     "path": "jobs/wikidata/characters.txt",
+     "sha256": "3a856b12b25dba3aebe4717a809ad5ef820966cb2fe6b431f662353923d352df"
+    },
+    {
+     "path": "extracted/wikidata/character-candidates.json",
+     "sha256": "f88248ec5df7b7356c0ed2aefa3ed071f7373ede459f081bb28bd383740ccf95"
+    },
+    {
+     "path": "extracted/wikidata/character-matches.csv",
+     "sha256": "87b9464eed566d8a5ee1f189bedc6fff36dee13c125915b08208b40ac166b7cd"
+    },
+    {
+     "path": "extracted/wikidata/cast-check.csv",
+     "sha256": "5990ed9dc494a78765a796d66b5decbb603691d106b27cc7d59b97cbed7593f2"
+    }
+   ],
+   "note": "queried the Wikidata Query Service with work QIDs only; all comparison was local"
+  },
+  {
+   "@id": "wp:act/dates-and-agreement",
+   "@type": "prov:Activity",
+   "dct:description": "derived at build time: an appearance's date (its episode's air date, else a film's year or a series' start where the connector is at home), a connector's first dated appearance, which end of a link came first, the source families behind each fact and link (the wiki, Gow and Crowe) and a support level; where claims disagree on mode or role, votes weigh Claude's reading over a rule over the model, and a tie takes the weaker mode",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/scripts"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/episodes-match"
+    },
+    {
+     "@id": "wp:act/wikidata-match"
+    }
+   ],
+   "recorded_in_commit": "3289cd7",
+   "recorded_at": {
+    "@value": "2026-12-26T21:07:34-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "model/derive.cypher",
+     "sha256": "a0d767f81d8d3aa46b335cff37d3190060aa3b6e6b71bdece35e83d51f7081ea"
+    },
+    {
+     "path": "tools/build_graph.py",
+     "sha256": "264e9aa8064bb222f8930a2661de58f99628b601cc3d7e1745ad5760921b6cd7"
+    }
+   ]
+  },
+  {
+   "@id": "wp:act/reviews",
+   "@type": "prov:Activity",
+   "dct:description": "people's reviews (reviews.csv), applied by the build",
+   "wp:files": [
+    {
+     "path": "reviews/reviews.csv",
+     "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc"
+    }
+   ],
+   "rows_made": 0
+  },
+  {
+   "@id": "wp:act/build-graph",
+   "@type": "prov:Activity",
+   "dct:description": "the graph built from every step's output (tools/build_graph.py)",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/scripts"
+   },
+   "prov:used": [
+    {
+     "@id": "wp:act/claims-script"
+    },
+    {
+     "@id": "wp:act/claims-fandom-qwen3-8b"
+    },
+    {
+     "@id": "wp:act/claims-key-qwen3-8b"
+    },
+    {
+     "@id": "wp:act/connectors-qwen3-30b-a3b"
+    },
+    {
+     "@id": "wp:act/connectors-script"
+    },
+    {
+     "@id": "wp:act/reading-connectors"
+    },
+    {
+     "@id": "wp:act/roles-qwen3-30b-a3b"
+    },
+    {
+     "@id": "wp:act/reading-roles"
+    },
+    {
+     "@id": "wp:act/reading-works"
+    },
+    {
+     "@id": "wp:act/wikidata-match"
+    },
+    {
+     "@id": "wp:act/reading-wikidata"
+    },
+    {
+     "@id": "wp:act/reading-connector-names"
+    },
+    {
+     "@id": "wp:act/episodes-recover"
+    },
+    {
+     "@id": "wp:act/episodes-match"
+    },
+    {
+     "@id": "wp:act/episodes-imdb"
+    },
+    {
+     "@id": "wp:act/reading-episodes"
+    },
+    {
+     "@id": "wp:act/wikidata-facts"
+    },
+    {
+     "@id": "wp:act/dates-and-agreement"
+    },
+    {
+     "@id": "wp:act/reviews"
+    }
+   ],
+   "prov:endedAtTime": {
+    "@value": "2026-12-27T02:22:58+00:00",
+    "@type": "xsd:dateTime"
+   },
+   "commit": "68f2673",
+   "wp:inputsSha256": "154ddba3e6bcd693"
+  },
+  {
+   "@id": "wp:act/release",
+   "@type": "prov:Activity",
+   "dct:description": "this package, from the graph (tools/release.py)",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/scripts"
+   },
+   "prov:used": {
+    "@id": "wp:act/build-graph"
+   },
+   "commit": "68f2673"
+  },
+  {
+   "@id": "wp:file/links.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "e563352f26a145a35cc9a48138d4af8983b27420d65a3e17c1309834e3c438fe",
+   "rows": 55051
+  },
+  {
+   "@id": "wp:file/works.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "d178cc089f19a6651891aae7231cc77576f95d7b65d430a4f220c2913a442284",
+   "rows": 4758
+  },
+  {
+   "@id": "wp:file/not-works.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "54f912431cc4cca700f266d6cfa331d42ca1141478695c360e92a321282601ad",
+   "rows": 40
+  },
+  {
+   "@id": "wp:file/connectors.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "11c42cae8634e03d233981bfbf8f97e1987db80630fc2fdc58fc0c1df2640936",
+   "rows": 3587
+  },
+  {
+   "@id": "wp:file/appearances.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "7b14699c7e6b3ed434e3ed6d5eec9d4170a1cf933b42009973dddeb370efdba0",
+   "rows": 10382
+  },
+  {
+   "@id": "wp:file/episodes.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "bd7b338f2c9fbb0d4a3260792025c95844c684e345536b08b1597bdf44791113",
+   "rows": 2004
+  },
+  {
+   "@id": "wp:file/lineage.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "206eb122a9153e153e41a66c3ab75b4352b766f01bc5a635212c9aa3c5f49de4",
+   "rows": 2508
+  },
+  {
+   "@id": "wp:file/claims.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "697f5678a79ff43661b5aec1524d1005996ee7e80358a7fa85fe903192cdbb3d",
+   "rows": 10909
+  },
+  {
+   "@id": "wp:file/asserts.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "6e32f38c65de8c70a9393e5b7900f2bdabd558508b56394936a411dea4461db6",
+   "rows": 19443
+  },
+  {
+   "@id": "wp:file/sources.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "eebb85b36aab6afa4f5b3c378095071dc0c46724325c39b0de9c697112b028b6",
+   "rows": 7
+  },
+  {
+   "@id": "wp:file/wikidata-review-queue.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "db9716dc9b92fb3cba368a424d29ed3f4f6d5415631552600002ef4e8fabe22a",
+   "rows": 896
+  },
+  {
+   "@id": "wp:file/wikidata-lineage-leads.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "5031a18ffb8449f8208d42f5ab67d6eb14864822999b9caee842f15d4d848945",
+   "rows": 546
+  },
+  {
+   "@id": "wp:file/reviews.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc",
+   "rows": 0
+  }
+ ]
+}

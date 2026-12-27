@@ -1,0 +1,8 @@
+id,title,author,licence,licence_url,url,captured,used_for
+fandom-westphall,Tommy Westphall Universe wiki (Fandom),Fandom contributors,CC BY-SA 3.0,https://creativecommons.org/licenses/by-sa/3.0/,https://tommywestphall.fandom.com,2026-12-19,claims read from page text; page titles
+gc-key-2016,"Gow and Crowe crossover grid key, 2016",Keith Gow and Ash Crowe,All rights reserved,,https://thetommywestphall.wordpress.com/the-master-list/,2026-12-19,claims read from the 2016 crossover grid key
+gc-list-2015,"Gow and Crowe show list, 2015",Keith Gow and Ash Crowe,All rights reserved,,https://thetommywestphall.wordpress.com/the-master-list/,2026-12-19,which shows the 2015 list names
+gc-list-2016,"Gow and Crowe show list, 2016",Keith Gow and Ash Crowe,All rights reserved,,https://thetommywestphall.wordpress.com/the-master-list/,2026-12-19,which shows the 2016 list names
+imdb,IMDb,"IMDb.com, Inc.",IMDb Non-Commercial Datasets,https://developer.imdb.com/non-commercial-datasets/,https://www.imdb.com,,"work and episode ids only, for links back to IMDb (matched by title, year, season and number; no IMDb data is included)"
+tvmaze,TVmaze,TVmaze contributors,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,https://www.tvmaze.com,,"episode titles, seasons, numbers and ids where Wikidata names no fitting episode"
+wikidata,Wikidata,Wikidata contributors,CC0 1.0,https://creativecommons.org/publicdomain/zero/1.0/,https://www.wikidata.org,,"item ids, labels, types, years and external ids of works"

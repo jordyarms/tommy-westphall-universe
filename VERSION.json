@@ -1,0 +1,68 @@
+{
+ "name": "westphall-68f2673",
+ "commit": "68f2673",
+ "inputs_sha256": "154ddba3e6bcd693",
+ "built_at": "2026-12-27T02:22:58Z",
+ "reviews_applied": 0,
+ "licence": "CC BY-SA 4.0",
+ "files": {
+  "links.csv": {
+   "rows": 55051,
+   "sha256": "e563352f26a145a35cc9a48138d4af8983b27420d65a3e17c1309834e3c438fe"
+  },
+  "works.csv": {
+   "rows": 4758,
+   "sha256": "d178cc089f19a6651891aae7231cc77576f95d7b65d430a4f220c2913a442284"
+  },
+  "not-works.csv": {
+   "rows": 40,
+   "sha256": "54f912431cc4cca700f266d6cfa331d42ca1141478695c360e92a321282601ad"
+  },
+  "connectors.csv": {
+   "rows": 3587,
+   "sha256": "11c42cae8634e03d233981bfbf8f97e1987db80630fc2fdc58fc0c1df2640936"
+  },
+  "appearances.csv": {
+   "rows": 10382,
+   "sha256": "7b14699c7e6b3ed434e3ed6d5eec9d4170a1cf933b42009973dddeb370efdba0"
+  },
+  "episodes.csv": {
+   "rows": 2004,
+   "sha256": "bd7b338f2c9fbb0d4a3260792025c95844c684e345536b08b1597bdf44791113"
+  },
+  "lineage.csv": {
+   "rows": 2508,
+   "sha256": "206eb122a9153e153e41a66c3ab75b4352b766f01bc5a635212c9aa3c5f49de4"
+  },
+  "claims.csv": {
+   "rows": 10909,
+   "sha256": "697f5678a79ff43661b5aec1524d1005996ee7e80358a7fa85fe903192cdbb3d"
+  },
+  "asserts.csv": {
+   "rows": 19443,
+   "sha256": "6e32f38c65de8c70a9393e5b7900f2bdabd558508b56394936a411dea4461db6"
+  },
+  "sources.csv": {
+   "rows": 7,
+   "sha256": "eebb85b36aab6afa4f5b3c378095071dc0c46724325c39b0de9c697112b028b6"
+  },
+  "wikidata-review-queue.csv": {
+   "rows": 896,
+   "sha256": "db9716dc9b92fb3cba368a424d29ed3f4f6d5415631552600002ef4e8fabe22a"
+  },
+  "wikidata-lineage-leads.csv": {
+   "rows": 546,
+   "sha256": "5031a18ffb8449f8208d42f5ab67d6eb14864822999b9caee842f15d4d848945"
+  },
+  "reviews.csv": {
+   "rows": 0,
+   "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc"
+  },
+  "prov.jsonld": {
+   "sha256": "da2eb26eec38840eedd8344091578edeefecc5aa3754feba7f47a2b106e7bdf3"
+  },
+  "profiles.json": {
+   "sha256": "dc0f970a2d3e103e892160526f271e919804b3d6be76e03a00506bc7964c3d4e"
+  }
+ }
+}
