@@ -1,7 +1,8 @@
 # Commenting and contributing
 
 This data is out for comment (see Request for comments in the README). Comments come in as GitHub issues, one of
-three forms: a correction, a missing connection, or an answer to an open question. Please keep to one link or one
+four forms: a correction, a missing connection, the schema, ontology or properties, or how well it serves your
+purposes. Please keep to one link or one
 question per issue, and give ids from the CSV files where you can (`links.csv` names each link's `facts`, which are
 the ids in `appearances.csv` and `lineage.csv`).
 

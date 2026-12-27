@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below, and keep the attribution in README.md (CC BY-SA 4.0)."
 type: dataset
 title: "Tommy Westphall universe crossover graph"
-version: "westphall-dfcc58d"
+version: "westphall-3133f0c"
 date-released: "2026-12-27"
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/jordyarms/tommy-westphall-universe"
 authors:
-  - name: "the assembler"
+  - name: "The Assembly"
 references:
   - type: website
     title: "Tommy Westphall Universe wiki"

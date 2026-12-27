@@ -1,6 +1,6 @@
-# Tommy Westphall universe: crossover graph (westphall-dfcc58d)
+# Tommy Westphall universe: crossover graph (westphall-3133f0c)
 
-**Status: request for comments.** A first public draft, open to challenge: see [Request for comments](#request-for-comments) to correct it, add to it or settle its open questions.
+**Status: request for comments.** A first public draft, open to challenge. Does it serve your purposes? See [Request for comments](#request-for-comments).
 
 Free to use, share and build on under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -24,35 +24,53 @@ episode in its place.
 
 ## Request for comments
 
-This is the first public draft of the data, put out to be argued with. Every link carries its evidence, and every
-one is open to challenge. Three kinds of comment help most, each with its own form under
-[Issues](https://github.com/jordyarms/tommy-westphall-universe/issues/new/choose):
+The question under all of this is simple: **does it serve your purposes?** Whether you study television, draw maps
+of fictional worlds, write about crossovers, or keep one of the sources this rests on, say what works, what is
+missing and what gets in your way. Comments are most useful on three things, each with a form under
+[Issues](https://github.com/jordyarms/tommy-westphall-universe/issues/new/choose).
 
-- **A correction**: a link, appearance, sequel or Wikidata match that is wrong, or right but described wrongly.
-  Give its id from the CSV files and, if you can, a page or clip that shows it.
-- **A missing connection**: two works the sources link that this graph does not, with where it is said.
-- **An answer to an open question** below.
+### 1. The schema and the ontology
 
-Accepted corrections become reviews, logged by GitHub handle, and each new release says how many it applied
+Are these the right things, and the right relations between them?
+
+- A **work** is a film or a series (`works.csv`), with its Wikidata and IMDb ids where known.
+- A **connector** is what can turn up in more than one work: a character, brand, place, object or piece of footage
+  (`connectors.csv`). Its `role_kind` says what sort of role it is: fictional, historical, legendary, generic, a
+  real person as themselves.
+- An **appearance** is a connector in a work (`appearances.csv`): how it appears (`mode`: in character, mentioned,
+  a prop or logo, footage, the same actor), whether the work is its home (`role`), and the episode.
+- **Lineage** is a sequel, prequel, spin-off, revival or franchise tie between two works (`lineage.csv`).
+- A **claim** is one statement in a source (`claims.csv`); `asserts.csv` says which appearances and lineage each
+  claim supports, and how it was read.
+- A **link** joins two works through a connector in both, or through lineage (`links.csv`). Links are derived,
+  never entered by hand, and carry the properties the presets filter on: strict, intended and inclusive are filters,
+  not separate data.
+
+Questions already raised: where the presets should draw their lines (historical and legendary figures, real people
+as themselves and an actor in another role count only in inclusive; mentions, props and footage count in intended;
+strict keeps fictional characters in character); whether one character with different home works in different
+sources (The Punisher, James Bond, M, Moseby, Howard Sprague, Steve McGarrett) is one connector or several; whether
+the people who made works (an author's or a studio's list) should ever connect them (here they do not: mode
+`author`); and whether a preset, or a count of works rather than links, should stand as the size of the universe.
+
+### 2. The correctness of the data
+
+Is it right? A link, appearance, sequel or Wikidata match may be wrong, or right but described wrongly; two works the
+sources connect may be missing. Give ids from the CSV files where you can, and a page or clip that shows it.
+Accepted corrections become reviews, logged by GitHub handle, and each release says how many it applied
 (`reviews.csv`). Nothing is confirmed by a person yet, so every review counts.
 
-### Open questions
+Two lists wait for people in particular: 896 works whose Wikidata item needs a check
+(`wikidata-review-queue.csv`), and 546 sequels, prequels and spin-offs that Wikidata records but no source
+states (`wikidata-lineage-leads.csv`), which make no links: should Wikidata alone ever be enough? And connections
+the wiki marks as disputed or "non-Westphall" stay in inclusive, flagged: keep them there, or drop them?
 
-1. **One number.** Which preset should stand as the size of the Westphall universe: strict, intended or inclusive?
-   And should it count links between works, or the works themselves?
-2. **Where the presets draw their lines.** Historical and legendary figures, real people as themselves and an actor
-   in another role count only in inclusive; mentions, props and footage count in intended, and strict keeps
-   fictional characters in character. Are those the right lines?
-3. **One character, two homes.** The Punisher, James Bond, M, Moseby, Howard Sprague and Steve McGarrett each have
-   different home works in different sources. One character each, or several?
-4. **Makers are not connectors.** Lists of works by one author or studio (Shakespeare, Spielberg, Disney's
-   live-action films) are kept for analysis and make no link (mode `author`). Agreed?
-5. **Disputed and "non-Westphall" claims.** Connections the wiki marks as disputed or outside the universe stay in
-   inclusive, flagged `disputed` or `outside`. Keep them there, or drop them?
-6. **Wikidata alone.** Wikidata records 546 sequels, prequels and spin-offs that no source states
-   (`wikidata-lineage-leads.csv`). They make no links. Should Wikidata alone ever be enough?
-7. **Unmatched works.** 896 works still need a person to check their Wikidata item
-   (`wikidata-review-queue.csv`). Which do you know?
+### 3. Properties to add or take away
+
+What would make it more useful, and what is noise? Each link already carries its kind, modes, role kinds, intents,
+sources, support and which work came first; episodes carry air dates; works carry years. Candidates not here yet
+include each work's network or channel, country, genre and creators, and the performer behind each appearance (now
+only in `asserts.csv`). Say which you would use, and for what.
 
 ## Using this repository
 
@@ -62,7 +80,7 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-dfcc58d
+git -C data/westphall checkout westphall-3133f0c
 ```
 
 The tables are UTF-8 CSV with a header row; lists inside a cell are joined with `;`. Start with `links.csv` (one
@@ -72,17 +90,17 @@ under the same licence: see Licence below.
 
 ## Downloads
 
-The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-dfcc58d) of each tag rather than kept
+The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-3133f0c) of each tag rather than kept
 in git:
 
-- [`westphall-dfcc58d.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-dfcc58d/westphall-dfcc58d.sqlite.gz) (6.0 MB), sha256 `ccc88e49ab6a8927f330c5e071df0b936bfeb7ff3f05eaa540f5cff354bdb50b`
-- [`westphall-dfcc58d.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-dfcc58d/westphall-dfcc58d.rl.gz) (4.1 MB), sha256 `a2e763e8c6ede3af7284baa5c07261ff90bb2ab7a0d2e65f0f78ced6a16ba4fa`
+- [`westphall-3133f0c.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-3133f0c/westphall-3133f0c.sqlite.gz) (6.0 MB), sha256 `4e896b52423991fe26b2217c7f7c651a744a73d1b46b1cefaec667bd71818cde`
+- [`westphall-3133f0c.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-3133f0c/westphall-3133f0c.rl.gz) (4.1 MB), sha256 `cbce6943725ed7052b7edcc447775aa89b6f444281281201607d9d242810eb3f`
 
 The SQLite file has every table, typed, with `id` as the key, indexes on the joining columns, the views
 `strict_links` and `intended_links`, and a `release` table with the release's name, commit, licence and
 provenance. The Relate file is the release as a graph (works, connectors, appearances, episodes and links) for
 openCypher queries with [Relate](https://relatedb.ai): `gunzip` it and run `relate query "MATCH (w:Work) RETURN
-count(w)" -d westphall-dfcc58d.rl`.
+count(w)" -d westphall-3133f0c.rl`.
 
 ## Files
 
@@ -169,3 +187,8 @@ queue jobs that ran it. Rows name their step: `generated_by` in `claims.csv` and
 
 `reviews.csv` is the log of people's reviews the build applied, reviewers by handle only. `croissant.json` describes the
 files for dataset catalogues and tools (Croissant 1.0). `VERSION.json` gives the commit and every file's sha256.
+
+## April 2
+
+Tommy Westphall, the boy whose snow globe holds this whole universe, is autistic. This data is meant, in the end,
+to help promote World Autism Awareness Day, held every year on April 2.

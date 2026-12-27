@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-dfcc58d:",
+  "wp": "urn:westphall:westphall-3133f0c:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -23,8 +23,11 @@
  "@graph": [
   {
    "@id": "wp:agent/maintainer",
-   "@type": "prov:Person",
-   "schema:name": "the assembler",
+   "@type": [
+    "prov:Agent",
+    "schema:Organization"
+   ],
+   "schema:name": "The Assembly",
    "schema:roleName": "assembler",
    "note": "assembled the dataset: directed the work and chose what to accept"
   },
@@ -32,7 +35,7 @@
    "@id": "wp:agent/scripts",
    "@type": "prov:SoftwareAgent",
    "schema:name": "the project's scripts (tools/*.py)",
-   "commit": "dfcc58d",
+   "commit": "3133f0c",
    "prov:actedOnBehalfOf": {
     "@id": "wp:agent/maintainer"
    }
@@ -527,15 +530,15 @@
      "@id": "wp:act/claims-key-qwen3-8b"
     }
    ],
-   "recorded_in_commit": "5c46a21",
+   "recorded_in_commit": "881cbb3",
    "recorded_at": {
-    "@value": "2026-12-26T20:59:06-05:00",
+    "@value": "2026-12-26T21:52:45-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
     {
      "path": "jobs/claims-connectors/reading.txt",
-     "sha256": "b3ffa99f504f57997343d387b07d31ff711a1dde61f579f30bdf26d8111c4e01"
+     "sha256": "addd299e7e5ef29e7b244aed3b68b8bee245a87765b8eee66f5ae5af49ca6d22"
     },
     {
      "path": "jobs/claims-connectors/kinds.txt",
@@ -1126,11 +1129,11 @@
     }
    ],
    "prov:endedAtTime": {
-    "@value": "2026-12-27T02:44:57+00:00",
+    "@value": "2026-12-27T02:53:39+00:00",
     "@type": "xsd:dateTime"
    },
-   "commit": "dfcc58d",
-   "wp:inputsSha256": "154ddba3e6bcd693"
+   "commit": "3133f0c",
+   "wp:inputsSha256": "87d817f99ba88ec8"
   },
   {
    "@id": "wp:act/release",
@@ -1142,7 +1145,7 @@
    "prov:used": {
     "@id": "wp:act/build-graph"
    },
-   "commit": "dfcc58d"
+   "commit": "3133f0c"
   },
   {
    "@id": "wp:file/links.csv",
@@ -1429,7 +1432,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "6e32f38c65de8c70a9393e5b7900f2bdabd558508b56394936a411dea4461db6",
+   "sha256": "30724aed28edd3ef4795907a34058fe85de3c1f7567a93a796da4aa635968fe8",
    "rows": 19443
   },
   {

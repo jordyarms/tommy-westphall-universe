@@ -45,18 +45,18 @@
  },
  "@type": "sc:Dataset",
  "conformsTo": "http://mlcommons.org/croissant/1.0",
- "name": "westphall-dfcc58d",
+ "name": "westphall-3133f0c",
  "description": "Which films and television shows are linked to St. Elsewhere by crossovers, spin-offs and shared characters, brands and places, with the evidence for each link and how it was read. Derived data only.",
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
- "version": "dfcc58d",
- "dateCreated": "2026-12-27T02:44:57Z",
+ "version": "3133f0c",
+ "dateCreated": "2026-12-27T02:53:39Z",
  "isLiveDataset": false,
  "creator": {
-  "@type": "Person",
-  "name": "the assembler",
+  "@type": "Organization",
+  "name": "The Assembly",
   "description": "assembler"
  },
- "citeAs": "Tommy Westphall universe crossover graph, release westphall-dfcc58d. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
+ "citeAs": "Tommy Westphall universe crossover graph, release westphall-3133f0c. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
  "isBasedOn": [
   {
    "@type": "CreativeWork",
@@ -123,7 +123,7 @@
    "@id": "asserts.csv",
    "name": "asserts.csv",
    "contentUrl": "asserts.csv",
-   "sha256": "6e32f38c65de8c70a9393e5b7900f2bdabd558508b56394936a411dea4461db6",
+   "sha256": "30724aed28edd3ef4795907a34058fe85de3c1f7567a93a796da4aa635968fe8",
    "encodingFormat": "text/csv"
   },
   {
@@ -187,7 +187,7 @@
    "@id": "prov.jsonld",
    "name": "prov.jsonld",
    "contentUrl": "prov.jsonld",
-   "sha256": "df6aed3c7bea32e33b2220b95c32713c2ab8adfb9c22750d012f9cc076d306ab",
+   "sha256": "1fadfa54b5762b1cf7ccf6d3b3b2af734ac5717075323e550f9c19c9055fee39",
    "encodingFormat": "application/ld+json"
   },
   {
