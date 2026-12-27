@@ -1,0 +1,34 @@
+name: Correction
+description: A link, appearance, sequel or Wikidata match that is wrong, or right but described wrongly
+title: "Correction: "
+labels: [correction]
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is it?
+      options: [a link between two works, an appearance (a connector in a work), a sequel, prequel or spin-off, "a work's Wikidata item", a connector (character, brand or place), something else]
+    validations: {required: true}
+  - type: input
+    id: ids
+    attributes:
+      label: Ids
+      description: "From the CSV files: an appearance (a...), lineage (l...), work (w... or u...) or connector id, or the two works of a link"
+    validations: {required: true}
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: Verdict
+      options: [wrong (it should not be there), right but described wrongly (say what to change), right (confirming it)]
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change, and why
+      description: "For a description: which field (mode, role, episode, kind, Wikidata item...) and its right value"
+    validations: {required: true}
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A page, episode or clip that shows it (optional)

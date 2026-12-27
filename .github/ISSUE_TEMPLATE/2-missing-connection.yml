@@ -1,0 +1,28 @@
+name: Missing connection
+description: Two works the sources link that this graph does not
+title: "Missing: "
+labels: [missing]
+body:
+  - type: input
+    id: works
+    attributes:
+      label: The two works
+      description: Titles, and ids from works.csv if they are there
+    validations: {required: true}
+  - type: input
+    id: connector
+    attributes:
+      label: What connects them
+      description: The character, brand, place or object, or sequel, prequel or spin-off
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The episode or scene, if you know it
+  - type: input
+    id: source
+    attributes:
+      label: Where it is said
+      description: The wiki page, Gow and Crowe's list, or another source
+    validations: {required: true}

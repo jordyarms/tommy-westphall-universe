@@ -1,8 +1,8 @@
 {
- "name": "westphall-cf0c498",
- "commit": "cf0c498",
+ "name": "westphall-dfcc58d",
+ "commit": "dfcc58d",
  "inputs_sha256": "154ddba3e6bcd693",
- "built_at": "2026-12-27T02:36:53Z",
+ "built_at": "2026-12-27T02:44:57Z",
  "reviews_applied": 0,
  "licence": "CC BY-SA 4.0",
  "files": {
@@ -59,7 +59,7 @@
    "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc"
   },
   "prov.jsonld": {
-   "sha256": "6adef56377f26861c7a42170d7aa42cc9b9ee6593a61544dc7af0c71254a18b8"
+   "sha256": "df6aed3c7bea32e33b2220b95c32713c2ab8adfb9c22750d012f9cc076d306ab"
   },
   "profiles.json": {
    "sha256": "dc0f970a2d3e103e892160526f271e919804b3d6be76e03a00506bc7964c3d4e"

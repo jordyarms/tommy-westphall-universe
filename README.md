@@ -1,4 +1,6 @@
-# Tommy Westphall universe: crossover graph (westphall-cf0c498)
+# Tommy Westphall universe: crossover graph (westphall-dfcc58d)
+
+**Status: request for comments.** A first public draft, open to challenge: see [Request for comments](#request-for-comments) to correct it, add to it or settle its open questions.
 
 Free to use, share and build on under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -20,6 +22,38 @@ The contributors to the [Tommy Westphall Universe wiki](https://tommywestphall.f
 graph rests on, connection by connection. Thanks also to Wikidata and TVmaze, whose open data puts each work and
 episode in its place.
 
+## Request for comments
+
+This is the first public draft of the data, put out to be argued with. Every link carries its evidence, and every
+one is open to challenge. Three kinds of comment help most, each with its own form under
+[Issues](https://github.com/jordyarms/tommy-westphall-universe/issues/new/choose):
+
+- **A correction**: a link, appearance, sequel or Wikidata match that is wrong, or right but described wrongly.
+  Give its id from the CSV files and, if you can, a page or clip that shows it.
+- **A missing connection**: two works the sources link that this graph does not, with where it is said.
+- **An answer to an open question** below.
+
+Accepted corrections become reviews, logged by GitHub handle, and each new release says how many it applied
+(`reviews.csv`). Nothing is confirmed by a person yet, so every review counts.
+
+### Open questions
+
+1. **One number.** Which preset should stand as the size of the Westphall universe: strict, intended or inclusive?
+   And should it count links between works, or the works themselves?
+2. **Where the presets draw their lines.** Historical and legendary figures, real people as themselves and an actor
+   in another role count only in inclusive; mentions, props and footage count in intended, and strict keeps
+   fictional characters in character. Are those the right lines?
+3. **One character, two homes.** The Punisher, James Bond, M, Moseby, Howard Sprague and Steve McGarrett each have
+   different home works in different sources. One character each, or several?
+4. **Makers are not connectors.** Lists of works by one author or studio (Shakespeare, Spielberg, Disney's
+   live-action films) are kept for analysis and make no link (mode `author`). Agreed?
+5. **Disputed and "non-Westphall" claims.** Connections the wiki marks as disputed or outside the universe stay in
+   inclusive, flagged `disputed` or `outside`. Keep them there, or drop them?
+6. **Wikidata alone.** Wikidata records 546 sequels, prequels and spin-offs that no source states
+   (`wikidata-lineage-leads.csv`). They make no links. Should Wikidata alone ever be enough?
+7. **Unmatched works.** 896 works still need a person to check their Wikidata item
+   (`wikidata-review-queue.csv`). Which do you know?
+
 ## Using this repository
 
 This repository holds the data only, one commit and tag per release; the tag is the release name, and
@@ -28,13 +62,27 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-cf0c498
+git -C data/westphall checkout westphall-dfcc58d
 ```
 
 The tables are UTF-8 CSV with a header row; lists inside a cell are joined with `;`. Start with `links.csv` (one
 row per link between two works, with the presets it belongs to) and `works.csv`; `appearances.csv`, `lineage.csv`
 and `claims.csv` hold the evidence behind each link. Whatever you build from it, credit the sources and share it
 under the same licence: see Licence below.
+
+## Downloads
+
+The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-dfcc58d) of each tag rather than kept
+in git:
+
+- [`westphall-dfcc58d.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-dfcc58d/westphall-dfcc58d.sqlite.gz) (6.0 MB), sha256 `ccc88e49ab6a8927f330c5e071df0b936bfeb7ff3f05eaa540f5cff354bdb50b`
+- [`westphall-dfcc58d.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-dfcc58d/westphall-dfcc58d.rl.gz) (4.1 MB), sha256 `a2e763e8c6ede3af7284baa5c07261ff90bb2ab7a0d2e65f0f78ced6a16ba4fa`
+
+The SQLite file has every table, typed, with `id` as the key, indexes on the joining columns, the views
+`strict_links` and `intended_links`, and a `release` table with the release's name, commit, licence and
+provenance. The Relate file is the release as a graph (works, connectors, appearances, episodes and links) for
+openCypher queries with [Relate](https://relatedb.ai): `gunzip` it and run `relate query "MATCH (w:Work) RETURN
+count(w)" -d westphall-dfcc58d.rl`.
 
 ## Files
 
