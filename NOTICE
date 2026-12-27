@@ -1,0 +1,8 @@
+This data is released under the Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+It is an adaptation of the Tommy Westphall Universe wiki (https://tommywestphall.fandom.com), by Fandom contributors, under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Each claim in claims.csv links to the page revision it came from; the page's history lists its authors.
+
+Changes made: claims were taken from the sources' text (by script, by a self-hosted model, and in doubtful cases read by Claude), reduced to names, titles and classifications, matched to works and to Wikidata items, episodes matched to Wikidata episode items or TVmaze episodes, connector names spelt differently merged by reading, and combined into links between works. Each claim from the wiki quotes the wiki sentence it was read from (markup removed), with the page and revision, so a reader can see how a connection is made; no text from Gow and Crowe is reproduced, only a link to the page it came from.
+
+See README.md, Sources and attribution, for the other sources and their terms.

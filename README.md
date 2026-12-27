@@ -1,6 +1,6 @@
-# Tommy Westphall universe: crossover graph (westphall-68f2673)
+# Tommy Westphall universe: crossover graph (westphall-b6c1814)
 
-Released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): see LICENSE and Sources and attribution.
+Released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): see LICENSE (the licence) and NOTICE (attribution and changes), and Sources and attribution.
 
 Which films and television shows are linked to *St. Elsewhere* by crossovers, spin-offs and shared characters,
 brands and places, with the evidence for each link and how it was read. This is derived data only: names, titles,
@@ -15,7 +15,7 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-68f2673
+git -C data/westphall checkout westphall-b6c1814
 ```
 
 The tables are UTF-8 CSV with a header row; lists inside a cell are joined with `;`. Start with `links.csv` (one
