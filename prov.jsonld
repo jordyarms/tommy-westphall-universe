@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-3133f0c:",
+  "wp": "urn:westphall:westphall-08aa93b:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -35,7 +35,7 @@
    "@id": "wp:agent/scripts",
    "@type": "prov:SoftwareAgent",
    "schema:name": "the project's scripts (tools/*.py)",
-   "commit": "3133f0c",
+   "commit": "08aa93b",
    "prov:actedOnBehalfOf": {
     "@id": "wp:agent/maintainer"
    }
@@ -150,10 +150,10 @@
     "@type": "xsd:dateTime"
    },
    "prov:endedAtTime": {
-    "@value": "2026-12-19T23:22:16+00:00",
+    "@value": "2026-12-27T03:03:25+00:00",
     "@type": "xsd:dateTime"
    },
-   "rows_made": 98,
+   "rows_made": 99,
    "prov:used": [
     {
      "@id": "wp:source/fandom-westphall"
@@ -1129,10 +1129,10 @@
     }
    ],
    "prov:endedAtTime": {
-    "@value": "2026-12-27T02:53:39+00:00",
+    "@value": "2026-12-27T03:07:50+00:00",
     "@type": "xsd:dateTime"
    },
-   "commit": "3133f0c",
+   "commit": "08aa93b",
    "wp:inputsSha256": "87d817f99ba88ec8"
   },
   {
@@ -1145,7 +1145,7 @@
    "prov:used": {
     "@id": "wp:act/build-graph"
    },
-   "commit": "3133f0c"
+   "commit": "08aa93b"
   },
   {
    "@id": "wp:file/links.csv",

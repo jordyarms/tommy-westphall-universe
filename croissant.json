@@ -45,18 +45,18 @@
  },
  "@type": "sc:Dataset",
  "conformsTo": "http://mlcommons.org/croissant/1.0",
- "name": "westphall-3133f0c",
+ "name": "westphall-08aa93b",
  "description": "Which films and television shows are linked to St. Elsewhere by crossovers, spin-offs and shared characters, brands and places, with the evidence for each link and how it was read. Derived data only.",
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
- "version": "3133f0c",
- "dateCreated": "2026-12-27T02:53:39Z",
+ "version": "08aa93b",
+ "dateCreated": "2026-12-27T03:07:50Z",
  "isLiveDataset": false,
  "creator": {
   "@type": "Organization",
   "name": "The Assembly",
   "description": "assembler"
  },
- "citeAs": "Tommy Westphall universe crossover graph, release westphall-3133f0c. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
+ "citeAs": "Tommy Westphall universe crossover graph, release westphall-08aa93b. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
  "isBasedOn": [
   {
    "@type": "CreativeWork",
@@ -187,7 +187,7 @@
    "@id": "prov.jsonld",
    "name": "prov.jsonld",
    "contentUrl": "prov.jsonld",
-   "sha256": "1fadfa54b5762b1cf7ccf6d3b3b2af734ac5717075323e550f9c19c9055fee39",
+   "sha256": "9e08f596a4d0116fc79b6f239677f209ebd36fb2e1ad6ce235076862fcac41c1",
    "encodingFormat": "application/ld+json"
   },
   {

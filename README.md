@@ -1,4 +1,4 @@
-# Tommy Westphall universe: crossover graph (westphall-3133f0c)
+# Tommy Westphall universe: crossover graph (westphall-08aa93b)
 
 **Status: request for comments.** A first public draft, open to challenge. Does it serve your purposes? See [Request for comments](#request-for-comments).
 
@@ -10,17 +10,28 @@ others again, so all of them are in the snow globe too. This is that web as data
 shows are linked, through crossovers, spin-offs and shared characters, brands and places, with the evidence for
 every link and how it was read. Every claim points back to where it can be checked.
 
+The data does not say where the universe ends. Which works belong, and which kinds of connection count, is for
+whoever uses it to decide: every link carries the properties to decide with, so you can draw your own graph.
+
 ## Thanks
+
+This data rests above all on the community of the [Tommy Westphall Universe wiki](https://tommywestphall.fandom.com)
+on Fandom. Its editors have traced these connections one by one, episode by episode, and worked out together how
+to tell them apart: a crossover from a passing reference, a link that keeps two continuities from one that does
+not, a connection shown on screen from one that is only hoped for. Nearly every claim here comes from their pages,
+and each links back to the revision it was read from, whose history names its authors. This first draft does not
+yet follow the community's own structure everywhere, and we will do our best to bring it into line: its
+[Manual of Style](https://tommywestphall.fandom.com/wiki/Westphall:Manual_of_Style) and its
+[types of connections](https://tommywestphall.fandom.com/wiki/Westphall:Manual_of_Style/Connections).
 
 Keith Gow and Ash Crowe charted this universe long before this graph. Their master list and crossover grid at
 [thetommywestphall.wordpress.com](https://thetommywestphall.wordpress.com/the-master-list/) showed that the
-Westphall universe could be worked out show by show and drawn as one connected map. This graph follows their lead,
-and their 2015 list and 2016 crossover key are among its sources. Their research is credited claim by claim. Their
+Westphall universe could be worked out show by show and drawn as one connected map, and the wiki's
+[rules for the Tommy Westphall Universe](https://tommywestphall.fandom.com/wiki/Westphall:Rules_for_the_Tommy_Westphall_Universe)
+are theirs. Their 2015 list and 2016 crossover key are among this graph's sources, credited claim by claim. Their
 own words are not copied here, so read the lists themselves at their site.
 
-The contributors to the [Tommy Westphall Universe wiki](https://tommywestphall.fandom.com) wrote most of what this
-graph rests on, connection by connection. Thanks also to Wikidata and TVmaze, whose open data puts each work and
-episode in its place.
+Thanks also to Wikidata and TVmaze, whose open data puts each work and episode in its place.
 
 ## Request for comments
 
@@ -43,15 +54,22 @@ Are these the right things, and the right relations between them?
 - A **claim** is one statement in a source (`claims.csv`); `asserts.csv` says which appearances and lineage each
   claim supports, and how it was read.
 - A **link** joins two works through a connector in both, or through lineage (`links.csv`). Links are derived,
-  never entered by hand, and carry the properties the presets filter on: strict, intended and inclusive are filters,
-  not separate data.
+  never entered by hand, and carry the properties to filter them by. The example filters in `profiles.json`
+  (strict, intended, inclusive) are only that: where the universe ends is for each reader to decide.
 
-Questions already raised: where the presets should draw their lines (historical and legendary figures, real people
-as themselves and an actor in another role count only in inclusive; mentions, props and footage count in intended;
-strict keeps fictional characters in character); whether one character with different home works in different
-sources (The Punisher, James Bond, M, Moseby, Howard Sprague, Steve McGarrett) is one connector or several; whether
-the people who made works (an author's or a studio's list) should ever connect them (here they do not: mode
-`author`); and whether a preset, or a count of works rather than links, should stand as the size of the universe.
+The wiki's community already has a structure for this, in its
+[types of connections](https://tommywestphall.fandom.com/wiki/Westphall:Manual_of_Style/Connections) (parents,
+spin-offs, franchise and other contiguous connections, brand connections, other connections, and the problematic
+ones: noncontiguous, unsubstantiated and disputed, plus continuity complications) and in the
+[rules](https://tommywestphall.fandom.com/wiki/Westphall:Rules_for_the_Tommy_Westphall_Universe) by Gow and Crowe
+(which kinds of work, people, places, products and footage count). We will do our best to realign the data with it,
+so that each of those distinctions is a property you can filter on. Where it falls short of that, say so.
+
+Questions already raised: whether one character with different home works in different sources (The Punisher,
+James Bond, M, Moseby, Howard Sprague, Steve McGarrett) is one connector or several; how the people who made works
+(an author's or a studio's list) should be recorded (here they make no link: mode `author`); and which properties a
+work needs to be filtered by kind (a television film, a theatrical film, a miniseries, an animated or anthology
+series).
 
 ### 2. The correctness of the data
 
@@ -62,8 +80,8 @@ Accepted corrections become reviews, logged by GitHub handle, and each release s
 
 Two lists wait for people in particular: 896 works whose Wikidata item needs a check
 (`wikidata-review-queue.csv`), and 546 sequels, prequels and spin-offs that Wikidata records but no source
-states (`wikidata-lineage-leads.csv`), which make no links: should Wikidata alone ever be enough? And connections
-the wiki marks as disputed or "non-Westphall" stay in inclusive, flagged: keep them there, or drop them?
+states (`wikidata-lineage-leads.csv`), which make no links. And are connections the wiki marks as disputed,
+unsubstantiated or "non-Westphall" flagged clearly enough to keep or leave out as you choose?
 
 ### 3. Properties to add or take away
 
@@ -80,7 +98,7 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-3133f0c
+git -C data/westphall checkout westphall-08aa93b
 ```
 
 The tables are UTF-8 CSV with a header row; lists inside a cell are joined with `;`. Start with `links.csv` (one
@@ -90,17 +108,17 @@ under the same licence: see Licence below.
 
 ## Downloads
 
-The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-3133f0c) of each tag rather than kept
+The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-08aa93b) of each tag rather than kept
 in git:
 
-- [`westphall-3133f0c.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-3133f0c/westphall-3133f0c.sqlite.gz) (6.0 MB), sha256 `4e896b52423991fe26b2217c7f7c651a744a73d1b46b1cefaec667bd71818cde`
-- [`westphall-3133f0c.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-3133f0c/westphall-3133f0c.rl.gz) (4.1 MB), sha256 `cbce6943725ed7052b7edcc447775aa89b6f444281281201607d9d242810eb3f`
+- [`westphall-08aa93b.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-08aa93b/westphall-08aa93b.sqlite.gz) (6.0 MB), sha256 `95d4c85d6fac64ad310e244d8e201e3a54306b65e37b17ee37dd45f204383400`
+- [`westphall-08aa93b.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-08aa93b/westphall-08aa93b.rl.gz) (4.1 MB), sha256 `02e4ff23888e59220f2767b4b3251195891289729421f2949def06a541d1b0cd`
 
 The SQLite file has every table, typed, with `id` as the key, indexes on the joining columns, the views
 `strict_links` and `intended_links`, and a `release` table with the release's name, commit, licence and
 provenance. The Relate file is the release as a graph (works, connectors, appearances, episodes and links) for
 openCypher queries with [Relate](https://relatedb.ai): `gunzip` it and run `relate query "MATCH (w:Work) RETURN
-count(w)" -d westphall-3133f0c.rl`.
+count(w)" -d westphall-08aa93b.rl`.
 
 ## Files
 
@@ -122,17 +140,18 @@ count(w)" -d westphall-3133f0c.rl`.
 | `prov.jsonld` | |
 | `profiles.json` | |
 
-`profiles.json` holds the presets. Every link in `links.csv` carries the properties they filter on, so a reader can
-make their own: `kind` (character, brand, place, object, footage, other, lineage, noncontiguous), `modes` (how the
+Every link in `links.csv` carries the properties to filter on: `kind` (character, brand, place, object, footage, other, lineage, noncontiguous), `modes` (how the
 connector appears in each work: in_character, mentioned, prop_or_logo, stock_footage, same_actor...), `role_kinds`
 (fictional, historical, legendary, generic, self...), `intents`, `disputed`, `outside` (a claim from a
-"non-Westphall" section) and `methods` (script, model, reading). `in_strict` and `in_intended` say which presets
-accept the link; `inclusive` is every row. An appearance with mode `author` (in `appearances.csv`: the wiki's lists
+"non-Westphall" section) and `methods` (script, model, reading). An appearance with mode `author` (in `appearances.csv`: the wiki's lists
 of works by one author, such as Shakespeare or Spielberg) is kept for analysis and never makes a link.
+
+`profiles.json` holds three example filters over those properties, as starting points rather than a ruling on what
+belongs; `in_strict` and `in_intended` mark the links the first two keep.
 
 - **strict**: fictional characters appearing in character, and lineage within one continuity.
 - **intended**: what the makers meant to connect, whatever the connector.
-- **inclusive**: everything, including historical figures, people as themselves, mentions and remakes.
+- **inclusive**: no filter: every link, including historical figures, people as themselves, mentions and remakes.
 
 Lists are joined with `;`. Ids are stable from build to build: works by wiki page (`w…`) or by name (`u…`); facts
 (`a…` appearances, `l…` lineage) from what they identify.
