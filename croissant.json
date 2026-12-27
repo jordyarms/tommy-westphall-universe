@@ -45,18 +45,18 @@
  },
  "@type": "sc:Dataset",
  "conformsTo": "http://mlcommons.org/croissant/1.0",
- "name": "westphall-a9e7152",
+ "name": "westphall-9d52126",
  "description": "Which films and television shows are linked to St. Elsewhere by crossovers, spin-offs and shared characters, brands and places, with the evidence for each link and how it was read. Derived data only.",
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
- "version": "a9e7152",
- "dateCreated": "2026-12-27T03:38:44Z",
+ "version": "9d52126",
+ "dateCreated": "2026-12-27T04:56:26Z",
  "isLiveDataset": false,
  "creator": {
   "@type": "Organization",
   "name": "The Assembly",
   "description": "assembler"
  },
- "citeAs": "Tommy Westphall universe crossover graph, release westphall-a9e7152. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
+ "citeAs": "Tommy Westphall universe crossover graph, release westphall-9d52126. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
  "isBasedOn": [
   {
    "@type": "CreativeWork",
@@ -115,7 +115,7 @@
    "@id": "appearances.csv",
    "name": "appearances.csv",
    "contentUrl": "appearances.csv",
-   "sha256": "ddff180550b8265395953ea55a69f9ad012a6aa7f356bbfe79c605e0e87b2494",
+   "sha256": "bcc3633389d6d11ee7c14b6b1472487aa6fd7edb1a946bc69d881d2309a65129",
    "encodingFormat": "text/csv"
   },
   {
@@ -139,7 +139,7 @@
    "@id": "connectors.csv",
    "name": "connectors.csv",
    "contentUrl": "connectors.csv",
-   "sha256": "bd7f0da7961bd034e39c18d9ad08df24c564858ecf31fbcaa950331f9ce110d1",
+   "sha256": "1e9d3c09c65587b28471cbd37020461a00e88b56fb521fe3058fce2104c867cc",
    "encodingFormat": "text/csv"
   },
   {
@@ -163,7 +163,7 @@
    "@id": "links.csv",
    "name": "links.csv",
    "contentUrl": "links.csv",
-   "sha256": "5e4d3627b4f7773923214ebf95dc93e352f61ef1e19dff36343955df063e3c43",
+   "sha256": "e8506703b51f23e69c129dda726c92d12953677c37991048f046d84a3b1bd7a4",
    "encodingFormat": "text/csv"
   },
   {
@@ -179,7 +179,7 @@
    "@id": "prov.jsonld",
    "name": "prov.jsonld",
    "contentUrl": "prov.jsonld",
-   "sha256": "2cc3206350d10c45e21b0a0c8bfda463321fa04411e81561245dc9927a574513",
+   "sha256": "682110b3ff66bd8de4a4dde569380b1a79ff027e5282a153f180cb31ee3380a0",
    "encodingFormat": "application/ld+json"
   },
   {
@@ -196,6 +196,14 @@
    "name": "sources.csv",
    "contentUrl": "sources.csv",
    "sha256": "eebb85b36aab6afa4f5b3c378095071dc0c46724325c39b0de9c697112b028b6",
+   "encodingFormat": "text/csv"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "wiki-differences.csv",
+   "name": "wiki-differences.csv",
+   "contentUrl": "wiki-differences.csv",
+   "sha256": "c4322e1fc6b8b5602495ec9d5393053f7e7fe3b97467d725b8f6810d8066afb6",
    "encodingFormat": "text/csv"
   },
   {
@@ -219,7 +227,7 @@
    "@id": "works.csv",
    "name": "works.csv",
    "contentUrl": "works.csv",
-   "sha256": "79e38356c2e7d8ee11e577393e28b1ef36e44395c3a66de39574a1081c317144",
+   "sha256": "3dbcd7166a75154b3f05ee49ff511f16135c9c088d87539b5537a8f924ae3030",
    "encodingFormat": "text/csv"
   }
  ],
@@ -591,6 +599,20 @@
       },
       "extract": {
        "column": "sources"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "appearances/performers",
+     "name": "performers",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "appearances.csv"
+      },
+      "extract": {
+       "column": "performers"
       }
      }
     }
@@ -1046,6 +1068,34 @@
       },
       "extract": {
        "column": "role_kind_by"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "connectors/fictional",
+     "name": "fictional",
+     "dataType": "sc:Boolean",
+     "source": {
+      "fileObject": {
+       "@id": "connectors.csv"
+      },
+      "extract": {
+       "column": "fictional"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "connectors/fictional_by",
+     "name": "fictional_by",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "connectors.csv"
+      },
+      "extract": {
+       "column": "fictional_by"
       }
      }
     },
@@ -1963,6 +2013,20 @@
        "column": "earlier"
       }
      }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "links/same_performer",
+     "name": "same_performer",
+     "dataType": "sc:Boolean",
+     "source": {
+      "fileObject": {
+       "@id": "links.csv"
+      },
+      "extract": {
+       "column": "same_performer"
+      }
+     }
     }
    ]
   },
@@ -2318,6 +2382,111 @@
       },
       "extract": {
        "column": "used_for"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "wiki-differences",
+   "name": "wiki-differences",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "wiki-differences/topic",
+     "name": "topic",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "wiki-differences.csv"
+      },
+      "extract": {
+       "column": "topic"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "wiki-differences/work",
+     "name": "work",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "wiki-differences.csv"
+      },
+      "extract": {
+       "column": "work"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "wiki-differences/title",
+     "name": "title",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "wiki-differences.csv"
+      },
+      "extract": {
+       "column": "title"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "wiki-differences/claim",
+     "name": "claim",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "wiki-differences.csv"
+      },
+      "extract": {
+       "column": "claim"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "wiki-differences/heading",
+     "name": "heading",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "wiki-differences.csv"
+      },
+      "extract": {
+       "column": "heading"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "wiki-differences/url",
+     "name": "url",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "wiki-differences.csv"
+      },
+      "extract": {
+       "column": "url"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "wiki-differences/note",
+     "name": "note",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "wiki-differences.csv"
+      },
+      "extract": {
+       "column": "note"
       }
      }
     }
@@ -3097,6 +3266,20 @@
       },
       "extract": {
        "column": "only_connection"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "works/traits",
+     "name": "traits",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "works.csv"
+      },
+      "extract": {
+       "column": "traits"
       }
      }
     }

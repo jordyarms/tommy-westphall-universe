@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-a9e7152:",
+  "wp": "urn:westphall:westphall-9d52126:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -35,7 +35,7 @@
    "@id": "wp:agent/scripts",
    "@type": "prov:SoftwareAgent",
    "schema:name": "the project's scripts (tools/*.py)",
-   "commit": "a9e7152",
+   "commit": "9d52126",
    "prov:actedOnBehalfOf": {
     "@id": "wp:agent/maintainer"
    }
@@ -892,9 +892,36 @@
    "note": "queried the Wikidata Query Service with series QIDs, and with TVmaze episode ids for the items that carry them (P11294, giving their IMDb ids), and TVmaze with show or IMDb series ids only; matching was local"
   },
   {
+   "@id": "wp:act/reading-fictional",
+   "@type": "prov:Activity",
+   "dct:description": "places and brands read as fictional or real, by name and home work (the rules count only fictional places and products); the exceptions are listed, every other place and brand read as fictional",
+   "prov:wasAssociatedWith": [
+    {
+     "@id": "wp:agent/claude-opus-5-5"
+    }
+   ],
+   "prov:used": [
+    {
+     "@id": "wp:act/connectors-script"
+    }
+   ],
+   "recorded_in_commit": "60ff2d6",
+   "recorded_at": {
+    "@value": "2026-12-26T23:06:03-05:00",
+    "@type": "xsd:dateTime"
+   },
+   "wp:files": [
+    {
+     "path": "jobs/connectors/fictional.txt",
+     "sha256": "0c5c3d3ab541a6f03340d36d5b708f8d3b02c6db7386eeeef12e3de5fb4982d5"
+    }
+   ],
+   "rows_made": 621
+  },
+  {
    "@id": "wp:act/wiki-structure",
    "@type": "prov:Activity",
-   "dct:description": "the wiki community's own structure, as properties: each wiki claim's type of connection from its section headings (Westphall:Manual_of_Style/Connections; jobs/connection-types/types.txt), carried to appearances, lineage and links; continuity complications kept as claims that make no link; each work's format from its wiki categories or else Wikidata's instance of (jobs/formats/formats.txt); and the wiki's Noncontiguous, Disputed and Unsubstantiated connections categories (only_connection)",
+   "dct:description": "the wiki community's own structure, as properties: each wiki claim's type of connection from its section headings (Westphall:Manual_of_Style/Connections; jobs/connection-types/types.txt), carried to appearances, lineage and links; continuity complications kept as claims that make no link; each work's format from its wiki categories or else Wikidata's instance of (jobs/formats/formats.txt); and the wiki's Noncontiguous, Disputed and Unsubstantiated connections categories (only_connection); traits the rules single out (animated, anthology, reality, sketch comedy) from Wikidata's instance of and genre (jobs/formats/traits.txt)",
    "prov:wasAssociatedWith": [
     {
      "@id": "wp:agent/scripts"
@@ -911,15 +938,15 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "recorded_in_commit": "b9fafab",
+   "recorded_in_commit": "60ff2d6",
    "recorded_at": {
-    "@value": "2026-12-26T22:25:43-05:00",
+    "@value": "2026-12-26T23:06:03-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
     {
      "path": "tools/build_graph.py",
-     "sha256": "3262d8c8a0e1c4d2bc40efc63b215c7054445600977d48a4e24ee9710c34e4f3"
+     "sha256": "92f3bdfbd25ec9cd8bf2256842c69b88f85c7866b58dfa667b3d6d8fe6ef8006"
     },
     {
      "path": "model/derive.cypher",
@@ -932,6 +959,18 @@
     {
      "path": "jobs/formats/formats.txt",
      "sha256": "d2ba172150fd7f045fe8188cd6aed558f1032cccc6fb281bc90c883bbd3e42a2"
+    },
+    {
+     "path": "jobs/formats/traits.txt",
+     "sha256": "4b3c61cfbae301f15ea95c3bd2f6e25ea6ba2826ddcbf9fc0cf4aa51906f3c94"
+    },
+    {
+     "path": "extracted/wikidata/genres.jsonl",
+     "sha256": "50122733d4b52eb5f7aebd108757022490953514a9d05500d45e5e830085fb91"
+    },
+    {
+     "path": "tools/wikidata_facts.py",
+     "sha256": "23bed7697f743bb849e424809fc2d7a19daa09d12ea8a69f7e47470369f8ed21"
     },
     {
      "path": "extracted/fandom-westphall/passages.jsonl",
@@ -1038,15 +1077,15 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "recorded_in_commit": "1cabdd5",
+   "recorded_in_commit": "60ff2d6",
    "recorded_at": {
-    "@value": "2026-12-26T19:53:01-05:00",
+    "@value": "2026-12-26T23:06:03-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
     {
      "path": "tools/wikidata_facts.py",
-     "sha256": "8034661410b6b8306cc9aff5d7e0dd330bd601831f4cbc51dfe5d2c11ebe677f"
+     "sha256": "23bed7697f743bb849e424809fc2d7a19daa09d12ea8a69f7e47470369f8ed21"
     },
     {
      "path": "extracted/wikidata/work-facts.jsonl",
@@ -1092,9 +1131,9 @@
      "@id": "wp:act/wikidata-match"
     }
    ],
-   "recorded_in_commit": "b9fafab",
+   "recorded_in_commit": "60ff2d6",
    "recorded_at": {
-    "@value": "2026-12-26T22:25:43-05:00",
+    "@value": "2026-12-26T23:06:03-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
@@ -1104,7 +1143,7 @@
     },
     {
      "path": "tools/build_graph.py",
-     "sha256": "3262d8c8a0e1c4d2bc40efc63b215c7054445600977d48a4e24ee9710c34e4f3"
+     "sha256": "92f3bdfbd25ec9cd8bf2256842c69b88f85c7866b58dfa667b3d6d8fe6ef8006"
     }
    ]
   },
@@ -1171,6 +1210,9 @@
      "@id": "wp:act/episodes-match"
     },
     {
+     "@id": "wp:act/reading-fictional"
+    },
+    {
      "@id": "wp:act/wiki-structure"
     },
     {
@@ -1190,11 +1232,11 @@
     }
    ],
    "prov:endedAtTime": {
-    "@value": "2026-12-27T03:38:44+00:00",
+    "@value": "2026-12-27T04:56:26+00:00",
     "@type": "xsd:dateTime"
    },
-   "commit": "a9e7152",
-   "wp:inputsSha256": "f314a7c256274e99"
+   "commit": "9d52126",
+   "wp:inputsSha256": "e2875f618c6fdd2e"
   },
   {
    "@id": "wp:act/release",
@@ -1206,7 +1248,7 @@
    "prov:used": {
     "@id": "wp:act/build-graph"
    },
-   "commit": "a9e7152"
+   "commit": "9d52126"
   },
   {
    "@id": "wp:file/links.csv",
@@ -1237,7 +1279,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "5e4d3627b4f7773923214ebf95dc93e352f61ef1e19dff36343955df063e3c43",
+   "sha256": "e8506703b51f23e69c129dda726c92d12953677c37991048f046d84a3b1bd7a4",
    "rows": 55050
   },
   {
@@ -1269,7 +1311,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "79e38356c2e7d8ee11e577393e28b1ef36e44395c3a66de39574a1081c317144",
+   "sha256": "3dbcd7166a75154b3f05ee49ff511f16135c9c088d87539b5537a8f924ae3030",
    "rows": 4758
   },
   {
@@ -1333,7 +1375,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "bd7f0da7961bd034e39c18d9ad08df24c564858ecf31fbcaa950331f9ce110d1",
+   "sha256": "1e9d3c09c65587b28471cbd37020461a00e88b56fb521fe3058fce2104c867cc",
    "rows": 3586
   },
   {
@@ -1365,7 +1407,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "ddff180550b8265395953ea55a69f9ad012a6aa7f356bbfe79c605e0e87b2494",
+   "sha256": "bcc3633389d6d11ee7c14b6b1472487aa6fd7edb1a946bc69d881d2309a65129",
    "rows": 10380
   },
   {
@@ -1623,6 +1665,38 @@
    ],
    "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc",
    "rows": 0
+  },
+  {
+   "@id": "wp:file/wiki-differences.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/release"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "c4322e1fc6b8b5602495ec9d5393053f7e7fe3b97467d725b8f6810d8066afb6",
+   "rows": 973
   }
  ]
 }

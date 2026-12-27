@@ -1,4 +1,4 @@
-# Tommy Westphall universe: crossover graph (westphall-a9e7152)
+# Tommy Westphall universe: crossover graph (westphall-9d52126)
 
 **Status: request for comments.** A first public draft, open to challenge. Does it serve your purposes? See [Request for comments](#request-for-comments).
 
@@ -73,13 +73,15 @@ ones: noncontiguous, unsubstantiated and disputed, plus continuity complications
 so that each of those distinctions is a property you can filter on. A first step is in: each claim and link carries
 the wiki's type of connection (`connection_type`, `connection_types`), each work its format as the wiki's categories
 give it (`formats`) and the wiki's Noncontiguous, Disputed or Unsubstantiated category (`only_connection`), and
-continuity complications are kept for analysis. Gow and Crowe's rules on people, places, products and footage are not
-properties yet. Where any of this misreads the community's structure, say so.
+continuity complications are kept for analysis. Gow and Crowe's rules are properties too: `traits` (animated,
+anthology, reality, sketch comedy), `fictional` on places and brands, and `same_performer` for the rules that turn on
+the same actor; the README maps each rule to its property. `wiki-differences.csv` lists where the data and the wiki
+part. Where any of this misreads the community's structure, say so.
 
 Questions already raised: whether one character with different home works in different sources (The Punisher,
 James Bond, M, Moseby, Howard Sprague, Steve McGarrett) is one connector or several; how the people who made works
 (an author's or a studio's list) should be recorded (here they make no link: mode `author`); and which properties a
-work needs beyond its format (animated, anthology, reality and sketch series are not marked yet).
+work needs beyond its format and traits.
 
 ### 2. The correctness of the data
 
@@ -97,8 +99,8 @@ unsubstantiated or "non-Westphall" flagged clearly enough to keep or leave out a
 
 What would make it more useful, and what is noise? Each link already carries its kind, modes, role kinds, intents,
 sources, support and which work came first; episodes carry air dates; works carry years. Candidates not here yet
-include each work's network or channel, country, genre and creators, and the performer behind each appearance (now
-only in `asserts.csv`). Say which you would use, and for what.
+include each work's network or channel, country, genre and creators, and a fuller record of performers (only 642 appearances
+name one). Say which you would use, and for what.
 
 ## Using this repository
 
@@ -108,7 +110,7 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-a9e7152
+git -C data/westphall checkout westphall-9d52126
 ```
 
 The tables are UTF-8 CSV with a header row; lists inside a cell are joined with `;`. Start with `links.csv` (one
@@ -118,16 +120,16 @@ under the same licence: see Licence below.
 
 ## Downloads
 
-The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-a9e7152) of each tag rather than kept
+The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-9d52126) of each tag rather than kept
 in git:
 
-- [`westphall-a9e7152.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-a9e7152/westphall-a9e7152.sqlite.gz) (6.2 MB), sha256 `ac070b300751af09440e239967252585ed4628e402a567234e71bc48c4f1aec5`
-- [`westphall-a9e7152.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-a9e7152/westphall-a9e7152.rl.gz) (4.3 MB), sha256 `dd4cb9318d9a6e4d4f8a97372a720e6b90cf33fc2fae4174bb05c2380bb6425e`
+- [`westphall-9d52126.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-9d52126/westphall-9d52126.sqlite.gz) (6.2 MB), sha256 `a5055e1d3c8d65c78c5bbe7d55357da072a75583fdc53e0ae49b9100d247cbf5`
+- [`westphall-9d52126.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-9d52126/westphall-9d52126.rl.gz) (4.3 MB), sha256 `bf2a83bc2447eb259e233fc5a12ca8191c21f6bbdfd10c5a1f27365b62c251ab`
 
 The SQLite file has every table, typed, with `id` as the key, indexes on the joining columns, and a `release` table with the release's name, commit, licence and
 provenance. The Relate file is the release as a graph (works, connectors, appearances, episodes and links) for
 openCypher queries with [Relate](https://relatedb.ai): `gunzip` it and run `relate query "MATCH (w:Work) RETURN
-count(w)" -d westphall-a9e7152.rl`.
+count(w)" -d westphall-9d52126.rl`.
 
 ## Files
 
@@ -146,9 +148,10 @@ count(w)" -d westphall-a9e7152.rl`.
 | `wikidata-review-queue.csv` | 896 |
 | `wikidata-lineage-leads.csv` | 546 |
 | `reviews.csv` | 0 |
+| `wiki-differences.csv` | 973 |
 | `prov.jsonld` | |
 
-Every link in `links.csv` carries the properties to filter on: `kind` (character, brand, place, object, footage, other, lineage, noncontiguous), `modes` (how the
+The data records what the sources say; nothing in it is weighted or ranked. Every link in `links.csv` carries the properties to filter on: `kind` (character, brand, place, object, footage, other, lineage, noncontiguous), `modes` (how the
 connector appears in each work: in_character, mentioned, prop_or_logo, stock_footage, same_actor...), `role_kinds`
 (fictional, historical, legendary, generic, self...), `intents`, `disputed`, `outside` (a claim from a
 "non-Westphall" section), `connection_types` and `methods` (script, model, reading). An appearance with mode `author` (in `appearances.csv`: the wiki's lists
@@ -172,6 +175,31 @@ The wiki community's own structure is carried as it stands, to filter on as you 
   has none, Wikidata (which often says only "film (unspecified)"). A work the wiki files under two formats has both.
 - `only_connection` (works): the wiki files a work under Noncontiguous, Disputed or Unsubstantiated connections when
   that is its only connection to Westphall.
+- `traits` (works): animated, part animated, anthology, reality, sketch comedy, from Wikidata's "instance of" and
+  genre (the wiki has no categories for these); empty means not known, not "none".
+- `fictional` (places and brands in `connectors.csv`): true or false, by Claude's reading of each name and home work;
+  empty where the name alone does not say.
+- `performers` (appearances) and `same_performer` (links): the performer the source names, or Wikidata's cast gives;
+  `same_performer` is true when one performer plays the connector at both ends, false when both ends name different
+  performers, and empty when an end names none, which is most links: only 642 appearances name a performer.
+
+The [rules](https://tommywestphall.fandom.com/wiki/Westphall:Rules_for_the_Tommy_Westphall_Universe), as filters
+over these properties, if you want them:
+
+| Rule | Property |
+|---|---|
+| television series, miniseries and television films count; theatrical and direct-to-video films are kept on the wiki but not in Westphall | `formats` |
+| spin-offs count if they aired on their own; a backdoor pilot alone does not | `connection_types` (spin-off); backdoor pilots are not marked yet |
+| anthology, reality, sketch comedy and animated productions are not in Westphall | `traits` |
+| fictional characters count; Santa Claus and the like only when the same actor plays them | connector `role_kind` (legendary), `same_performer` |
+| real people as themselves do not count; a real person played by the same actor more than once does | `role_kinds` (self, historical), `same_performer` |
+| fictional places specific to a work count; real places do not | connector `kind` (place), `fictional` |
+| fictional products that matter to a work count; real products do not | connector `kind` (brand), `fictional` |
+| stock footage counts only if it implies a shared continuity | `modes` (stock_footage): recorded, never weighted |
+
+`wiki-differences.csv` lists where this data and the wiki part, for the wiki's editors to settle if they wish: pages
+filed under one category whose headings say another, claims read otherwise than their heading, headings outside the
+manual's types, and works that connect to others but have no wiki page.
 
 Lists are joined with `;`. Ids are stable from build to build: works by wiki page (`w…`) or by name (`u…`); facts
 (`a…` appearances, `l…` lineage) from what they identify.
@@ -229,10 +257,11 @@ queue jobs that ran it. Rows name their step: `generated_by` in `claims.csv` and
 `reviews.csv` is the log of people's reviews the build applied, reviewers by handle only. `croissant.json` describes the
 files for dataset catalogues and tools (Croissant 1.0). `VERSION.json` gives the commit and every file's sha256.
 
-## April 2
+## April 2, and 2028
 
 Tommy Westphall, the boy whose snow globe holds this whole universe, is autistic. This data is meant, in the end,
-to help promote World Autism Awareness Day, held every year on April 2.
+to help promote World Autism Awareness Day, held every year on April 2, and above all in 2028: forty years since the
+last episode of *St. Elsewhere* aired.
 
 - [World Autism Awareness Day](https://www.un.org/en/observances/autism-day) at the United Nations
 - [World Autism Awareness Day](https://en.wikipedia.org/wiki/World_Autism_Awareness_Day) on Wikipedia
