@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-9d52126:",
+  "wp": "urn:westphall:westphall-511d3d2:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -35,7 +35,7 @@
    "@id": "wp:agent/scripts",
    "@type": "prov:SoftwareAgent",
    "schema:name": "the project's scripts (tools/*.py)",
-   "commit": "9d52126",
+   "commit": "511d3d2",
    "prov:actedOnBehalfOf": {
     "@id": "wp:agent/maintainer"
    }
@@ -150,10 +150,10 @@
     "@type": "xsd:dateTime"
    },
    "prov:endedAtTime": {
-    "@value": "2026-12-27T03:03:25+00:00",
+    "@value": "2026-12-27T05:01:10+00:00",
     "@type": "xsd:dateTime"
    },
-   "rows_made": 99,
+   "rows_made": 100,
    "prov:used": [
     {
      "@id": "wp:source/fandom-westphall"
@@ -938,15 +938,15 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "recorded_in_commit": "60ff2d6",
+   "recorded_in_commit": "511d3d2",
    "recorded_at": {
-    "@value": "2026-12-26T23:06:03-05:00",
+    "@value": "2026-12-27T00:01:45-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
     {
      "path": "tools/build_graph.py",
-     "sha256": "92f3bdfbd25ec9cd8bf2256842c69b88f85c7866b58dfa667b3d6d8fe6ef8006"
+     "sha256": "7e0e14d6d664853da9a54f3a282843d66b4895d808d74cf0bb98c6e956bcd791"
     },
     {
      "path": "model/derive.cypher",
@@ -986,7 +986,7 @@
     }
    ],
    "rows_made": 249,
-   "note": "the mapping follows the wiki's headings and categories as written; the project pages were captured 2026-12-26"
+   "note": "the mapping follows the wiki's headings and categories as written; the project pages were captured 2026-12-26; Wikidata genres queried with work QIDs only, 2026-12-26; pages changed since the capture from the wiki's recent changes (tools/wiki_changes.py, no page text fetched)"
   },
   {
    "@id": "wp:act/episodes-imdb",
@@ -1131,9 +1131,9 @@
      "@id": "wp:act/wikidata-match"
     }
    ],
-   "recorded_in_commit": "60ff2d6",
+   "recorded_in_commit": "511d3d2",
    "recorded_at": {
-    "@value": "2026-12-26T23:06:03-05:00",
+    "@value": "2026-12-27T00:01:45-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
@@ -1143,7 +1143,7 @@
     },
     {
      "path": "tools/build_graph.py",
-     "sha256": "92f3bdfbd25ec9cd8bf2256842c69b88f85c7866b58dfa667b3d6d8fe6ef8006"
+     "sha256": "7e0e14d6d664853da9a54f3a282843d66b4895d808d74cf0bb98c6e956bcd791"
     }
    ]
   },
@@ -1232,11 +1232,11 @@
     }
    ],
    "prov:endedAtTime": {
-    "@value": "2026-12-27T04:56:26+00:00",
+    "@value": "2026-12-27T05:02:04+00:00",
     "@type": "xsd:dateTime"
    },
-   "commit": "9d52126",
-   "wp:inputsSha256": "e2875f618c6fdd2e"
+   "commit": "511d3d2",
+   "wp:inputsSha256": "cf7d5aa5d76c7f57"
   },
   {
    "@id": "wp:act/release",
@@ -1248,7 +1248,7 @@
    "prov:used": {
     "@id": "wp:act/build-graph"
    },
-   "commit": "9d52126"
+   "commit": "511d3d2"
   },
   {
    "@id": "wp:file/links.csv",
@@ -1279,7 +1279,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "e8506703b51f23e69c129dda726c92d12953677c37991048f046d84a3b1bd7a4",
+   "sha256": "e1c280e9c6e5a2e578cddc55914d7281de2105f907ed6e43d42d97283d3548d8",
    "rows": 55050
   },
   {
@@ -1407,7 +1407,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "bcc3633389d6d11ee7c14b6b1472487aa6fd7edb1a946bc69d881d2309a65129",
+   "sha256": "db0b09df6c7ed5a2917234903eeaac070ba71eb843d56f10a3a705e219e4519a",
    "rows": 10380
   },
   {
@@ -1471,7 +1471,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "6e22eff25d0957a59e3bca1dbf2039750bca81229c88f1ccfde6408592e01b25",
+   "sha256": "1b7ee45cddc3bf01a0c5f916093d80581a8c031258d1098c92f78817ed9d3887",
    "rows": 2508
   },
   {
@@ -1695,8 +1695,8 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "c4322e1fc6b8b5602495ec9d5393053f7e7fe3b97467d725b8f6810d8066afb6",
-   "rows": 973
+   "sha256": "b159404d0890bc6eed82fdd924c0719682bc54b1e0dc0472e00c16bcb9e86304",
+   "rows": 979
   }
  ]
 }

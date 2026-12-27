@@ -1,14 +1,14 @@
 {
- "name": "westphall-9d52126",
- "commit": "9d52126",
- "inputs_sha256": "e2875f618c6fdd2e",
- "built_at": "2026-12-27T04:56:26Z",
+ "name": "westphall-511d3d2",
+ "commit": "511d3d2",
+ "inputs_sha256": "cf7d5aa5d76c7f57",
+ "built_at": "2026-12-27T05:02:04Z",
  "reviews_applied": 0,
  "licence": "CC BY-SA 4.0",
  "files": {
   "links.csv": {
    "rows": 55050,
-   "sha256": "e8506703b51f23e69c129dda726c92d12953677c37991048f046d84a3b1bd7a4"
+   "sha256": "e1c280e9c6e5a2e578cddc55914d7281de2105f907ed6e43d42d97283d3548d8"
   },
   "works.csv": {
    "rows": 4758,
@@ -24,7 +24,7 @@
   },
   "appearances.csv": {
    "rows": 10380,
-   "sha256": "bcc3633389d6d11ee7c14b6b1472487aa6fd7edb1a946bc69d881d2309a65129"
+   "sha256": "db0b09df6c7ed5a2917234903eeaac070ba71eb843d56f10a3a705e219e4519a"
   },
   "episodes.csv": {
    "rows": 2003,
@@ -32,7 +32,7 @@
   },
   "lineage.csv": {
    "rows": 2508,
-   "sha256": "6e22eff25d0957a59e3bca1dbf2039750bca81229c88f1ccfde6408592e01b25"
+   "sha256": "1b7ee45cddc3bf01a0c5f916093d80581a8c031258d1098c92f78817ed9d3887"
   },
   "claims.csv": {
    "rows": 11158,
@@ -59,11 +59,11 @@
    "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc"
   },
   "wiki-differences.csv": {
-   "rows": 973,
-   "sha256": "c4322e1fc6b8b5602495ec9d5393053f7e7fe3b97467d725b8f6810d8066afb6"
+   "rows": 979,
+   "sha256": "b159404d0890bc6eed82fdd924c0719682bc54b1e0dc0472e00c16bcb9e86304"
   },
   "prov.jsonld": {
-   "sha256": "682110b3ff66bd8de4a4dde569380b1a79ff027e5282a153f180cb31ee3380a0"
+   "sha256": "0fa073ed9eaa90c2bd30fd4875572a440c180ef202fab071e896734e0dd2464f"
   }
  }
 }

@@ -45,18 +45,18 @@
  },
  "@type": "sc:Dataset",
  "conformsTo": "http://mlcommons.org/croissant/1.0",
- "name": "westphall-9d52126",
+ "name": "westphall-511d3d2",
  "description": "Which films and television shows are linked to St. Elsewhere by crossovers, spin-offs and shared characters, brands and places, with the evidence for each link and how it was read. Derived data only.",
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
- "version": "9d52126",
- "dateCreated": "2026-12-27T04:56:26Z",
+ "version": "511d3d2",
+ "dateCreated": "2026-12-27T05:02:04Z",
  "isLiveDataset": false,
  "creator": {
   "@type": "Organization",
   "name": "The Assembly",
   "description": "assembler"
  },
- "citeAs": "Tommy Westphall universe crossover graph, release westphall-9d52126. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
+ "citeAs": "Tommy Westphall universe crossover graph, release westphall-511d3d2. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
  "isBasedOn": [
   {
    "@type": "CreativeWork",
@@ -115,7 +115,7 @@
    "@id": "appearances.csv",
    "name": "appearances.csv",
    "contentUrl": "appearances.csv",
-   "sha256": "bcc3633389d6d11ee7c14b6b1472487aa6fd7edb1a946bc69d881d2309a65129",
+   "sha256": "db0b09df6c7ed5a2917234903eeaac070ba71eb843d56f10a3a705e219e4519a",
    "encodingFormat": "text/csv"
   },
   {
@@ -155,7 +155,7 @@
    "@id": "lineage.csv",
    "name": "lineage.csv",
    "contentUrl": "lineage.csv",
-   "sha256": "6e22eff25d0957a59e3bca1dbf2039750bca81229c88f1ccfde6408592e01b25",
+   "sha256": "1b7ee45cddc3bf01a0c5f916093d80581a8c031258d1098c92f78817ed9d3887",
    "encodingFormat": "text/csv"
   },
   {
@@ -163,7 +163,7 @@
    "@id": "links.csv",
    "name": "links.csv",
    "contentUrl": "links.csv",
-   "sha256": "e8506703b51f23e69c129dda726c92d12953677c37991048f046d84a3b1bd7a4",
+   "sha256": "e1c280e9c6e5a2e578cddc55914d7281de2105f907ed6e43d42d97283d3548d8",
    "encodingFormat": "text/csv"
   },
   {
@@ -179,7 +179,7 @@
    "@id": "prov.jsonld",
    "name": "prov.jsonld",
    "contentUrl": "prov.jsonld",
-   "sha256": "682110b3ff66bd8de4a4dde569380b1a79ff027e5282a153f180cb31ee3380a0",
+   "sha256": "0fa073ed9eaa90c2bd30fd4875572a440c180ef202fab071e896734e0dd2464f",
    "encodingFormat": "application/ld+json"
   },
   {
@@ -203,7 +203,7 @@
    "@id": "wiki-differences.csv",
    "name": "wiki-differences.csv",
    "contentUrl": "wiki-differences.csv",
-   "sha256": "c4322e1fc6b8b5602495ec9d5393053f7e7fe3b97467d725b8f6810d8066afb6",
+   "sha256": "b159404d0890bc6eed82fdd924c0719682bc54b1e0dc0472e00c16bcb9e86304",
    "encodingFormat": "text/csv"
   },
   {
@@ -613,6 +613,20 @@
       },
       "extract": {
        "column": "performers"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "appearances/performers_from",
+     "name": "performers_from",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "appearances.csv"
+      },
+      "extract": {
+       "column": "performers_from"
       }
      }
     }
@@ -1660,6 +1674,20 @@
       },
       "extract": {
        "column": "wikidata_order"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "lineage/backdoor_pilot",
+     "name": "backdoor_pilot",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "lineage.csv"
+      },
+      "extract": {
+       "column": "backdoor_pilot"
       }
      }
     }

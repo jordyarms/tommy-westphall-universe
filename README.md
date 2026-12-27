@@ -1,4 +1,4 @@
-# Tommy Westphall universe: crossover graph (westphall-9d52126)
+# Tommy Westphall universe: crossover graph (westphall-511d3d2)
 
 **Status: request for comments.** A first public draft, open to challenge. Does it serve your purposes? See [Request for comments](#request-for-comments).
 
@@ -99,8 +99,8 @@ unsubstantiated or "non-Westphall" flagged clearly enough to keep or leave out a
 
 What would make it more useful, and what is noise? Each link already carries its kind, modes, role kinds, intents,
 sources, support and which work came first; episodes carry air dates; works carry years. Candidates not here yet
-include each work's network or channel, country, genre and creators, and a fuller record of performers (only 642 appearances
-name one). Say which you would use, and for what.
+include each work's network or channel, country, genre and creators, and a fuller record of performers (fewer than one
+appearance in ten has one). Say which you would use, and for what.
 
 ## Using this repository
 
@@ -110,7 +110,7 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-9d52126
+git -C data/westphall checkout westphall-511d3d2
 ```
 
 The tables are UTF-8 CSV with a header row; lists inside a cell are joined with `;`. Start with `links.csv` (one
@@ -120,16 +120,16 @@ under the same licence: see Licence below.
 
 ## Downloads
 
-The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-9d52126) of each tag rather than kept
+The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-511d3d2) of each tag rather than kept
 in git:
 
-- [`westphall-9d52126.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-9d52126/westphall-9d52126.sqlite.gz) (6.2 MB), sha256 `a5055e1d3c8d65c78c5bbe7d55357da072a75583fdc53e0ae49b9100d247cbf5`
-- [`westphall-9d52126.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-9d52126/westphall-9d52126.rl.gz) (4.3 MB), sha256 `bf2a83bc2447eb259e233fc5a12ca8191c21f6bbdfd10c5a1f27365b62c251ab`
+- [`westphall-511d3d2.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-511d3d2/westphall-511d3d2.sqlite.gz) (6.2 MB), sha256 `837c711a837731b99287a2de7a43aed1bfd688a3eeb6952206f3e633b89f9519`
+- [`westphall-511d3d2.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-511d3d2/westphall-511d3d2.rl.gz) (4.3 MB), sha256 `e77771922ef88a4242427c229f28e6782fd66fc5d2c2297d2263cb59e77bc64f`
 
 The SQLite file has every table, typed, with `id` as the key, indexes on the joining columns, and a `release` table with the release's name, commit, licence and
 provenance. The Relate file is the release as a graph (works, connectors, appearances, episodes and links) for
 openCypher queries with [Relate](https://relatedb.ai): `gunzip` it and run `relate query "MATCH (w:Work) RETURN
-count(w)" -d westphall-9d52126.rl`.
+count(w)" -d westphall-511d3d2.rl`.
 
 ## Files
 
@@ -148,7 +148,7 @@ count(w)" -d westphall-9d52126.rl`.
 | `wikidata-review-queue.csv` | 896 |
 | `wikidata-lineage-leads.csv` | 546 |
 | `reviews.csv` | 0 |
-| `wiki-differences.csv` | 973 |
+| `wiki-differences.csv` | 979 |
 | `prov.jsonld` | |
 
 The data records what the sources say; nothing in it is weighted or ranked. Every link in `links.csv` carries the properties to filter on: `kind` (character, brand, place, object, footage, other, lineage, noncontiguous), `modes` (how the
@@ -179,9 +179,10 @@ The wiki community's own structure is carried as it stands, to filter on as you 
   genre (the wiki has no categories for these); empty means not known, not "none".
 - `fictional` (places and brands in `connectors.csv`): true or false, by Claude's reading of each name and home work;
   empty where the name alone does not say.
-- `performers` (appearances) and `same_performer` (links): the performer the source names, or Wikidata's cast gives;
+- `performers` (appearances) and `same_performer` (links): the performer the source names, else the cast member
+  whose character role in the work's Wikidata cast is the connector's name exactly (`performers_from`);
   `same_performer` is true when one performer plays the connector at both ends, false when both ends name different
-  performers, and empty when an end names none, which is most links: only 642 appearances name a performer.
+  performers, and empty when an end names none, which is most links: fewer than one appearance in ten has a performer.
 
 The [rules](https://tommywestphall.fandom.com/wiki/Westphall:Rules_for_the_Tommy_Westphall_Universe), as filters
 over these properties, if you want them:
@@ -189,7 +190,7 @@ over these properties, if you want them:
 | Rule | Property |
 |---|---|
 | television series, miniseries and television films count; theatrical and direct-to-video films are kept on the wiki but not in Westphall | `formats` |
-| spin-offs count if they aired on their own; a backdoor pilot alone does not | `connection_types` (spin-off); backdoor pilots are not marked yet |
+| spin-offs count if they aired on their own; a backdoor pilot alone does not | `connection_types` (spin-off), lineage `backdoor_pilot` (the pilot episodes, as the wiki names them); a pilot that never became a series has no work of its own on the wiki, so none here |
 | anthology, reality, sketch comedy and animated productions are not in Westphall | `traits` |
 | fictional characters count; Santa Claus and the like only when the same actor plays them | connector `role_kind` (legendary), `same_performer` |
 | real people as themselves do not count; a real person played by the same actor more than once does | `role_kinds` (self, historical), `same_performer` |
@@ -199,7 +200,8 @@ over these properties, if you want them:
 
 `wiki-differences.csv` lists where this data and the wiki part, for the wiki's editors to settle if they wish: pages
 filed under one category whose headings say another, claims read otherwise than their heading, headings outside the
-manual's types, and works that connect to others but have no wiki page.
+manual's types, works that connect to others but have no wiki page, and pages new or changed on the wiki since it
+was captured (checked against the wiki's recent changes at each release).
 
 Lists are joined with `;`. Ids are stable from build to build: works by wiki page (`w…`) or by name (`u…`); facts
 (`a…` appearances, `l…` lineage) from what they identify.
