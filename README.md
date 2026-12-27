@@ -1,11 +1,24 @@
-# Tommy Westphall universe: crossover graph (westphall-b6c1814)
+# Tommy Westphall universe: crossover graph (westphall-cf0c498)
 
-Released under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): see LICENSE (the licence) and NOTICE (attribution and changes), and Sources and attribution.
+Free to use, share and build on under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Which films and television shows are linked to *St. Elsewhere* by crossovers, spin-offs and shared characters,
-brands and places, with the evidence for each link and how it was read. This is derived data only: names, titles,
-identifiers and classifications, with the wiki sentence each wiki claim was read from (CC BY-SA). It holds no text
-from Gow and Crowe; every claim points to where it can be checked.
+*St. Elsewhere* ended in 1988 with a boy, Tommy Westphall, gazing into a snow globe that holds the hospital: the
+whole series, it seems, was his imagining. Its characters had crossed over into other shows, and those shows into
+others again, so all of them are in the snow globe too. This is that web as data: which films and television
+shows are linked, through crossovers, spin-offs and shared characters, brands and places, with the evidence for
+every link and how it was read. Every claim points back to where it can be checked.
+
+## Thanks
+
+Keith Gow and Ash Crowe charted this universe long before this graph. Their master list and crossover grid at
+[thetommywestphall.wordpress.com](https://thetommywestphall.wordpress.com/the-master-list/) showed that the
+Westphall universe could be worked out show by show and drawn as one connected map. This graph follows their lead,
+and their 2015 list and 2016 crossover key are among its sources. Their research is credited claim by claim. Their
+own words are not copied here, so read the lists themselves at their site.
+
+The contributors to the [Tommy Westphall Universe wiki](https://tommywestphall.fandom.com) wrote most of what this
+graph rests on, connection by connection. Thanks also to Wikidata and TVmaze, whose open data puts each work and
+episode in its place.
 
 ## Using this repository
 
@@ -15,13 +28,13 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-b6c1814
+git -C data/westphall checkout westphall-cf0c498
 ```
 
 The tables are UTF-8 CSV with a header row; lists inside a cell are joined with `;`. Start with `links.csv` (one
 row per link between two works, with the presets it belongs to) and `works.csv`; `appearances.csv`, `lineage.csv`
-and `claims.csv` hold the evidence behind each link. Anything built from this data must keep the attribution and
-share alike (CC BY-SA 4.0): see Sources and attribution below.
+and `claims.csv` hold the evidence behind each link. Whatever you build from it, credit the sources and share it
+under the same licence: see Licence below.
 
 ## Files
 
@@ -72,7 +85,16 @@ Nothing here is confirmed by a person yet (`status` unconfirmed). Corrections ar
 lists the works whose Wikidata item needs a person's check, and `wikidata-lineage-leads.csv` the sequels, prequels and
 spin-offs Wikidata has that the sources do not state.
 
-## Sources and attribution
+## Licence
+
+Use it, share it, change it and build on it, for any purpose, commercial or not. Two conditions come with it, both
+from [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit the sources (the list below, or NOTICE, does it), and
+share what you make from it under the same licence. The share-alike is the wiki's: this data quotes the wiki
+sentence each of its claims was read from, so a reader can see how every connection is made.
+
+`LICENSE` is the licence in full; `NOTICE` is the attribution and the changes made, ready to copy.
+
+## Sources
 
 - **Tommy Westphall Universe wiki (Fandom)** (Fandom contributors), https://tommywestphall.fandom.com: [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Used for claims read from page text; page titles.
 - **Gow and Crowe crossover grid key, 2016** (Keith Gow and Ash Crowe), https://thetommywestphall.wordpress.com/the-master-list/: All rights reserved. Used for claims read from the 2016 crossover grid key.
@@ -82,18 +104,10 @@ spin-offs Wikidata has that the sources do not state.
 - **TVmaze** (TVmaze contributors), https://www.tvmaze.com: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Used for episode titles, seasons, numbers and ids where Wikidata names no fitting episode.
 - **Wikidata** (Wikidata contributors), https://www.wikidata.org: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Used for item ids, labels, types, years and external ids of works.
 
-Each claim in `claims.csv` links to the wiki page at the revision it was read from (its history lists the authors),
-or to the Gow and Crowe file and page.
-
-Changes made: claims were taken from the sources' text (by script, by a self-hosted model, and in doubtful cases read by Claude), reduced to names, titles and classifications, matched to works and to Wikidata items, episodes matched to Wikidata episode items or TVmaze episodes, connector names spelt differently merged by reading, and combined into links between works. Each claim from the wiki quotes the wiki sentence it was read from (markup removed), with the page and revision, so a reader can see how a connection is made; no text from Gow and Crowe is reproduced, only a link to the page it came from.
-
-Facts and identifiers are not themselves copyrighted. The short pieces of the wiki's text are why this release is
-share-alike. Claims from the Gow and Crowe key are their research, credited here; none of their text is included.
-Wikidata is CC0; it is credited as a courtesy. Episode titles, seasons and numbers that Wikidata lacks come from
-TVmaze (https://www.tvmaze.com), under CC BY-SA 4.0; `episode_source` says which. IMDb ids for works that
-Wikidata gives none, and for episodes, are there only to link back to IMDb: they were matched (by title, year,
-series, season and number) against IMDb's non-commercial datasets
-(https://developer.imdb.com/non-commercial-datasets/), and no other IMDb data is included.
+Each claim in `claims.csv` links to the wiki page at the revision it was read from, whose history lists its
+authors, or to the Gow and Crowe page it came from. Episode details that Wikidata lacks come from TVmaze;
+`episode_source` says which. IMDb ids are links back to IMDb, matched with IMDb's non-commercial datasets; no other
+IMDb data is included.
 
 ## Provenance
 
