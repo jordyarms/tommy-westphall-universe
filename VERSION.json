@@ -1,46 +1,46 @@
 {
- "name": "westphall-08aa93b",
- "commit": "08aa93b",
- "inputs_sha256": "87d817f99ba88ec8",
- "built_at": "2026-12-27T03:07:50Z",
+ "name": "westphall-a9e7152",
+ "commit": "a9e7152",
+ "inputs_sha256": "f314a7c256274e99",
+ "built_at": "2026-12-27T03:38:44Z",
  "reviews_applied": 0,
  "licence": "CC BY-SA 4.0",
  "files": {
   "links.csv": {
-   "rows": 55051,
-   "sha256": "e563352f26a145a35cc9a48138d4af8983b27420d65a3e17c1309834e3c438fe"
+   "rows": 55050,
+   "sha256": "5e4d3627b4f7773923214ebf95dc93e352f61ef1e19dff36343955df063e3c43"
   },
   "works.csv": {
    "rows": 4758,
-   "sha256": "d178cc089f19a6651891aae7231cc77576f95d7b65d430a4f220c2913a442284"
+   "sha256": "79e38356c2e7d8ee11e577393e28b1ef36e44395c3a66de39574a1081c317144"
   },
   "not-works.csv": {
    "rows": 40,
    "sha256": "54f912431cc4cca700f266d6cfa331d42ca1141478695c360e92a321282601ad"
   },
   "connectors.csv": {
-   "rows": 3587,
-   "sha256": "11c42cae8634e03d233981bfbf8f97e1987db80630fc2fdc58fc0c1df2640936"
+   "rows": 3586,
+   "sha256": "bd7f0da7961bd034e39c18d9ad08df24c564858ecf31fbcaa950331f9ce110d1"
   },
   "appearances.csv": {
-   "rows": 10382,
-   "sha256": "7b14699c7e6b3ed434e3ed6d5eec9d4170a1cf933b42009973dddeb370efdba0"
+   "rows": 10380,
+   "sha256": "ddff180550b8265395953ea55a69f9ad012a6aa7f356bbfe79c605e0e87b2494"
   },
   "episodes.csv": {
-   "rows": 2004,
-   "sha256": "bd7b338f2c9fbb0d4a3260792025c95844c684e345536b08b1597bdf44791113"
+   "rows": 2003,
+   "sha256": "7dc2ae6be4a3c760996b11f0f4a9551df59cc39e59c13d31bf6f4f45a48e3439"
   },
   "lineage.csv": {
    "rows": 2508,
-   "sha256": "206eb122a9153e153e41a66c3ab75b4352b766f01bc5a635212c9aa3c5f49de4"
+   "sha256": "6e22eff25d0957a59e3bca1dbf2039750bca81229c88f1ccfde6408592e01b25"
   },
   "claims.csv": {
-   "rows": 10909,
-   "sha256": "697f5678a79ff43661b5aec1524d1005996ee7e80358a7fa85fe903192cdbb3d"
+   "rows": 11158,
+   "sha256": "9a3379e7591ccd069c27a6e85eab8df428ee51a6e58136883034262f6ac2de2f"
   },
   "asserts.csv": {
    "rows": 19443,
-   "sha256": "30724aed28edd3ef4795907a34058fe85de3c1f7567a93a796da4aa635968fe8"
+   "sha256": "281e8b329efdf23668a31bbc9d777b17562b7dcb95a79ee826066544dbf3532b"
   },
   "sources.csv": {
    "rows": 7,
@@ -59,10 +59,7 @@
    "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc"
   },
   "prov.jsonld": {
-   "sha256": "9e08f596a4d0116fc79b6f239677f209ebd36fb2e1ad6ce235076862fcac41c1"
-  },
-  "profiles.json": {
-   "sha256": "dc0f970a2d3e103e892160526f271e919804b3d6be76e03a00506bc7964c3d4e"
+   "sha256": "2cc3206350d10c45e21b0a0c8bfda463321fa04411e81561245dc9927a574513"
   }
  }
 }

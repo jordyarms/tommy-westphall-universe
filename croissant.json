@@ -45,18 +45,18 @@
  },
  "@type": "sc:Dataset",
  "conformsTo": "http://mlcommons.org/croissant/1.0",
- "name": "westphall-08aa93b",
+ "name": "westphall-a9e7152",
  "description": "Which films and television shows are linked to St. Elsewhere by crossovers, spin-offs and shared characters, brands and places, with the evidence for each link and how it was read. Derived data only.",
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
- "version": "08aa93b",
- "dateCreated": "2026-12-27T03:07:50Z",
+ "version": "a9e7152",
+ "dateCreated": "2026-12-27T03:38:44Z",
  "isLiveDataset": false,
  "creator": {
   "@type": "Organization",
   "name": "The Assembly",
   "description": "assembler"
  },
- "citeAs": "Tommy Westphall universe crossover graph, release westphall-08aa93b. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
+ "citeAs": "Tommy Westphall universe crossover graph, release westphall-a9e7152. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
  "isBasedOn": [
   {
    "@type": "CreativeWork",
@@ -115,7 +115,7 @@
    "@id": "appearances.csv",
    "name": "appearances.csv",
    "contentUrl": "appearances.csv",
-   "sha256": "7b14699c7e6b3ed434e3ed6d5eec9d4170a1cf933b42009973dddeb370efdba0",
+   "sha256": "ddff180550b8265395953ea55a69f9ad012a6aa7f356bbfe79c605e0e87b2494",
    "encodingFormat": "text/csv"
   },
   {
@@ -123,7 +123,7 @@
    "@id": "asserts.csv",
    "name": "asserts.csv",
    "contentUrl": "asserts.csv",
-   "sha256": "30724aed28edd3ef4795907a34058fe85de3c1f7567a93a796da4aa635968fe8",
+   "sha256": "281e8b329efdf23668a31bbc9d777b17562b7dcb95a79ee826066544dbf3532b",
    "encodingFormat": "text/csv"
   },
   {
@@ -131,7 +131,7 @@
    "@id": "claims.csv",
    "name": "claims.csv",
    "contentUrl": "claims.csv",
-   "sha256": "697f5678a79ff43661b5aec1524d1005996ee7e80358a7fa85fe903192cdbb3d",
+   "sha256": "9a3379e7591ccd069c27a6e85eab8df428ee51a6e58136883034262f6ac2de2f",
    "encodingFormat": "text/csv"
   },
   {
@@ -139,7 +139,7 @@
    "@id": "connectors.csv",
    "name": "connectors.csv",
    "contentUrl": "connectors.csv",
-   "sha256": "11c42cae8634e03d233981bfbf8f97e1987db80630fc2fdc58fc0c1df2640936",
+   "sha256": "bd7f0da7961bd034e39c18d9ad08df24c564858ecf31fbcaa950331f9ce110d1",
    "encodingFormat": "text/csv"
   },
   {
@@ -147,7 +147,7 @@
    "@id": "episodes.csv",
    "name": "episodes.csv",
    "contentUrl": "episodes.csv",
-   "sha256": "bd7b338f2c9fbb0d4a3260792025c95844c684e345536b08b1597bdf44791113",
+   "sha256": "7dc2ae6be4a3c760996b11f0f4a9551df59cc39e59c13d31bf6f4f45a48e3439",
    "encodingFormat": "text/csv"
   },
   {
@@ -155,7 +155,7 @@
    "@id": "lineage.csv",
    "name": "lineage.csv",
    "contentUrl": "lineage.csv",
-   "sha256": "206eb122a9153e153e41a66c3ab75b4352b766f01bc5a635212c9aa3c5f49de4",
+   "sha256": "6e22eff25d0957a59e3bca1dbf2039750bca81229c88f1ccfde6408592e01b25",
    "encodingFormat": "text/csv"
   },
   {
@@ -163,7 +163,7 @@
    "@id": "links.csv",
    "name": "links.csv",
    "contentUrl": "links.csv",
-   "sha256": "e563352f26a145a35cc9a48138d4af8983b27420d65a3e17c1309834e3c438fe",
+   "sha256": "5e4d3627b4f7773923214ebf95dc93e352f61ef1e19dff36343955df063e3c43",
    "encodingFormat": "text/csv"
   },
   {
@@ -176,18 +176,10 @@
   },
   {
    "@type": "cr:FileObject",
-   "@id": "profiles.json",
-   "name": "profiles.json",
-   "contentUrl": "profiles.json",
-   "sha256": "dc0f970a2d3e103e892160526f271e919804b3d6be76e03a00506bc7964c3d4e",
-   "encodingFormat": "application/json"
-  },
-  {
-   "@type": "cr:FileObject",
    "@id": "prov.jsonld",
    "name": "prov.jsonld",
    "contentUrl": "prov.jsonld",
-   "sha256": "9e08f596a4d0116fc79b6f239677f209ebd36fb2e1ad6ce235076862fcac41c1",
+   "sha256": "2cc3206350d10c45e21b0a0c8bfda463321fa04411e81561245dc9927a574513",
    "encodingFormat": "application/ld+json"
   },
   {
@@ -227,7 +219,7 @@
    "@id": "works.csv",
    "name": "works.csv",
    "contentUrl": "works.csv",
-   "sha256": "d178cc089f19a6651891aae7231cc77576f95d7b65d430a4f220c2913a442284",
+   "sha256": "79e38356c2e7d8ee11e577393e28b1ef36e44395c3a66de39574a1081c317144",
    "encodingFormat": "text/csv"
   }
  ],
@@ -561,6 +553,20 @@
     },
     {
      "@type": "cr:Field",
+     "@id": "appearances/connection_types",
+     "name": "connection_types",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "appearances.csv"
+      },
+      "extract": {
+       "column": "connection_types"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
      "@id": "appearances/methods",
      "name": "methods",
      "dataType": "sc:Text",
@@ -879,6 +885,20 @@
       },
       "extract": {
        "column": "kind"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claims/connection_type",
+     "name": "connection_type",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "claims.csv"
+      },
+      "extract": {
+       "column": "connection_type"
       }
      }
     },
@@ -1510,6 +1530,20 @@
     },
     {
      "@type": "cr:Field",
+     "@id": "lineage/connection_types",
+     "name": "connection_types",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "lineage.csv"
+      },
+      "extract": {
+       "column": "connection_types"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
      "@id": "lineage/methods",
      "name": "methods",
      "dataType": "sc:Text",
@@ -1774,6 +1808,20 @@
     },
     {
      "@type": "cr:Field",
+     "@id": "links/connection_types",
+     "name": "connection_types",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "links.csv"
+      },
+      "extract": {
+       "column": "connection_types"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
      "@id": "links/methods",
      "name": "methods",
      "dataType": "sc:Text",
@@ -1913,34 +1961,6 @@
       },
       "extract": {
        "column": "earlier"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/in_strict",
-     "name": "in_strict",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "in_strict"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/in_intended",
-     "name": "in_intended",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "in_intended"
       }
      }
     }
@@ -3035,6 +3055,48 @@
       },
       "extract": {
        "column": "year"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "works/formats",
+     "name": "formats",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "works.csv"
+      },
+      "extract": {
+       "column": "formats"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "works/format_from",
+     "name": "format_from",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "works.csv"
+      },
+      "extract": {
+       "column": "format_from"
+      }
+     }
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "works/only_connection",
+     "name": "only_connection",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "works.csv"
+      },
+      "extract": {
+       "column": "only_connection"
       }
      }
     }
