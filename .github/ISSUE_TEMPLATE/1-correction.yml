@@ -1,5 +1,5 @@
 name: Correction
-description: A link, appearance, sequel or Wikidata match that is wrong, or right but described wrongly
+description: An occurrence, episode, universe, figment or Wikidata match that is wrong, or right but described wrongly
 title: "Correction: "
 labels: [correction]
 body:
@@ -7,13 +7,13 @@ body:
     id: what
     attributes:
       label: What is it?
-      options: [a link between two works, an appearance (a connector in a work), a sequel, prequel or spin-off, "a work's Wikidata item", a connector (character, brand or place), something else]
+      options: [an occurrence (a figment in a work or episode), "a figment (character, place, brand, universe...)", a sequel, prequel or spin-off (a universe), "a work's Wikidata item or other id", an episode, something else]
     validations: {required: true}
   - type: input
-    id: ids
+    id: urns
     attributes:
-      label: Ids
-      description: "From the CSV files: an appearance (a...), lineage (l...), work (w... or u...) or connector id, or the two works of a link"
+      label: urn
+      description: "The urn of the node, from the files (urn:westphall:...), or the titles of the works"
     validations: {required: true}
   - type: dropdown
     id: verdict
@@ -25,7 +25,7 @@ body:
     id: change
     attributes:
       label: What should change, and why
-      description: "For a description: which field (mode, role, episode, kind, Wikidata item...) and its right value"
+      description: "For a description: which label or property (kind, episode, derivation, Wikidata item...) and its right value"
     validations: {required: true}
   - type: input
     id: evidence

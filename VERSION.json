@@ -1,69 +1,112 @@
 {
- "name": "westphall-511d3d2",
- "commit": "511d3d2",
- "inputs_sha256": "cf7d5aa5d76c7f57",
- "built_at": "2026-12-27T05:02:04Z",
- "reviews_applied": 0,
+ "name": "westphall-f502e45",
+ "commit": "f502e45",
+ "model": "draft 4.5",
+ "source_release": "westphall-5d27e8d",
  "licence": "CC BY-SA 4.0",
  "files": {
-  "links.csv": {
-   "rows": 55050,
-   "sha256": "e1c280e9c6e5a2e578cddc55914d7281de2105f907ed6e43d42d97283d3548d8"
+  "edges/asserts.csv": {
+   "rows": 23217,
+   "sha256": "a92d45ebf43b63009838b4b59ca924aefb8d885f81156376dfe6bed0394c2854"
   },
-  "works.csv": {
-   "rows": 4758,
-   "sha256": "3dbcd7166a75154b3f05ee49ff511f16135c9c088d87539b5537a8f924ae3030"
+  "edges/contains.csv": {
+   "rows": 11874,
+   "sha256": "6f8bf94fe858f1b9ef88b0c20ba546b3692f1d04162b0d3eed75e452c667b6d4"
   },
-  "not-works.csv": {
-   "rows": 40,
-   "sha256": "54f912431cc4cca700f266d6cfa331d42ca1141478695c360e92a321282601ad"
+  "edges/from.csv": {
+   "rows": 11754,
+   "sha256": "8d96f168437d35737f3bf703524fb62968de60981950072eefbe473267e6e491"
   },
-  "connectors.csv": {
-   "rows": 3586,
-   "sha256": "1e9d3c09c65587b28471cbd37020461a00e88b56fb521fe3058fce2104c867cc"
+  "edges/has_part.csv": {
+   "rows": 2055,
+   "sha256": "ea3aab66694f432ee5e531a7743cf388087ed51a71f0ac52cb0ff878dbe8c8c4"
   },
-  "appearances.csv": {
-   "rows": 10380,
-   "sha256": "db0b09df6c7ed5a2917234903eeaac070ba71eb843d56f10a3a705e219e4519a"
+  "edges/made_by.csv": {
+   "rows": 23112,
+   "sha256": "5a2aa56d2b81dc3e773238773acc0a31296a008164fadc80b988707c3e2439b7"
   },
-  "episodes.csv": {
-   "rows": 2003,
-   "sha256": "7dc2ae6be4a3c760996b11f0f4a9551df59cc39e59c13d31bf6f4f45a48e3439"
+  "edges/originates.csv": {
+   "rows": 3350,
+   "sha256": "167c10fefba437745e8a59f5b89a01b08b4c7c72972276f285b6cb22bdf7665e"
   },
-  "lineage.csv": {
-   "rows": 2508,
-   "sha256": "1b7ee45cddc3bf01a0c5f916093d80581a8c031258d1098c92f78817ed9d3887"
+  "edges/presents.csv": {
+   "rows": 11791,
+   "sha256": "b5e1f39560e38673a827c76690fb72bc53c9fdac547b6fe80c7a0d5be5b557f2"
   },
-  "claims.csv": {
-   "rows": 11158,
-   "sha256": "9a3379e7591ccd069c27a6e85eab8df428ee51a6e58136883034262f6ac2de2f"
+  "edges/raised_on.csv": {
+   "rows": 1240,
+   "sha256": "48c2a02dc4b7ed23c362be99c261ebb188c57aa97c2b7531fece9b6d168b0437"
   },
-  "asserts.csv": {
-   "rows": 19443,
-   "sha256": "281e8b329efdf23668a31bbc9d777b17562b7dcb95a79ee826066544dbf3532b"
+  "edges/recorded_in.csv": {
+   "rows": 27,
+   "sha256": "a9ae8681c5a1de596bb5942f16dcb8ba36f57591f1ce5fbcff6b391f13bee28e"
   },
-  "sources.csv": {
+  "nodes/claim.csv": {
+   "rows": 11754,
+   "sha256": "bf80c4fc84ef5abf09c3d996337fe33b2221aa62d9315ed4448ccff88aca1325"
+  },
+  "nodes/episode.csv": {
+   "rows": 2055,
+   "sha256": "d2f749476746e915e7a640a9ea661b484ae00ab37929c8c0f535b15ce43164fd"
+  },
+  "nodes/figment.csv": {
+   "rows": 4072,
+   "sha256": "6cad8e936cbc38e430e563d6513ca87292233a1b6da9928ee5e8d03e97f5cfd0"
+  },
+  "nodes/occurrence.csv": {
+   "rows": 11791,
+   "sha256": "c0bdb011d33d9d2ccdf4cbcb8e110a522971664d760e60cee2145e14e85824d0"
+  },
+  "nodes/question.csv": {
+   "rows": 1048,
+   "sha256": "df0398181e354bd832d3b19a09ee45088d1931ac7e60317ad90e50e1ec547cf5"
+  },
+  "nodes/release.csv": {
+   "rows": 1,
+   "sha256": "6b403ffc34575a2611b79cb967f6df34adb7c318f21cfa6dc5209c80a3f04c26"
+  },
+  "nodes/source.csv": {
    "rows": 7,
-   "sha256": "eebb85b36aab6afa4f5b3c378095071dc0c46724325c39b0de9c697112b028b6"
+   "sha256": "0657a309919961a2b20e0cc18738ad2933c531965421f9edf9f3fa91d6582d02"
   },
-  "wikidata-review-queue.csv": {
-   "rows": 896,
-   "sha256": "db9716dc9b92fb3cba368a424d29ed3f4f6d5415631552600002ef4e8fabe22a"
+  "nodes/step.csv": {
+   "rows": 27,
+   "sha256": "bf43a1b08088e49995e752042833cf9fe45a0996172f40c326ba4ab71d61a910"
   },
-  "wikidata-lineage-leads.csv": {
-   "rows": 546,
-   "sha256": "5031a18ffb8449f8208d42f5ab67d6eb14864822999b9caee842f15d4d848945"
+  "nodes/work.csv": {
+   "rows": 4758,
+   "sha256": "2c3fa672524a71080a9624b03ca3ebd405bf29d32b225cf09521b94ed9fdbced"
   },
-  "reviews.csv": {
-   "rows": 0,
-   "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc"
+  "model.arrows.json": {
+   "sha256": "ad03c880190cee3f7c7e37fb948263d71b02f6ae367c70393a8efadcfff7210b"
   },
-  "wiki-differences.csv": {
-   "rows": 979,
-   "sha256": "b159404d0890bc6eed82fdd924c0719682bc54b1e0dc0472e00c16bcb9e86304"
+  "README.md": {
+   "sha256": "8c5b642d2565bf9ced28666b69051e04efed03e3df099a94ac6fa2cb8a2fc44c"
+  },
+  "LICENSE": {
+   "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+  },
+  "NOTICE": {
+   "sha256": "5e5daad85af90bc76d722d1b5e2982c1fd36d8fefd8b198fca9e4ca21fa3193c"
   },
   "prov.jsonld": {
-   "sha256": "0fa073ed9eaa90c2bd30fd4875572a440c180ef202fab071e896734e0dd2464f"
+   "sha256": "e00d4030bb1d4f679ab88bf2449e223f04f7d71f4a987a73b22d2bd185bcde9a"
+  },
+  "croissant.json": {
+   "sha256": "3e48db147dc8e6abc4cd6b178f91647e9a93760a66e0832c2f1ed0ef2ae38178"
+  },
+  "report.json": {
+   "sha256": "b2a416ebe85f234fc1fcda59ca926f59207d2766161b109a179d2b24a568075c"
+  }
+ },
+ "downloads": {
+  "westphall-f502e45.rl.gz": {
+   "bytes": 2020804,
+   "sha256": "df09a1fb9ba3933d302d55bf47ea48e7829ea7f346c0399e9abd4b355d3efc78"
+  },
+  "westphall-f502e45.sqlite.gz": {
+   "bytes": 4021040,
+   "sha256": "7bb54c4ffa1c904e6fe9ab1e2de861189828527bbcdb89973b394ec7cd65fca6"
   }
  }
 }

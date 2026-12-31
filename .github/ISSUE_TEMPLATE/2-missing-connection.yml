@@ -1,5 +1,5 @@
 name: Missing connection
-description: Two works the sources link that this graph does not
+description: Two works the sources connect that this graph does not
 title: "Missing: "
 labels: [missing]
 body:
@@ -7,13 +7,13 @@ body:
     id: works
     attributes:
       label: The two works
-      description: Titles, and ids from works.csv if they are there
+      description: Titles, and urns from nodes/work.csv if they are there
     validations: {required: true}
   - type: input
-    id: connector
+    id: figment
     attributes:
       label: What connects them
-      description: The character, brand, place or object, or sequel, prequel or spin-off
+      description: The character, place, brand, object or other figment, or the sequel, prequel or spin-off
     validations: {required: true}
   - type: input
     id: where
@@ -24,5 +24,5 @@ body:
     id: source
     attributes:
       label: Where it is said
-      description: The wiki page, Gow and Crowe's list, or another source
+      description: The wiki page, Gow and Crowe's key, or another source
     validations: {required: true}

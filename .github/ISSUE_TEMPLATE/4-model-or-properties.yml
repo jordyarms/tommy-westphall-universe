@@ -1,0 +1,17 @@
+name: The model or its properties
+description: Whether the nodes, labels, relationships and properties are the right ones, or what to add or take away
+title: "Model: "
+labels: [rfc, schema]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: About
+      options: ["the model (works, episodes, figments, occurrences, claims, questions)", "the labels (kinds of work, figment and occurrence)", a property to add, a property to take away or change, something else]
+    validations: {required: true}
+  - type: textarea
+    id: view
+    attributes:
+      label: What you propose, and why
+      description: What it would let you do, or what it gets in the way of
+    validations: {required: true}

@@ -1,0 +1,2450 @@
+{
+ "files": {
+  "nodes/work.csv": 4758,
+  "nodes/episode.csv": 2055,
+  "nodes/figment.csv": 4072,
+  "nodes/occurrence.csv": 11791,
+  "nodes/claim.csv": 11754,
+  "nodes/source.csv": 7,
+  "nodes/step.csv": 27,
+  "nodes/release.csv": 1,
+  "nodes/question.csv": 1048,
+  "edges/asserts.csv": 23217,
+  "edges/contains.csv": 11874,
+  "edges/from.csv": 11754,
+  "edges/has_part.csv": 2055,
+  "edges/made_by.csv": 23112,
+  "edges/originates.csv": 3350,
+  "edges/presents.csv": 11791,
+  "edges/raised_on.csv": 1240,
+  "edges/recorded_in.csv": 27
+ },
+ "wikidata matches dropped (automatic, to an episode, company, list or meteor shower)": {
+  "works": 16
+ },
+ "work forms": {
+  "no form known": 205,
+  "from type, no format": 1
+ },
+ "work formats with no label": {
+  "television (unspecified)": 6,
+  "television pilot": 1
+ },
+ "episodes": {
+  "stories in parts, split": 26
+ },
+ "figments merged": {
+  "claim-scoped: same name, kind and works": 93
+ },
+ "figments labelled by reading": {
+  "Universe": 40,
+  "Organization": 11,
+  "Concept": 47,
+  "Brand": 12,
+  "Character": 80,
+  "Object": 9,
+  "Event": 28,
+  "Place": 6,
+  "Event;Nonfiction": 6,
+  "Person;Nonfiction": 3,
+  "Brand;Nonfiction": 4,
+  "ConceptDesign": 1
+ },
+ "figments with no kind label": {
+  "not a figment (its claims name works but no figment)": 112,
+  "unsettled by reading": 14
+ },
+ "figments from not-works": {
+  "thing": 20,
+  "event": 7,
+  "character": 12,
+  "franchise": 1
+ },
+ "occurrences excluded": {
+  "its figment was read as no figment: a Question asks what connects the works": 255,
+  "author (analysis only)": 86,
+  "in a name read as not a work": 35,
+  "... of which in one work only (no question)": 7
+ },
+ "occurrence modes with no label": {
+  "other": 139
+ },
+ "occurrences of a named universe, carried": {
+  "prop_or_logo": 66,
+  "other": 61,
+  "in_character": 15,
+  "mentioned": 4
+ },
+ "occurrences labelled by reading": {
+  "Appearance": 25,
+  "Performance": 1,
+  "Mention": 1
+ },
+ "occurrences": {
+  "appearances kept": 10004,
+  "merged into another (same figment and work or episode)": 657
+ },
+ "lineage": {
+  "no direction: the earlier work as the original": 831,
+  "no direction or year order: both originate the universe": 72,
+  "works in a cycle of lineage": 63,
+  "immediate parent not kept (the parent has a parent of its own)": 679
+ },
+ "lineage excluded": {
+  "fewer than two works": 2,
+  "the same work at both ends": 3,
+  "new canon with no direction or year order": 3,
+  "an end is not a work": 2
+ },
+ "carried by": {
+  "character already occurs in the new work": 21,
+  "lineage not kept or with no direction": 6
+ },
+ "asserts": {
+  "to an occurrence": 15873,
+  "to a universe's occurrences": 3104
+ },
+ "asserts excluded": {
+  "its appearance was excluded": 454,
+  "its lineage was excluded": 12
+ },
+ "claims": {
+  "split by reading step": 50
+ },
+ "wikidata lineage": {
+  "claims": 546
+ },
+ "questions": {
+  "wikidata match": 848,
+  "wikidata match (an automatic match to an episode, company, list or meteor shower was dropped)": 16,
+  "what connects (a claim names both works, no figment)": 87,
+  "what connects (a claim names the works, read as no figment)": 92,
+  "what figment (a reading left it unsettled)": 5
+ },
+ "figments dropped (nothing presents them, no home)": {
+  "claim": 65,
+  "name": 56,
+  "named where a work was expected": 40
+ },
+ "reviews": {
+  "rows": 0
+ },
+ "checks": {
+  "occurrences": 11791,
+  "occurrences not presenting exactly one figment": 0,
+  "occurrences with no container": 0,
+  "occurrences no claim asserts": 0
+ },
+ "relate": {
+  "check": false,
+  "store": "westphall.rl",
+  "nodes": 35513,
+  "relationships": 88420,
+  "nodes_by_label": {
+   "Appearance": 4356,
+   "Brand": 272,
+   "Carried": 1875,
+   "Character": 2080,
+   "Claim": 11754,
+   "Concept": 47,
+   "ConceptDesign": 1,
+   "DirectToVideo": 30,
+   "Episode": 2055,
+   "Event": 34,
+   "Figment": 4072,
+   "Film": 2854,
+   "Footage": 41,
+   "Mention": 1450,
+   "Miniseries": 44,
+   "Nonfiction": 177,
+   "Object": 477,
+   "Occurrence": 11791,
+   "Organization": 11,
+   "Performance": 67,
+   "Person": 36,
+   "Place": 369,
+   "Prop": 3238,
+   "Question": 1048,
+   "Release": 1,
+   "Series": 1694,
+   "ShortFilm": 93,
+   "Source": 7,
+   "Step": 27,
+   "TVFilm": 313,
+   "TVSpecial": 2,
+   "Universe": 740,
+   "WebSeries": 3,
+   "Work": 4758
+  },
+  "relationships_by_type": {
+   "ASSERTS": 23217,
+   "CONTAINS": 11874,
+   "FROM": 11754,
+   "HAS_PART": 2055,
+   "MADE_BY": 23112,
+   "ORIGINATES": 3350,
+   "PRESENTS": 11791,
+   "RAISED_ON": 1240,
+   "RECORDED_IN": 27
+  },
+  "indexes": [],
+  "schema": [
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/work.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "year",
+      "type": "int"
+     },
+     {
+      "name": "form_from",
+      "type": "string"
+     },
+     {
+      "name": "traits",
+      "type": "string"
+     },
+     {
+      "name": "on_wiki",
+      "type": "boolean"
+     },
+     {
+      "name": "wiki_url",
+      "type": "string"
+     },
+     {
+      "name": "only_connection",
+      "type": "string"
+     },
+     {
+      "name": "wikidata_status",
+      "type": "string"
+     },
+     {
+      "name": "urns",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/episode.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "type": "int"
+     },
+     {
+      "name": "number",
+      "type": "int"
+     },
+     {
+      "name": "aired",
+      "type": "string"
+     },
+     {
+      "name": "source",
+      "type": "string"
+     },
+     {
+      "name": "urns",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/figment.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "scope",
+      "type": "string"
+     },
+     {
+      "name": "role_kind",
+      "type": "string"
+     },
+     {
+      "name": "wiki_url",
+      "type": "string"
+     },
+     {
+      "name": "urns",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/occurrence.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "derivation",
+      "type": "string"
+     },
+     {
+      "name": "backdoor_pilot",
+      "type": "string"
+     },
+     {
+      "name": "intent",
+      "type": "string"
+     },
+     {
+      "name": "intent_basis",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/claim.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "section",
+      "type": "string"
+     },
+     {
+      "name": "quote",
+      "type": "string"
+     },
+     {
+      "name": "quote_context",
+      "type": "string"
+     },
+     {
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "name": "connection_type",
+      "type": "string"
+     },
+     {
+      "name": "reviewer",
+      "type": "string"
+     },
+     {
+      "name": "evidence_sha256",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/source.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "name": "author",
+      "type": "string"
+     },
+     {
+      "name": "licence",
+      "type": "string"
+     },
+     {
+      "name": "licence_url",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     },
+     {
+      "name": "captured",
+      "type": "string"
+     },
+     {
+      "name": "used_for",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/step.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "method",
+      "type": "string"
+     },
+     {
+      "name": "detail",
+      "type": "string"
+     },
+     {
+      "name": "description",
+      "type": "string"
+     },
+     {
+      "name": "rows_made",
+      "type": "int"
+     },
+     {
+      "name": "commit",
+      "type": "string"
+     },
+     {
+      "name": "started",
+      "type": "string"
+     },
+     {
+      "name": "ended",
+      "type": "string"
+     },
+     {
+      "name": "prompt_sha256",
+      "type": "string"
+     },
+     {
+      "name": "results_sha256",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/release.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "commit",
+      "type": "string"
+     },
+     {
+      "name": "licence",
+      "type": "string"
+     },
+     {
+      "name": "licence_url",
+      "type": "string"
+     },
+     {
+      "name": "attribution",
+      "type": "string"
+     },
+     {
+      "name": "changes",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "nodes",
+    "tag": "",
+    "files": [
+     "nodes/question.csv"
+    ],
+    "columns": [
+     {
+      "name": "urn:ID()",
+      "type": "string"
+     },
+     {
+      "name": ":LABEL",
+      "type": "string"
+     },
+     {
+      "name": "asks",
+      "type": "string"
+     },
+     {
+      "name": "topic",
+      "type": "string"
+     },
+     {
+      "name": "options",
+      "type": "string"
+     },
+     {
+      "name": "option_labels",
+      "type": "string"
+     },
+     {
+      "name": "option_notes",
+      "type": "string"
+     },
+     {
+      "name": "raised",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "ASSERTS",
+    "files": [
+     "edges/asserts.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     },
+     {
+      "name": "basis",
+      "type": "string"
+     },
+     {
+      "name": "derivation",
+      "type": "string"
+     },
+     {
+      "name": "field",
+      "type": "string"
+     },
+     {
+      "name": "mode",
+      "type": "string"
+     },
+     {
+      "name": "role",
+      "type": "string"
+     },
+     {
+      "name": "value",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "CONTAINS",
+    "files": [
+     "edges/contains.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     },
+     {
+      "name": "as_written",
+      "type": "string"
+     },
+     {
+      "name": "match",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "FROM",
+    "files": [
+     "edges/from.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "HAS_PART",
+    "files": [
+     "edges/has_part.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "MADE_BY",
+    "files": [
+     "edges/made_by.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     },
+     {
+      "name": "stage",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "ORIGINATES",
+    "files": [
+     "edges/originates.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "PRESENTS",
+    "files": [
+     "edges/presents.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "RAISED_ON",
+    "files": [
+     "edges/raised_on.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
+    "tag": "RECORDED_IN",
+    "files": [
+     "edges/recorded_in.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     }
+    ]
+   }
+  ],
+  "rejected": {
+   "total": 0,
+   "rows": [],
+   "truncated": false
+  },
+  "elapsed_ms": 244,
+  "peak_rss_bytes": 34963456
+ },
+ "lists": {
+  "dropped wikidata matches": [
+   [
+    "ubc58eff785da",
+    "Bleeding Hearts",
+    "Q2637403",
+    "Q21191270"
+   ],
+   [
+    "u8c97d0f0d540",
+    "Catch-22",
+    "Q434928",
+    "Q21191270"
+   ],
+   [
+    "ub6ede5fd8ed7",
+    "CivvyStreet",
+    "Q29378693",
+    "Q21191270"
+   ],
+   [
+    "uacd645fc36e1",
+    "Counterstrike",
+    "Q988922",
+    "Q21191270"
+   ],
+   [
+    "uac611a5a27b3",
+    "Ghostfacers",
+    "Q1295800",
+    "Q21191270"
+   ],
+   [
+    "u3096357a6849",
+    "Gillian’s Island",
+    "Q124706372",
+    "Q21191270"
+   ],
+   [
+    "u8a6128a7813d",
+    "Hanukkah",
+    "Q99517692",
+    "Q21191270"
+   ],
+   [
+    "ub450386ed69d",
+    "Jackée",
+    "Q6118126",
+    "Q21191270"
+   ],
+   [
+    "u46e9b8442211",
+    "Life in the Fast Lane",
+    "Q29591631",
+    "Q21191270"
+   ],
+   [
+    "u8915cce11677",
+    "Meteor",
+    "Q131136",
+    "Q105000"
+   ],
+   [
+    "ud3c106d61ef7",
+    "Open House",
+    "Q2919720",
+    "Q21191270"
+   ],
+   [
+    "w7153",
+    "Paramount+",
+    "Q159846",
+    "Q1762059;Q2537117;Q368290"
+   ],
+   [
+    "u8f3afcd3fae9",
+    "Patriots and Tyrants",
+    "Q7148072",
+    "Q21191270"
+   ],
+   [
+    "u84691cb7aa28",
+    "Pearson",
+    "Q1916402",
+    "Q1331793;Q2085381;Q891723;Q85790789"
+   ],
+   [
+    "u5e26ef25a94e",
+    "Red Dwarf: The Promised Land",
+    "Q96279248",
+    "Q21191270;Q506240"
+   ],
+   [
+    "u7e4e39e8e86c",
+    "Sunday in the Park with George",
+    "Q1402423",
+    "Q21191270"
+   ]
+  ],
+  "excluded appearances": [
+   [
+    "a0042fc6b7969",
+    "no figment"
+   ],
+   [
+    "a005407680193",
+    "author"
+   ],
+   [
+    "a00a54b574cc1",
+    "author"
+   ],
+   [
+    "a00fb869309a3",
+    "no figment"
+   ],
+   [
+    "a01029bde831c",
+    "no figment"
+   ],
+   [
+    "a0179fb5c29e7",
+    "author"
+   ],
+   [
+    "a0213f06e1a84",
+    "author"
+   ],
+   [
+    "a021dd2e2eb3e",
+    "no figment"
+   ],
+   [
+    "a0615e7402603",
+    "no figment"
+   ],
+   [
+    "a06f9cceea375",
+    "not a work: San Francisco Globe"
+   ],
+   [
+    "a08a1cabf337c",
+    "author"
+   ],
+   [
+    "a08a4b08aca36",
+    "no figment"
+   ],
+   [
+    "a094f088ab873",
+    "author"
+   ],
+   [
+    "a099f71dd95a3",
+    "no figment"
+   ],
+   [
+    "a09bd7e9e097d",
+    "no figment"
+   ],
+   [
+    "a0c5fef750096",
+    "no figment"
+   ],
+   [
+    "a0cee0b779ed5",
+    "no figment"
+   ],
+   [
+    "a0d131d154698",
+    "author"
+   ],
+   [
+    "a0e19ff2b1d0d",
+    "no figment"
+   ],
+   [
+    "a0fb7e6eecec2",
+    "no figment"
+   ],
+   [
+    "a10ab0b8dc5e6",
+    "author"
+   ],
+   [
+    "a110e4fe4ca97",
+    "author"
+   ],
+   [
+    "a1196e9f92aa0",
+    "no figment"
+   ],
+   [
+    "a11d70224d8a6",
+    "author"
+   ],
+   [
+    "a124f627e6fa3",
+    "no figment"
+   ],
+   [
+    "a125b600dd620",
+    "author"
+   ],
+   [
+    "a13da874fe899",
+    "no figment"
+   ],
+   [
+    "a13f5b435aa44",
+    "no figment"
+   ],
+   [
+    "a148f2e41db15",
+    "no figment"
+   ],
+   [
+    "a14ae5576ab1c",
+    "no figment"
+   ],
+   [
+    "a153b693c84e1",
+    "no figment"
+   ],
+   [
+    "a15bb8830871b",
+    "author"
+   ],
+   [
+    "a16200fca0441",
+    "no figment"
+   ],
+   [
+    "a17199e1dc166",
+    "no figment"
+   ],
+   [
+    "a194311b40c85",
+    "no figment"
+   ],
+   [
+    "a199a34b99ea1",
+    "no figment"
+   ],
+   [
+    "a19bc228d3b22",
+    "not a work: John Munch"
+   ],
+   [
+    "a1a856aa1502c",
+    "no figment"
+   ],
+   [
+    "a1b37b4de9784",
+    "no figment"
+   ],
+   [
+    "a1ba449338f13",
+    "no figment"
+   ],
+   [
+    "a1cb02e4ba4d2",
+    "no figment"
+   ],
+   [
+    "a1db7318cf9d6",
+    "no figment"
+   ],
+   [
+    "a1ec97f0cf62d",
+    "author"
+   ],
+   [
+    "a1f5005a1596c",
+    "no figment"
+   ],
+   [
+    "a1f93aee78d04",
+    "not a work: Chicago Examiner"
+   ],
+   [
+    "a21042f9624f7",
+    "no figment"
+   ],
+   [
+    "a2199e3aa33a3",
+    "no figment"
+   ],
+   [
+    "a21d4682306cf",
+    "author"
+   ],
+   [
+    "a223ca769d477",
+    "no figment"
+   ],
+   [
+    "a22659f7e3c30",
+    "no figment"
+   ],
+   [
+    "a22ebaff56665",
+    "author"
+   ],
+   [
+    "a25a42171f3df",
+    "no figment"
+   ],
+   [
+    "a25c68841cb3d",
+    "no figment"
+   ],
+   [
+    "a263214bc41db",
+    "no figment"
+   ],
+   [
+    "a274f2571afc9",
+    "no figment"
+   ],
+   [
+    "a2791ab771797",
+    "author"
+   ],
+   [
+    "a279dd65bc245",
+    "no figment"
+   ],
+   [
+    "a27aedf612170",
+    "no figment"
+   ],
+   [
+    "a27cea7da7069",
+    "no figment"
+   ],
+   [
+    "a28048b4cdc03",
+    "no figment"
+   ],
+   [
+    "a281577d5c24f",
+    "no figment"
+   ],
+   [
+    "a28276850386a",
+    "no figment"
+   ],
+   [
+    "a2884df5967e3",
+    "author"
+   ],
+   [
+    "a289ccd52585d",
+    "no figment"
+   ],
+   [
+    "a29a1cc98334f",
+    "no figment"
+   ],
+   [
+    "a29da952d60a0",
+    "author"
+   ],
+   [
+    "a2ab05020a178",
+    "no figment"
+   ],
+   [
+    "a2cd34d05666a",
+    "not a work: Cambridge Latin Course"
+   ],
+   [
+    "a2d410baf8bb5",
+    "no figment"
+   ],
+   [
+    "a2e0a1a910bec",
+    "no figment"
+   ],
+   [
+    "a2e53527e1e1c",
+    "no figment"
+   ],
+   [
+    "a3006b9878b6d",
+    "author"
+   ],
+   [
+    "a307e7b1572f5",
+    "no figment"
+   ],
+   [
+    "a30f7ddaad0fb",
+    "no figment"
+   ],
+   [
+    "a311eef67b868",
+    "no figment"
+   ],
+   [
+    "a314859815ad3",
+    "no figment"
+   ],
+   [
+    "a316210bbe98a",
+    "no figment"
+   ],
+   [
+    "a31e57c16fccf",
+    "no figment"
+   ],
+   [
+    "a33289c937b59",
+    "not a work: Crisis on Infinite Earths"
+   ],
+   [
+    "a33b66577a27b",
+    "author"
+   ],
+   [
+    "a348edad90f6d",
+    "no figment"
+   ],
+   [
+    "a353e195e2d1b",
+    "no figment"
+   ],
+   [
+    "a35bc509efa0b",
+    "no figment"
+   ],
+   [
+    "a365877494ab1",
+    "not a work: Washington Globe"
+   ],
+   [
+    "a36cfcefe24ff",
+    "no figment"
+   ],
+   [
+    "a36f920e558a2",
+    "author"
+   ],
+   [
+    "a3703ea8916f9",
+    "no figment"
+   ],
+   [
+    "a371196ca2a8c",
+    "no figment"
+   ],
+   [
+    "a371a51b600ca",
+    "no figment"
+   ],
+   [
+    "a37bed04f1951",
+    "author"
+   ],
+   [
+    "a37c4e78639c6",
+    "author"
+   ],
+   [
+    "a38aaec2bf044",
+    "not a work: DCI John Luther"
+   ],
+   [
+    "a39d793ae423f",
+    "no figment"
+   ],
+   [
+    "a3a56caed6057",
+    "no figment"
+   ],
+   [
+    "a3b483fffa6ee",
+    "no figment"
+   ],
+   [
+    "a3bc0f5244de7",
+    "author"
+   ],
+   [
+    "a3ca4f06fc40a",
+    "author"
+   ],
+   [
+    "a3cc2c48be778",
+    "no figment"
+   ],
+   [
+    "a3e6762b4d391",
+    "no figment"
+   ],
+   [
+    "a3e938fa88b51",
+    "author"
+   ],
+   [
+    "a41a293c02273",
+    "author"
+   ],
+   [
+    "a41f370187a8a",
+    "no figment"
+   ],
+   [
+    "a421933258e00",
+    "author"
+   ],
+   [
+    "a421dde65140f",
+    "no figment"
+   ],
+   [
+    "a423f48a26b17",
+    "no figment"
+   ],
+   [
+    "a4505d88c9d05",
+    "no figment"
+   ],
+   [
+    "a4573421166d8",
+    "author"
+   ],
+   [
+    "a45758aed1218",
+    "not a work: San Francisco Globe"
+   ],
+   [
+    "a45bd20bf0541",
+    "no figment"
+   ],
+   [
+    "a46165021d275",
+    "no figment"
+   ],
+   [
+    "a46967307e682",
+    "not a work: Chicago Examiner"
+   ],
+   [
+    "a46f278405eb1",
+    "not a work: New York Star"
+   ],
+   [
+    "a474753195b2a",
+    "author"
+   ],
+   [
+    "a488c5bb22b80",
+    "no figment"
+   ],
+   [
+    "a497419b7bbf3",
+    "author"
+   ],
+   [
+    "a4a9e7a43b2d4",
+    "no figment"
+   ],
+   [
+    "a4ad8dd0219e9",
+    "author"
+   ],
+   [
+    "a4b5f102ebdcb",
+    "no figment"
+   ],
+   [
+    "a4b8eacd3fad8",
+    "not a work: Weyland-Utani"
+   ],
+   [
+    "a4baf541d4751",
+    "not a work: Crisis on Infinite Earths"
+   ],
+   [
+    "a4bc50c3f451f",
+    "no figment"
+   ],
+   [
+    "a4c41f083479e",
+    "no figment"
+   ],
+   [
+    "a4c81c68d0265",
+    "no figment"
+   ],
+   [
+    "a4d080d1a369c",
+    "no figment"
+   ],
+   [
+    "a4def24447470",
+    "no figment"
+   ],
+   [
+    "a4df90f931bb5",
+    "author"
+   ],
+   [
+    "a4e04788c1a94",
+    "no figment"
+   ],
+   [
+    "a4e74a986fd01",
+    "no figment"
+   ],
+   [
+    "a4f6a7b59196e",
+    "no figment"
+   ],
+   [
+    "a4fead1f6e4eb",
+    "no figment"
+   ],
+   [
+    "a506aba249f64",
+    "no figment"
+   ],
+   [
+    "a51acbd99df0b",
+    "author"
+   ],
+   [
+    "a53207d19b3ea",
+    "no figment"
+   ],
+   [
+    "a53900528d18f",
+    "not a work: Tanners & ALF"
+   ],
+   [
+    "a539fba8e821f",
+    "no figment"
+   ],
+   [
+    "a5420b9118c02",
+    "no figment"
+   ],
+   [
+    "a54427b8aa225",
+    "no figment"
+   ],
+   [
+    "a54b7522a26f1",
+    "no figment"
+   ],
+   [
+    "a55fe2a959369",
+    "author"
+   ],
+   [
+    "a562c4f23941d",
+    "no figment"
+   ],
+   [
+    "a565cc69f48fa",
+    "no figment"
+   ],
+   [
+    "a56ba8f5adf42",
+    "author"
+   ],
+   [
+    "a56f7014accb7",
+    "not a work: San Francisco Globe"
+   ],
+   [
+    "a571c71e2b47f",
+    "not a work: New York Star"
+   ],
+   [
+    "a573d20dd2a62",
+    "author"
+   ],
+   [
+    "a575ed1673d21",
+    "no figment"
+   ],
+   [
+    "a57d29b153a36",
+    "author"
+   ],
+   [
+    "a581b28546855",
+    "no figment"
+   ],
+   [
+    "a58bb33a299c3",
+    "no figment"
+   ],
+   [
+    "a5a3094078f86",
+    "no figment"
+   ],
+   [
+    "a5b121191d3db",
+    "author"
+   ],
+   [
+    "a5c86f5157ee9",
+    "no figment"
+   ],
+   [
+    "a5cc868f55b21",
+    "author"
+   ],
+   [
+    "a5cfc49468133",
+    "no figment"
+   ],
+   [
+    "a5d2f0d4ca354",
+    "no figment"
+   ],
+   [
+    "a5d527405ad5f",
+    "not a work: EVE Online"
+   ],
+   [
+    "a5da3b142771b",
+    "author"
+   ],
+   [
+    "a5e1d07236133",
+    "no figment"
+   ],
+   [
+    "a5fe6b3b350b1",
+    "no figment"
+   ],
+   [
+    "a60f84c1ad467",
+    "no figment"
+   ],
+   [
+    "a627f047835a2",
+    "no figment"
+   ],
+   [
+    "a63ffeb3bdff3",
+    "author"
+   ],
+   [
+    "a64385764fae2",
+    "no figment"
+   ],
+   [
+    "a65fa5cb36361",
+    "author"
+   ],
+   [
+    "a668b9366b8c7",
+    "author"
+   ],
+   [
+    "a66a058ce0200",
+    "no figment"
+   ],
+   [
+    "a671c2e3cc791",
+    "author"
+   ],
+   [
+    "a6743594a5643",
+    "no figment"
+   ],
+   [
+    "a67a2b8f7d502",
+    "no figment"
+   ],
+   [
+    "a67cdf4f10b9c",
+    "no figment"
+   ],
+   [
+    "a68919dfdf4f3",
+    "author"
+   ],
+   [
+    "a68aff7b4754c",
+    "no figment"
+   ],
+   [
+    "a69369022980b",
+    "no figment"
+   ],
+   [
+    "a6975a505cfdc",
+    "no figment"
+   ],
+   [
+    "a6a4b11324e0a",
+    "no figment"
+   ],
+   [
+    "a6a98ca384076",
+    "author"
+   ],
+   [
+    "a6aa07b2096a7",
+    "no figment"
+   ],
+   [
+    "a6bc2335b1b21",
+    "no figment"
+   ],
+   [
+    "a6c0af7418376",
+    "no figment"
+   ],
+   [
+    "a6e15e1e4ff1d",
+    "author"
+   ],
+   [
+    "a6e297d5fd54b",
+    "no figment"
+   ],
+   [
+    "a6f9463edf86d",
+    "no figment"
+   ],
+   [
+    "a6fd0aef289ea",
+    "no figment"
+   ],
+   [
+    "a70043f341e0f",
+    "no figment"
+   ],
+   [
+    "a702d9838fb29",
+    "no figment"
+   ],
+   [
+    "a717639bdae74",
+    "author"
+   ],
+   [
+    "a7207bc7a9919",
+    "no figment"
+   ],
+   [
+    "a72970cab80bd",
+    "no figment"
+   ],
+   [
+    "a72d89f9e63bb",
+    "no figment"
+   ],
+   [
+    "a73c5f279f6b0",
+    "author"
+   ],
+   [
+    "a740a0a08425e",
+    "no figment"
+   ],
+   [
+    "a752f06d352e6",
+    "no figment"
+   ],
+   [
+    "a794b61368f6b",
+    "no figment"
+   ],
+   [
+    "a7a1ca9f3089f",
+    "no figment"
+   ],
+   [
+    "a7b7381895efd",
+    "no figment"
+   ],
+   [
+    "a7cd4b8e99de9",
+    "not a work: Delta Glen"
+   ],
+   [
+    "a7d749dd0e738",
+    "author"
+   ],
+   [
+    "a7e07b06089bd",
+    "no figment"
+   ],
+   [
+    "a7e58d218daa1",
+    "no figment"
+   ],
+   [
+    "a7e82671d3e83",
+    "author"
+   ],
+   [
+    "a7ef97e26fdd7",
+    "no figment"
+   ],
+   [
+    "a7fec3741dc52",
+    "author"
+   ],
+   [
+    "a811b8a97ad67",
+    "no figment"
+   ],
+   [
+    "a8155532886fa",
+    "author"
+   ],
+   [
+    "a81afe116b695",
+    "author"
+   ],
+   [
+    "a81ba30dc097c",
+    "no figment"
+   ],
+   [
+    "a82e876cc3ff4",
+    "no figment"
+   ],
+   [
+    "a8367a6828491",
+    "no figment"
+   ],
+   [
+    "a8520fb79ec2f",
+    "no figment"
+   ],
+   [
+    "a86843e4ddfeb",
+    "no figment"
+   ],
+   [
+    "a86f06676a519",
+    "no figment"
+   ],
+   [
+    "a86f814ea3bd2",
+    "no figment"
+   ],
+   [
+    "a876641037844",
+    "no figment"
+   ],
+   [
+    "a880c1e5acf79",
+    "no figment"
+   ],
+   [
+    "a88c41070b2e5",
+    "no figment"
+   ],
+   [
+    "a88e62114c0e5",
+    "no figment"
+   ],
+   [
+    "a8a151648c8cc",
+    "no figment"
+   ],
+   [
+    "a8b654a8f6ad0",
+    "no figment"
+   ],
+   [
+    "a8c04ff5e3671",
+    "no figment"
+   ],
+   [
+    "a8c8b7e9b4654",
+    "no figment"
+   ],
+   [
+    "a8c8f28b77834",
+    "author"
+   ],
+   [
+    "a8e6658aecbec",
+    "author"
+   ],
+   [
+    "a8f636a6fc67a",
+    "author"
+   ],
+   [
+    "a90237d6a8c83",
+    "no figment"
+   ],
+   [
+    "a9223e333ac01",
+    "no figment"
+   ],
+   [
+    "a92412a0d503b",
+    "no figment"
+   ],
+   [
+    "a938d4e4c48d3",
+    "no figment"
+   ],
+   [
+    "a94dd3adf7357",
+    "no figment"
+   ],
+   [
+    "a951e39dd8194",
+    "no figment"
+   ],
+   [
+    "a96e2d6f95456",
+    "no figment"
+   ],
+   [
+    "a97771df04ff1",
+    "not a work: Time Bomb"
+   ],
+   [
+    "a986f6022f574",
+    "no figment"
+   ],
+   [
+    "a9917ff0d0a3d",
+    "author"
+   ],
+   [
+    "a9920b2bdba2d",
+    "no figment"
+   ],
+   [
+    "a9a02a6266400",
+    "not a work: Wizards on Deck with Hannah Montana"
+   ],
+   [
+    "a9ba44ea5d4eb",
+    "no figment"
+   ],
+   [
+    "a9c1f60acbc85",
+    "no figment"
+   ],
+   [
+    "a9cde342b49b1",
+    "no figment"
+   ],
+   [
+    "a9fd2b54e4418",
+    "no figment"
+   ],
+   [
+    "aa05850019ab4",
+    "no figment"
+   ],
+   [
+    "aa10f5b66f35f",
+    "no figment"
+   ],
+   [
+    "aa23a9c554f9b",
+    "no figment"
+   ],
+   [
+    "aa4a5d2e5893b",
+    "not a work: County"
+   ],
+   [
+    "aa5182a3ba50c",
+    "no figment"
+   ],
+   [
+    "aa530aa94146e",
+    "no figment"
+   ],
+   [
+    "aa5bc860daa28",
+    "no figment"
+   ],
+   [
+    "aa6e2d6d6f1e7",
+    "author"
+   ],
+   [
+    "aa7069d04fbe3",
+    "author"
+   ],
+   [
+    "aa74f4251d979",
+    "author"
+   ],
+   [
+    "aa781bc8567b8",
+    "no figment"
+   ],
+   [
+    "aa7e233cfdee7",
+    "no figment"
+   ],
+   [
+    "aa9eb85246ad1",
+    "author"
+   ],
+   [
+    "aa9f76b0b4688",
+    "author"
+   ],
+   [
+    "aaa821262f236",
+    "no figment"
+   ],
+   [
+    "aaae644d17c65",
+    "not a work: The Library"
+   ],
+   [
+    "aabb362079df1",
+    "no figment"
+   ],
+   [
+    "aac2d988ea2a6",
+    "no figment"
+   ],
+   [
+    "aac5b5da70efd",
+    "no figment"
+   ],
+   [
+    "aac6b1e5e1a40",
+    "no figment"
+   ],
+   [
+    "aad2a24ee9de4",
+    "no figment"
+   ],
+   [
+    "aaf4484f964ed",
+    "no figment"
+   ],
+   [
+    "ab00a55028ad7",
+    "no figment"
+   ],
+   [
+    "ab011a940e12d",
+    "no figment"
+   ],
+   [
+    "ab0f4ac386cc2",
+    "no figment"
+   ],
+   [
+    "ab158d786d9b2",
+    "no figment"
+   ],
+   [
+    "ab2d2a042b632",
+    "no figment"
+   ],
+   [
+    "ab2fc2cf1ef0e",
+    "no figment"
+   ],
+   [
+    "ab4e4a98a172c",
+    "no figment"
+   ],
+   [
+    "ab4ed4de4e4c6",
+    "not a work: Wizards on Deck with Hannah Montana"
+   ],
+   [
+    "ab520c77050e5",
+    "no figment"
+   ],
+   [
+    "ab6904d5cc775",
+    "no figment"
+   ],
+   [
+    "ab7370beba933",
+    "no figment"
+   ],
+   [
+    "ab74f53dc2745",
+    "not a work: Cambridge Latin Course"
+   ],
+   [
+    "ab92494e47cd7",
+    "no figment"
+   ],
+   [
+    "ab92a23bb3133",
+    "no figment"
+   ],
+   [
+    "ab964d97e8867",
+    "no figment"
+   ],
+   [
+    "ab9c91b70de41",
+    "not a work: Oceanic Airlines"
+   ],
+   [
+    "abb485074162f",
+    "author"
+   ],
+   [
+    "abb4d8d8a8ed4",
+    "no figment"
+   ],
+   [
+    "abb64c004ee58",
+    "no figment"
+   ],
+   [
+    "abbd572c1e884",
+    "no figment"
+   ],
+   [
+    "abc57c25fbef3",
+    "no figment"
+   ],
+   [
+    "abd649e94f9ad",
+    "no figment"
+   ],
+   [
+    "abd7a641949e1",
+    "no figment"
+   ],
+   [
+    "abe0d72b9b11a",
+    "not a work: Tommy Westphall Universe"
+   ],
+   [
+    "abe9fefb97a19",
+    "no figment"
+   ],
+   [
+    "abec3a43d3ece",
+    "no figment"
+   ],
+   [
+    "abf960301f68c",
+    "no figment"
+   ],
+   [
+    "abfced9e7bbf5",
+    "no figment"
+   ],
+   [
+    "ac1309f64e906",
+    "no figment"
+   ],
+   [
+    "ac1a17f1b411b",
+    "no figment"
+   ],
+   [
+    "ac27411adbf5c",
+    "no figment"
+   ],
+   [
+    "ac2c8c8b1d85f",
+    "author"
+   ],
+   [
+    "ac2f14932625e",
+    "author"
+   ],
+   [
+    "ac2fdfcc31790",
+    "no figment"
+   ],
+   [
+    "ac32b558410fa",
+    "no figment"
+   ],
+   [
+    "ac38093419c0d",
+    "no figment"
+   ],
+   [
+    "ac875e1dd2165",
+    "no figment"
+   ],
+   [
+    "ac8d2a0763160",
+    "not a work: Tommy Westphall Universe"
+   ],
+   [
+    "ac9667d0ae275",
+    "no figment"
+   ],
+   [
+    "ac9c3f9fa12f8",
+    "not a work: Jake Danzel's"
+   ],
+   [
+    "acb2137720ea6",
+    "no figment"
+   ],
+   [
+    "acb5613290387",
+    "no figment"
+   ],
+   [
+    "acba3b9bb1a76",
+    "no figment"
+   ],
+   [
+    "acc5d6cdff8c8",
+    "no figment"
+   ],
+   [
+    "acc6582a235ba",
+    "no figment"
+   ],
+   [
+    "accdcd646c639",
+    "author"
+   ],
+   [
+    "acd73e019c814",
+    "no figment"
+   ],
+   [
+    "acef0ab4d7e67",
+    "no figment"
+   ],
+   [
+    "acf3ca255313c",
+    "author"
+   ],
+   [
+    "acfb157a453cd",
+    "no figment"
+   ],
+   [
+    "acfe49d69d0a1",
+    "not a work: New York Star"
+   ],
+   [
+    "ad0821d7bbf61",
+    "no figment"
+   ],
+   [
+    "ad29a5eb157b9",
+    "no figment"
+   ],
+   [
+    "ad2f264213846",
+    "author"
+   ],
+   [
+    "ad3ec9d0de509",
+    "no figment"
+   ],
+   [
+    "ad40cf839fb62",
+    "author"
+   ],
+   [
+    "ad43adb2b3a0c",
+    "no figment"
+   ],
+   [
+    "ad4f578314d53",
+    "no figment"
+   ],
+   [
+    "ad606de151309",
+    "not a work: Max Lopez"
+   ],
+   [
+    "ad850a18d8161",
+    "not a work: Ernie"
+   ],
+   [
+    "ad8549bbbe4d3",
+    "no figment"
+   ],
+   [
+    "ad97e9fe19449",
+    "no figment"
+   ],
+   [
+    "ada1c7ce63a47",
+    "author"
+   ],
+   [
+    "adcac146a18f6",
+    "no figment"
+   ],
+   [
+    "add00e34f7452",
+    "author"
+   ],
+   [
+    "add162b10ddf1",
+    "no figment"
+   ],
+   [
+    "adde5482e9bce",
+    "no figment"
+   ],
+   [
+    "adfaed58a9269",
+    "no figment"
+   ],
+   [
+    "ae0292f466140",
+    "no figment"
+   ],
+   [
+    "ae0a241d43fe4",
+    "author"
+   ],
+   [
+    "ae0a595f2b83f",
+    "no figment"
+   ],
+   [
+    "ae0b0e73b19e4",
+    "no figment"
+   ],
+   [
+    "ae0c2965c93f6",
+    "author"
+   ],
+   [
+    "ae21df9292a43",
+    "no figment"
+   ],
+   [
+    "ae301da1597cd",
+    "no figment"
+   ],
+   [
+    "ae5502a50980a",
+    "no figment"
+   ],
+   [
+    "ae82d1ba1c804",
+    "not a work: Wizards on Deck with Hannah Montana"
+   ],
+   [
+    "ae82f4371e713",
+    "no figment"
+   ],
+   [
+    "ae890bcc2c10d",
+    "not a work: St. Eligius Church"
+   ],
+   [
+    "ae8a2bb5118b5",
+    "author"
+   ],
+   [
+    "ae8ea050aef6c",
+    "author"
+   ],
+   [
+    "ae936867b0549",
+    "author"
+   ],
+   [
+    "ae96ecfdbc31c",
+    "author"
+   ],
+   [
+    "ae9d9c5349bec",
+    "no figment"
+   ],
+   [
+    "aeb1b02cbdae2",
+    "no figment"
+   ],
+   [
+    "aebb7eb5feef8",
+    "author"
+   ],
+   [
+    "aec738df24c6f",
+    "no figment"
+   ],
+   [
+    "aed6e95172d59",
+    "author"
+   ],
+   [
+    "aede1e5adfdf1",
+    "no figment"
+   ],
+   [
+    "aedf7d828957a",
+    "no figment"
+   ],
+   [
+    "aef497da997f8",
+    "no figment"
+   ],
+   [
+    "aef6ca5d8d130",
+    "no figment"
+   ],
+   [
+    "aef81b9c24181",
+    "no figment"
+   ],
+   [
+    "af0da822327a8",
+    "no figment"
+   ],
+   [
+    "af13bf00de9cc",
+    "no figment"
+   ],
+   [
+    "af16eabc82ab3",
+    "no figment"
+   ],
+   [
+    "af1737dffc593",
+    "no figment"
+   ],
+   [
+    "af1d8d6990dce",
+    "no figment"
+   ],
+   [
+    "af2d9eee1a360",
+    "not a work: Keystone Cops"
+   ],
+   [
+    "af33a7467763a",
+    "no figment"
+   ],
+   [
+    "af41996a42adb",
+    "no figment"
+   ],
+   [
+    "af45fa05752cc",
+    "no figment"
+   ],
+   [
+    "af498f0d45764",
+    "author"
+   ],
+   [
+    "af51dce3665e2",
+    "no figment"
+   ],
+   [
+    "af5669df77f5a",
+    "not a work: Cambridge Latin Course"
+   ],
+   [
+    "af645fae28fe8",
+    "no figment"
+   ],
+   [
+    "af693dca63d02",
+    "not a work: Angel’s Wolfram & Hart"
+   ],
+   [
+    "af7ff2bbc9ba2",
+    "author"
+   ],
+   [
+    "af8271619cadf",
+    "no figment"
+   ],
+   [
+    "af854bd985ff3",
+    "author"
+   ],
+   [
+    "afb86c6b4d2b4",
+    "author"
+   ],
+   [
+    "afd67af38dc84",
+    "no figment"
+   ],
+   [
+    "afee0dc20575e",
+    "author"
+   ],
+   [
+    "aff1c6c5d7ebf",
+    "no figment"
+   ],
+   [
+    "aff70147b9440",
+    "no figment"
+   ]
+  ],
+  "excluded lineage": [
+   [
+    "l14875b316d6d",
+    "fewer than two works"
+   ],
+   [
+    "l30a26b804648",
+    "the same work at both ends"
+   ],
+   [
+    "l51e5f58b3858",
+    "fewer than two works"
+   ],
+   [
+    "l55ba6790bece",
+    "the same work at both ends"
+   ],
+   [
+    "l62ea524adbe2",
+    "remake with no direction or year order"
+   ],
+   [
+    "l725fb5c0be63",
+    "the same work at both ends"
+   ],
+   [
+    "l7827ed73d00d",
+    "an end is not a work"
+   ],
+   [
+    "l8a6d35c28b3b",
+    "remake with no direction or year order"
+   ],
+   [
+    "lbb5bce4ac3b9",
+    "an end is not a work"
+   ],
+   [
+    "le99afaee822f",
+    "noncontiguous with no direction or year order"
+   ]
+  ]
+ },
+ "pairs": {
+  "old pairs": 37115,
+  "new pairs": 43275,
+  "lost": {
+   "no figment": 28,
+   "a source names both works but no figment: now a Question": 29,
+   "the same work at both ends": 3,
+   "remake with no direction or year order": 2,
+   "a source names both works but no figment: now a Question | no figment": 1
+  },
+  "gained": {
+   "share a universe only": 6223
+  },
+  "unexplained lost": []
+ }
+}

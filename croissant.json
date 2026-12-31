@@ -45,18 +45,13 @@
  },
  "@type": "sc:Dataset",
  "conformsTo": "http://mlcommons.org/croissant/1.0",
- "name": "westphall-511d3d2",
- "description": "Which films and television shows are linked to St. Elsewhere by crossovers, spin-offs and shared characters, brands and places, with the evidence for each link and how it was read. Derived data only.",
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
- "version": "511d3d2",
- "dateCreated": "2026-12-27T05:02:04Z",
- "isLiveDataset": false,
  "creator": {
   "@type": "Organization",
   "name": "The Assembly",
   "description": "assembler"
  },
- "citeAs": "Tommy Westphall universe crossover graph, release westphall-511d3d2. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
+ "citeAs": "Tommy Westphall universe crossover graph, release westphall-5d27e8d. Derived from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb episode ids for links back to IMDb.",
  "isBasedOn": [
   {
    "@type": "CreativeWork",
@@ -108,618 +103,195 @@
    "url": "https://www.wikidata.org"
   }
  ],
- "prov:wasGeneratedBy": "prov.jsonld",
+ "name": "westphall-f502e45",
+ "version": "westphall-f502e45",
+ "description": "The Tommy Westphall universe as a graph: films and television works, the figments (characters, places, brands, universes...) that turn up in more than one, each occurrence, and the claims that say so, with their sources and the steps that made them.",
+ "dateCreated": "2026-12-30T19:51:42Z",
+ "isLiveDataset": false,
+ "prov:wasGeneratedBy": {
+  "@id": "urn:westphall:westphall-f502e45:act/package4"
+ },
  "distribution": [
   {
    "@type": "cr:FileObject",
-   "@id": "appearances.csv",
-   "name": "appearances.csv",
-   "contentUrl": "appearances.csv",
-   "sha256": "db0b09df6c7ed5a2917234903eeaac070ba71eb843d56f10a3a705e219e4519a",
+   "@id": "edges/asserts.csv",
+   "name": "edges/asserts.csv",
+   "contentUrl": "edges/asserts.csv",
+   "sha256": "a92d45ebf43b63009838b4b59ca924aefb8d885f81156376dfe6bed0394c2854",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "asserts.csv",
-   "name": "asserts.csv",
-   "contentUrl": "asserts.csv",
-   "sha256": "281e8b329efdf23668a31bbc9d777b17562b7dcb95a79ee826066544dbf3532b",
+   "@id": "edges/contains.csv",
+   "name": "edges/contains.csv",
+   "contentUrl": "edges/contains.csv",
+   "sha256": "6f8bf94fe858f1b9ef88b0c20ba546b3692f1d04162b0d3eed75e452c667b6d4",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "claims.csv",
-   "name": "claims.csv",
-   "contentUrl": "claims.csv",
-   "sha256": "9a3379e7591ccd069c27a6e85eab8df428ee51a6e58136883034262f6ac2de2f",
+   "@id": "edges/from.csv",
+   "name": "edges/from.csv",
+   "contentUrl": "edges/from.csv",
+   "sha256": "8d96f168437d35737f3bf703524fb62968de60981950072eefbe473267e6e491",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "connectors.csv",
-   "name": "connectors.csv",
-   "contentUrl": "connectors.csv",
-   "sha256": "1e9d3c09c65587b28471cbd37020461a00e88b56fb521fe3058fce2104c867cc",
+   "@id": "edges/has_part.csv",
+   "name": "edges/has_part.csv",
+   "contentUrl": "edges/has_part.csv",
+   "sha256": "ea3aab66694f432ee5e531a7743cf388087ed51a71f0ac52cb0ff878dbe8c8c4",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "episodes.csv",
-   "name": "episodes.csv",
-   "contentUrl": "episodes.csv",
-   "sha256": "7dc2ae6be4a3c760996b11f0f4a9551df59cc39e59c13d31bf6f4f45a48e3439",
+   "@id": "edges/made_by.csv",
+   "name": "edges/made_by.csv",
+   "contentUrl": "edges/made_by.csv",
+   "sha256": "5a2aa56d2b81dc3e773238773acc0a31296a008164fadc80b988707c3e2439b7",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "lineage.csv",
-   "name": "lineage.csv",
-   "contentUrl": "lineage.csv",
-   "sha256": "1b7ee45cddc3bf01a0c5f916093d80581a8c031258d1098c92f78817ed9d3887",
+   "@id": "edges/originates.csv",
+   "name": "edges/originates.csv",
+   "contentUrl": "edges/originates.csv",
+   "sha256": "167c10fefba437745e8a59f5b89a01b08b4c7c72972276f285b6cb22bdf7665e",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "links.csv",
-   "name": "links.csv",
-   "contentUrl": "links.csv",
-   "sha256": "e1c280e9c6e5a2e578cddc55914d7281de2105f907ed6e43d42d97283d3548d8",
+   "@id": "edges/presents.csv",
+   "name": "edges/presents.csv",
+   "contentUrl": "edges/presents.csv",
+   "sha256": "b5e1f39560e38673a827c76690fb72bc53c9fdac547b6fe80c7a0d5be5b557f2",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "not-works.csv",
-   "name": "not-works.csv",
-   "contentUrl": "not-works.csv",
-   "sha256": "54f912431cc4cca700f266d6cfa331d42ca1141478695c360e92a321282601ad",
+   "@id": "edges/raised_on.csv",
+   "name": "edges/raised_on.csv",
+   "contentUrl": "edges/raised_on.csv",
+   "sha256": "48c2a02dc4b7ed23c362be99c261ebb188c57aa97c2b7531fece9b6d168b0437",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "prov.jsonld",
-   "name": "prov.jsonld",
-   "contentUrl": "prov.jsonld",
-   "sha256": "0fa073ed9eaa90c2bd30fd4875572a440c180ef202fab071e896734e0dd2464f",
-   "encodingFormat": "application/ld+json"
-  },
-  {
-   "@type": "cr:FileObject",
-   "@id": "reviews.csv",
-   "name": "reviews.csv",
-   "contentUrl": "reviews.csv",
-   "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc",
+   "@id": "edges/recorded_in.csv",
+   "name": "edges/recorded_in.csv",
+   "contentUrl": "edges/recorded_in.csv",
+   "sha256": "a9ae8681c5a1de596bb5942f16dcb8ba36f57591f1ce5fbcff6b391f13bee28e",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "sources.csv",
-   "name": "sources.csv",
-   "contentUrl": "sources.csv",
-   "sha256": "eebb85b36aab6afa4f5b3c378095071dc0c46724325c39b0de9c697112b028b6",
+   "@id": "nodes/claim.csv",
+   "name": "nodes/claim.csv",
+   "contentUrl": "nodes/claim.csv",
+   "sha256": "bf80c4fc84ef5abf09c3d996337fe33b2221aa62d9315ed4448ccff88aca1325",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "wiki-differences.csv",
-   "name": "wiki-differences.csv",
-   "contentUrl": "wiki-differences.csv",
-   "sha256": "b159404d0890bc6eed82fdd924c0719682bc54b1e0dc0472e00c16bcb9e86304",
+   "@id": "nodes/episode.csv",
+   "name": "nodes/episode.csv",
+   "contentUrl": "nodes/episode.csv",
+   "sha256": "d2f749476746e915e7a640a9ea661b484ae00ab37929c8c0f535b15ce43164fd",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "wikidata-lineage-leads.csv",
-   "name": "wikidata-lineage-leads.csv",
-   "contentUrl": "wikidata-lineage-leads.csv",
-   "sha256": "5031a18ffb8449f8208d42f5ab67d6eb14864822999b9caee842f15d4d848945",
+   "@id": "nodes/figment.csv",
+   "name": "nodes/figment.csv",
+   "contentUrl": "nodes/figment.csv",
+   "sha256": "6cad8e936cbc38e430e563d6513ca87292233a1b6da9928ee5e8d03e97f5cfd0",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "wikidata-review-queue.csv",
-   "name": "wikidata-review-queue.csv",
-   "contentUrl": "wikidata-review-queue.csv",
-   "sha256": "db9716dc9b92fb3cba368a424d29ed3f4f6d5415631552600002ef4e8fabe22a",
+   "@id": "nodes/occurrence.csv",
+   "name": "nodes/occurrence.csv",
+   "contentUrl": "nodes/occurrence.csv",
+   "sha256": "c0bdb011d33d9d2ccdf4cbcb8e110a522971664d760e60cee2145e14e85824d0",
    "encodingFormat": "text/csv"
   },
   {
    "@type": "cr:FileObject",
-   "@id": "works.csv",
-   "name": "works.csv",
-   "contentUrl": "works.csv",
-   "sha256": "3dbcd7166a75154b3f05ee49ff511f16135c9c088d87539b5537a8f924ae3030",
+   "@id": "nodes/question.csv",
+   "name": "nodes/question.csv",
+   "contentUrl": "nodes/question.csv",
+   "sha256": "df0398181e354bd832d3b19a09ee45088d1931ac7e60317ad90e50e1ec547cf5",
+   "encodingFormat": "text/csv"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "nodes/release.csv",
+   "name": "nodes/release.csv",
+   "contentUrl": "nodes/release.csv",
+   "sha256": "6b403ffc34575a2611b79cb967f6df34adb7c318f21cfa6dc5209c80a3f04c26",
+   "encodingFormat": "text/csv"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "nodes/source.csv",
+   "name": "nodes/source.csv",
+   "contentUrl": "nodes/source.csv",
+   "sha256": "0657a309919961a2b20e0cc18738ad2933c531965421f9edf9f3fa91d6582d02",
+   "encodingFormat": "text/csv"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "nodes/step.csv",
+   "name": "nodes/step.csv",
+   "contentUrl": "nodes/step.csv",
+   "sha256": "bf43a1b08088e49995e752042833cf9fe45a0996172f40c326ba4ab71d61a910",
+   "encodingFormat": "text/csv"
+  },
+  {
+   "@type": "cr:FileObject",
+   "@id": "nodes/work.csv",
+   "name": "nodes/work.csv",
+   "contentUrl": "nodes/work.csv",
+   "sha256": "2c3fa672524a71080a9624b03ca3ebd405bf29d32b225cf09521b94ed9fdbced",
    "encodingFormat": "text/csv"
   }
  ],
  "recordSet": [
   {
    "@type": "cr:RecordSet",
-   "@id": "appearances",
-   "name": "appearances",
+   "@id": "edge-asserts",
+   "name": "edges/asserts.csv",
    "field": [
     {
      "@type": "cr:Field",
-     "@id": "appearances/id",
-     "name": "id",
+     "@id": "asserts/start",
+     "name": "start",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "appearances.csv"
+       "@id": "edges/asserts.csv"
       },
       "extract": {
-       "column": "id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/connector",
-     "name": "connector",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "connector"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/work",
-     "name": "work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/mode",
-     "name": "mode",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "mode"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/role",
-     "name": "role",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "role"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode",
-     "name": "episode",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_id",
-     "name": "episode_id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_found_by",
-     "name": "episode_found_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_found_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_match",
-     "name": "episode_match",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_match"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_source",
-     "name": "episode_source",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_source"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_qid",
-     "name": "episode_qid",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_qid"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_season",
-     "name": "episode_season",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_season"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_number",
-     "name": "episode_number",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_number"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_urns",
-     "name": "episode_urns",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_urns"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/episode_matched_by",
-     "name": "episode_matched_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "episode_matched_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/date",
-     "name": "date",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "date"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/date_from",
-     "name": "date_from",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "date_from"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/intent",
-     "name": "intent",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "intent"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/intent_basis",
-     "name": "intent_basis",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "intent_basis"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/status",
-     "name": "status",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "status"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/disputed",
-     "name": "disputed",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "disputed"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/outside",
-     "name": "outside",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "outside"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/claims_disagree",
-     "name": "claims_disagree",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "claims_disagree"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/connection_types",
-     "name": "connection_types",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "connection_types"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/methods",
-     "name": "methods",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "methods"
+       "column": ":START_ID"
       }
      },
-     "description": "a list joined with ';'"
+     "description": "the urn of the node it starts from"
     },
     {
      "@type": "cr:Field",
-     "@id": "appearances/sources",
-     "name": "sources",
+     "@id": "asserts/end",
+     "name": "end",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "appearances.csv"
+       "@id": "edges/asserts.csv"
       },
       "extract": {
-       "column": "sources"
+       "column": ":END_ID"
       }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/performers",
-     "name": "performers",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "performers"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "appearances/performers_from",
-     "name": "performers_from",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "appearances.csv"
-      },
-      "extract": {
-       "column": "performers_from"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "asserts",
-   "name": "asserts",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/claim",
-     "name": "claim",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "claim"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/fact",
-     "name": "fact",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "fact"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/fact_type",
-     "name": "fact_type",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "fact_type"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/method",
-     "name": "method",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "method"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/method_detail",
-     "name": "method_detail",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "method_detail"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/generated_by",
-     "name": "generated_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "generated_by"
-      }
-     }
+     },
+     "description": "the urn of the node it ends at"
     },
     {
      "@type": "cr:Field",
@@ -728,12 +300,43 @@
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "asserts.csv"
+       "@id": "edges/asserts.csv"
       },
       "extract": {
        "column": "basis"
       }
-     }
+     },
+     "description": "why it was read so"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "asserts/derivation",
+     "name": "derivation",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/asserts.csv"
+      },
+      "extract": {
+       "column": "derivation"
+      }
+     },
+     "description": "the derivation this claim gives"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "asserts/field",
+     "name": "field",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/asserts.csv"
+      },
+      "extract": {
+       "column": "field"
+      }
+     },
+     "description": "for a review that corrects: the property corrected"
     },
     {
      "@type": "cr:Field",
@@ -742,12 +345,13 @@
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "asserts.csv"
+       "@id": "edges/asserts.csv"
       },
       "extract": {
        "column": "mode"
       }
-     }
+     },
+     "description": "how this claim says the figment occurs (it may disagree with other claims)"
     },
     {
      "@type": "cr:Field",
@@ -756,2560 +360,1626 @@
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "asserts.csv"
+       "@id": "edges/asserts.csv"
       },
       "extract": {
        "column": "role"
       }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/performer",
-     "name": "performer",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "performer"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/performer_cast",
-     "name": "performer_cast",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "performer_cast"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/performer_qid",
-     "name": "performer_qid",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "performer_qid"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "asserts/performer_imdb",
-     "name": "performer_imdb",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "asserts.csv"
-      },
-      "extract": {
-       "column": "performer_imdb"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "claims",
-   "name": "claims",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "claims/id",
-     "name": "id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/source",
-     "name": "source",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "source"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/url",
-     "name": "url",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "url"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/section_or_page",
-     "name": "section_or_page",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "section_or_page"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/quote",
-     "name": "quote",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "quote"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/quote_context",
-     "name": "quote_context",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "quote_context"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/kind",
-     "name": "kind",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "kind"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/connection_type",
-     "name": "connection_type",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "connection_type"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/method",
-     "name": "method",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "method"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/method_detail",
-     "name": "method_detail",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "method_detail"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/generated_by",
-     "name": "generated_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "generated_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "claims/status",
-     "name": "status",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "claims.csv"
-      },
-      "extract": {
-       "column": "status"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "connectors",
-   "name": "connectors",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/id",
-     "name": "id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/name",
-     "name": "name",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "name"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/name_by",
-     "name": "name_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "name_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/kind",
-     "name": "kind",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "kind"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/role_kind",
-     "name": "role_kind",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "role_kind"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/role_kind_by",
-     "name": "role_kind_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "role_kind_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/fictional",
-     "name": "fictional",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "fictional"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/fictional_by",
-     "name": "fictional_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "fictional_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/scope",
-     "name": "scope",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "scope"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/home_work",
-     "name": "home_work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "home_work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/first_date",
-     "name": "first_date",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "first_date"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/first_work",
-     "name": "first_work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "first_work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/wikidata_qid",
-     "name": "wikidata_qid",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "wikidata_qid"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/wikidata_by",
-     "name": "wikidata_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "wikidata_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/wiki_url",
-     "name": "wiki_url",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "wiki_url"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "connectors/status",
-     "name": "status",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "connectors.csv"
-      },
-      "extract": {
-       "column": "status"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "episodes",
-   "name": "episodes",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/id",
-     "name": "id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/work",
-     "name": "work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/title",
-     "name": "title",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "title"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/label",
-     "name": "label",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "label"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/season",
-     "name": "season",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "season"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/number",
-     "name": "number",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "number"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/date",
-     "name": "date",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "date"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/source",
-     "name": "source",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "source"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/match",
-     "name": "match",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "match"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/urns",
-     "name": "urns",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "urns"
-      }
      },
-     "description": "a list joined with ';'"
+     "description": "the role this claim gives"
     },
     {
      "@type": "cr:Field",
-     "@id": "episodes/connectors",
-     "name": "connectors",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "connectors"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/shared",
-     "name": "shared",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "shared"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/visitors",
-     "name": "visitors",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "visitors"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/visiting_from",
-     "name": "visiting_from",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "visiting_from"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "episodes/matched_by",
-     "name": "matched_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "episodes.csv"
-      },
-      "extract": {
-       "column": "matched_by"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "lineage",
-   "name": "lineage",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/id",
-     "name": "id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/kind",
-     "name": "kind",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "kind"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/directed",
-     "name": "directed",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "directed"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/from_work",
-     "name": "from_work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "from_work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/to_work",
-     "name": "to_work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "to_work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/between",
-     "name": "between",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "between"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/carried_by",
-     "name": "carried_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "carried_by"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/status",
-     "name": "status",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "status"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/disputed",
-     "name": "disputed",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "disputed"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/outside",
-     "name": "outside",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "outside"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/connection_types",
-     "name": "connection_types",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "connection_types"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/methods",
-     "name": "methods",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "methods"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/sources",
-     "name": "sources",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "sources"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/wikidata",
-     "name": "wikidata",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "wikidata"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/wikidata_says",
-     "name": "wikidata_says",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "wikidata_says"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/wikidata_order",
-     "name": "wikidata_order",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "wikidata_order"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "lineage/backdoor_pilot",
-     "name": "backdoor_pilot",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "lineage.csv"
-      },
-      "extract": {
-       "column": "backdoor_pilot"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "links",
-   "name": "links",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "links/from_work",
-     "name": "from_work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "from_work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/to_work",
-     "name": "to_work",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "to_work"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/from_title",
-     "name": "from_title",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "from_title"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/to_title",
-     "name": "to_title",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "to_title"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/via",
-     "name": "via",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "via"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/kind",
-     "name": "kind",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "kind"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/directed",
-     "name": "directed",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "directed"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/modes",
-     "name": "modes",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "modes"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/role_kinds",
-     "name": "role_kinds",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "role_kinds"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/intents",
-     "name": "intents",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "intents"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/statuses",
-     "name": "statuses",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "statuses"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/disputed",
-     "name": "disputed",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "disputed"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/outside",
-     "name": "outside",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "outside"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/connection_types",
-     "name": "connection_types",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "connection_types"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/methods",
-     "name": "methods",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "methods"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/methods_from",
-     "name": "methods_from",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "methods_from"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/methods_to",
-     "name": "methods_to",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "methods_to"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/sources",
-     "name": "sources",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "sources"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/facts",
-     "name": "facts",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "facts"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/episodes",
-     "name": "episodes",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "episodes"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/families",
-     "name": "families",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "families"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/pair_families",
-     "name": "pair_families",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "pair_families"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/support",
-     "name": "support",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "support"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/earlier",
-     "name": "earlier",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "earlier"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "links/same_performer",
-     "name": "same_performer",
-     "dataType": "sc:Boolean",
-     "source": {
-      "fileObject": {
-       "@id": "links.csv"
-      },
-      "extract": {
-       "column": "same_performer"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "not-works",
-   "name": "not-works",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "not-works/id",
-     "name": "id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "not-works.csv"
-      },
-      "extract": {
-       "column": "id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "not-works/title",
-     "name": "title",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "not-works.csv"
-      },
-      "extract": {
-       "column": "title"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "not-works/type",
-     "name": "type",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "not-works.csv"
-      },
-      "extract": {
-       "column": "type"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "not-works/type_as_extracted",
-     "name": "type_as_extracted",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "not-works.csv"
-      },
-      "extract": {
-       "column": "type_as_extracted"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "not-works/type_by",
-     "name": "type_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "not-works.csv"
-      },
-      "extract": {
-       "column": "type_by"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "reviews",
-   "name": "reviews",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/review_id",
-     "name": "review_id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "review_id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/fact_type",
-     "name": "fact_type",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "fact_type"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/fact_id",
-     "name": "fact_id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "fact_id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/verdict",
-     "name": "verdict",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "verdict"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/field",
-     "name": "field",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "field"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/value",
+     "@id": "asserts/value",
      "name": "value",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "reviews.csv"
+       "@id": "edges/asserts.csv"
       },
       "extract": {
        "column": "value"
       }
-     }
-    },
+     },
+     "description": "the corrected value"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-contains",
+   "name": "edges/contains.csv",
+   "field": [
     {
      "@type": "cr:Field",
-     "@id": "reviews/evidence_uri",
-     "name": "evidence_uri",
+     "@id": "contains/start",
+     "name": "start",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "reviews.csv"
+       "@id": "edges/contains.csv"
       },
       "extract": {
-       "column": "evidence_uri"
+       "column": ":START_ID"
       }
-     }
+     },
+     "description": "the urn of the node it starts from"
     },
     {
      "@type": "cr:Field",
-     "@id": "reviews/evidence_sha256",
+     "@id": "contains/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/contains.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "contains/as_written",
+     "name": "as_written",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/contains.csv"
+      },
+      "extract": {
+       "column": "as_written"
+      }
+     },
+     "description": "the episode as the claim writes it"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "contains/match",
+     "name": "match",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/contains.csv"
+      },
+      "extract": {
+       "column": "match"
+      }
+     },
+     "description": "how it was matched: auto, read, parts (a story in several episodes) or found (the claim named none)"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-from",
+   "name": "edges/from.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "from/start",
+     "name": "start",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/from.csv"
+      },
+      "extract": {
+       "column": ":START_ID"
+      }
+     },
+     "description": "the urn of the node it starts from"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "from/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/from.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-has_part",
+   "name": "edges/has_part.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "has_part/start",
+     "name": "start",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/has_part.csv"
+      },
+      "extract": {
+       "column": ":START_ID"
+      }
+     },
+     "description": "the urn of the node it starts from"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "has_part/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/has_part.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-made_by",
+   "name": "edges/made_by.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "made_by/start",
+     "name": "start",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/made_by.csv"
+      },
+      "extract": {
+       "column": ":START_ID"
+      }
+     },
+     "description": "the urn of the node it starts from"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "made_by/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/made_by.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "made_by/stage",
+     "name": "stage",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/made_by.csv"
+      },
+      "extract": {
+       "column": "stage"
+      }
+     },
+     "description": "extraction (taking the statement from the text) or reading (what it asserts)"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-originates",
+   "name": "edges/originates.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "originates/start",
+     "name": "start",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/originates.csv"
+      },
+      "extract": {
+       "column": ":START_ID"
+      }
+     },
+     "description": "the urn of the node it starts from"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "originates/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/originates.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-presents",
+   "name": "edges/presents.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "presents/start",
+     "name": "start",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/presents.csv"
+      },
+      "extract": {
+       "column": ":START_ID"
+      }
+     },
+     "description": "the urn of the node it starts from"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "presents/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/presents.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-raised_on",
+   "name": "edges/raised_on.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "raised_on/start",
+     "name": "start",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/raised_on.csv"
+      },
+      "extract": {
+       "column": ":START_ID"
+      }
+     },
+     "description": "the urn of the node it starts from"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "raised_on/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/raised_on.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "edge-recorded_in",
+   "name": "edges/recorded_in.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "recorded_in/start",
+     "name": "start",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/recorded_in.csv"
+      },
+      "extract": {
+       "column": ":START_ID"
+      }
+     },
+     "description": "the urn of the node it starts from"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "recorded_in/end",
+     "name": "end",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "edges/recorded_in.csv"
+      },
+      "extract": {
+       "column": ":END_ID"
+      }
+     },
+     "description": "the urn of the node it ends at"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "claim",
+   "name": "nodes/claim.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "claim/urn",
+     "name": "urn",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "urn:ID"
+      }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/url",
+     "name": "url",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "url"
+      }
+     },
+     "description": "where it is: the wiki page at its revision, a Gow and Crowe file, a Wikidata item, or a review's evidence (a page or clip)"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/section",
+     "name": "section",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "section"
+      }
+     },
+     "description": "the heading or page it sits under"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/quote",
+     "name": "quote",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "quote"
+      }
+     },
+     "description": "the wiki sentence it was read from (CC BY-SA); empty for Gow and Crowe"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/quote_context",
+     "name": "quote_context",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "quote_context"
+      }
+     },
+     "description": "the sentence before, where the quote alone does not name both works"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/kind",
+     "name": "kind",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "kind"
+      }
+     },
+     "description": "what it asserts as read: westphall, lineage, brand, complication, disputed, non-westphall, other or unknown; for a review, confirm, correct or reject"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/connection_type",
+     "name": "connection_type",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "connection_type"
+      }
+     },
+     "description": "the wiki's type of connection, from the heading it sits under"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/reviewer",
+     "name": "reviewer",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/claim.csv"
+      },
+      "extract": {
+       "column": "reviewer"
+      }
+     },
+     "description": ":Review only: the reviewer's GitHub handle"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "claim/evidence_sha256",
      "name": "evidence_sha256",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "reviews.csv"
+       "@id": "nodes/claim.csv"
       },
       "extract": {
        "column": "evidence_sha256"
       }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/by",
-     "name": "by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/at",
-     "name": "at",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "at"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "reviews/note",
-     "name": "note",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "reviews.csv"
-      },
-      "extract": {
-       "column": "note"
-      }
-     }
+     },
+     "description": "the hash of the evidence at url, where captured"
     }
    ]
   },
   {
    "@type": "cr:RecordSet",
-   "@id": "sources",
-   "name": "sources",
+   "@id": "episode",
+   "name": "nodes/episode.csv",
    "field": [
     {
      "@type": "cr:Field",
-     "@id": "sources/id",
-     "name": "id",
+     "@id": "episode/urn",
+     "name": "urn",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "sources.csv"
+       "@id": "nodes/episode.csv"
       },
       "extract": {
-       "column": "id"
+       "column": "urn:ID"
       }
-     }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
     },
     {
      "@type": "cr:Field",
-     "@id": "sources/title",
+     "@id": "episode/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/episode.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "episode/title",
      "name": "title",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "sources.csv"
+       "@id": "nodes/episode.csv"
       },
       "extract": {
        "column": "title"
       }
-     }
+     },
+     "description": "title as the matched database gives it"
     },
     {
      "@type": "cr:Field",
-     "@id": "sources/author",
-     "name": "author",
-     "dataType": "sc:Text",
+     "@id": "episode/season",
+     "name": "season",
+     "dataType": "sc:Integer",
      "source": {
       "fileObject": {
-       "@id": "sources.csv"
+       "@id": "nodes/episode.csv"
       },
       "extract": {
-       "column": "author"
+       "column": "season:int"
       }
-     }
+     },
+     "description": "its season"
     },
     {
      "@type": "cr:Field",
-     "@id": "sources/licence",
-     "name": "licence",
-     "dataType": "sc:Text",
+     "@id": "episode/number",
+     "name": "number",
+     "dataType": "sc:Integer",
      "source": {
       "fileObject": {
-       "@id": "sources.csv"
+       "@id": "nodes/episode.csv"
       },
       "extract": {
-       "column": "licence"
+       "column": "number:int"
       }
-     }
+     },
+     "description": "its number in the season"
     },
     {
      "@type": "cr:Field",
-     "@id": "sources/licence_url",
-     "name": "licence_url",
+     "@id": "episode/aired",
+     "name": "aired",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "sources.csv"
+       "@id": "nodes/episode.csv"
       },
       "extract": {
-       "column": "licence_url"
+       "column": "aired"
       }
-     }
+     },
+     "description": "its first air date"
     },
     {
      "@type": "cr:Field",
-     "@id": "sources/url",
-     "name": "url",
+     "@id": "episode/source",
+     "name": "source",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "sources.csv"
+       "@id": "nodes/episode.csv"
       },
       "extract": {
-       "column": "url"
+       "column": "source"
       }
-     }
+     },
+     "description": "where the match came from: wikidata, tvmaze or imdb"
     },
     {
      "@type": "cr:Field",
-     "@id": "sources/captured",
-     "name": "captured",
+     "@id": "episode/urns",
+     "name": "urns",
      "dataType": "sc:Text",
+     "repeated": true,
      "source": {
       "fileObject": {
-       "@id": "sources.csv"
+       "@id": "nodes/episode.csv"
       },
       "extract": {
-       "column": "captured"
+       "column": "urns:string[]"
       }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "sources/used_for",
-     "name": "used_for",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "sources.csv"
-      },
-      "extract": {
-       "column": "used_for"
-      }
-     }
+     },
+     "description": "its ids elsewhere as URNs: urn:wikidata, urn:imdb, urn:tvmaze:episode"
     }
    ]
   },
   {
    "@type": "cr:RecordSet",
-   "@id": "wiki-differences",
-   "name": "wiki-differences",
+   "@id": "figment",
+   "name": "nodes/figment.csv",
    "field": [
     {
      "@type": "cr:Field",
-     "@id": "wiki-differences/topic",
+     "@id": "figment/urn",
+     "name": "urn",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/figment.csv"
+      },
+      "extract": {
+       "column": "urn:ID"
+      }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "figment/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/figment.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "figment/name",
+     "name": "name",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/figment.csv"
+      },
+      "extract": {
+       "column": "name"
+      }
+     },
+     "description": "name as the sources give it"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "figment/scope",
+     "name": "scope",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/figment.csv"
+      },
+      "extract": {
+       "column": "scope"
+      }
+     },
+     "description": "how its identity was decided: wiki page, home work, name, reading or claim"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "figment/role_kind",
+     "name": "role_kind",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/figment.csv"
+      },
+      "extract": {
+       "column": "role_kind"
+      }
+     },
+     "description": ":Character only: fictional, historical, legendary, generic, generic_intended, self or not_a_role"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "figment/wiki_url",
+     "name": "wiki_url",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/figment.csv"
+      },
+      "extract": {
+       "column": "wiki_url"
+      }
+     },
+     "description": "its page on the wiki, where it has one"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "figment/urns",
+     "name": "urns",
+     "dataType": "sc:Text",
+     "repeated": true,
+     "source": {
+      "fileObject": {
+       "@id": "nodes/figment.csv"
+      },
+      "extract": {
+       "column": "urns:string[]"
+      }
+     },
+     "description": "its ids elsewhere as URNs: urn:wikidata, urn:imdb (a person)"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "occurrence",
+   "name": "nodes/occurrence.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "occurrence/urn",
+     "name": "urn",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/occurrence.csv"
+      },
+      "extract": {
+       "column": "urn:ID"
+      }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "occurrence/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/occurrence.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "occurrence/role",
+     "name": "role",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/occurrence.csv"
+      },
+      "extract": {
+       "column": "role"
+      }
+     },
+     "description": "guest, regular, adapted (a universe retold in a canon of its own) or unknown"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "occurrence/derivation",
+     "name": "derivation",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/occurrence.csv"
+      },
+      "extract": {
+       "column": "derivation"
+      }
+     },
+     "description": ":Carried only: the source's word, spin-off, sequel, prequel, revival, remake, reboot, franchise …"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "occurrence/backdoor_pilot",
+     "name": "backdoor_pilot",
+     "dataType": "sc:Text",
+     "repeated": true,
+     "source": {
+      "fileObject": {
+       "@id": "nodes/occurrence.csv"
+      },
+      "extract": {
+       "column": "backdoor_pilot:string[]"
+      }
+     },
+     "description": ":Carried only: the episodes the sources name as its backdoor pilot, as written"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "occurrence/intent",
+     "name": "intent",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/occurrence.csv"
+      },
+      "extract": {
+       "column": "intent"
+      }
+     },
+     "description": "did the makers mean it: intended, convenience, or as assessed"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "occurrence/intent_basis",
+     "name": "intent_basis",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/occurrence.csv"
+      },
+      "extract": {
+       "column": "intent_basis"
+      }
+     },
+     "description": "why intent has its value: default from the kind, or assessed"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "question",
+   "name": "nodes/question.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "question/urn",
+     "name": "urn",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/question.csv"
+      },
+      "extract": {
+       "column": "urn:ID"
+      }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "question/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/question.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "question/asks",
+     "name": "asks",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/question.csv"
+      },
+      "extract": {
+       "column": "asks"
+      }
+     },
+     "description": "the question, in words"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "question/topic",
      "name": "topic",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wiki-differences.csv"
+       "@id": "nodes/question.csv"
       },
       "extract": {
        "column": "topic"
       }
-     }
+     },
+     "description": "what kind: wikidata match, episode match, identity, kind, …"
     },
     {
      "@type": "cr:Field",
-     "@id": "wiki-differences/work",
-     "name": "work",
+     "@id": "question/options",
+     "name": "options",
+     "dataType": "sc:Text",
+     "repeated": true,
+     "source": {
+      "fileObject": {
+       "@id": "nodes/question.csv"
+      },
+      "extract": {
+       "column": "options:string[]"
+      }
+     },
+     "description": "answers to choose from, where there are some (Wikidata URNs, best first)"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "question/option_labels",
+     "name": "option_labels",
+     "dataType": "sc:Text",
+     "repeated": true,
+     "source": {
+      "fileObject": {
+       "@id": "nodes/question.csv"
+      },
+      "extract": {
+       "column": "option_labels:string[]"
+      }
+     },
+     "description": "their labels"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "question/option_notes",
+     "name": "option_notes",
+     "dataType": "sc:Text",
+     "repeated": true,
+     "source": {
+      "fileObject": {
+       "@id": "nodes/question.csv"
+      },
+      "extract": {
+       "column": "option_notes:string[]"
+      }
+     },
+     "description": "what tells them apart: description, year, score"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "question/raised",
+     "name": "raised",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wiki-differences.csv"
+       "@id": "nodes/question.csv"
       },
       "extract": {
-       "column": "work"
+       "column": "raised"
       }
-     }
+     },
+     "description": "when it was raised"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "release",
+   "name": "nodes/release.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "release/urn",
+     "name": "urn",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": "urn:ID"
+      }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
     },
     {
      "@type": "cr:Field",
-     "@id": "wiki-differences/title",
+     "@id": "release/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "release/name",
+     "name": "name",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": "name"
+      }
+     },
+     "description": "the release name, westphall-<commit>"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "release/commit",
+     "name": "commit",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": "commit"
+      }
+     },
+     "description": "the build's commit"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "release/licence",
+     "name": "licence",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": "licence"
+      }
+     },
+     "description": "the licence"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "release/licence_url",
+     "name": "licence_url",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": "licence_url"
+      }
+     },
+     "description": "the licence's text"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "release/attribution",
+     "name": "attribution",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": "attribution"
+      }
+     },
+     "description": "the attribution the licence asks for"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "release/changes",
+     "name": "changes",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/release.csv"
+      },
+      "extract": {
+       "column": "changes"
+      }
+     },
+     "description": "the changes made to the sources, as the licence asks"
+    }
+   ]
+  },
+  {
+   "@type": "cr:RecordSet",
+   "@id": "source",
+   "name": "nodes/source.csv",
+   "field": [
+    {
+     "@type": "cr:Field",
+     "@id": "source/urn",
+     "name": "urn",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/source.csv"
+      },
+      "extract": {
+       "column": "urn:ID"
+      }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "source/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/source.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "source/title",
      "name": "title",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wiki-differences.csv"
+       "@id": "nodes/source.csv"
       },
       "extract": {
        "column": "title"
       }
-     }
+     },
+     "description": "its title"
     },
     {
      "@type": "cr:Field",
-     "@id": "wiki-differences/claim",
-     "name": "claim",
+     "@id": "source/author",
+     "name": "author",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wiki-differences.csv"
+       "@id": "nodes/source.csv"
       },
       "extract": {
-       "column": "claim"
+       "column": "author"
       }
-     }
+     },
+     "description": "who made it"
     },
     {
      "@type": "cr:Field",
-     "@id": "wiki-differences/heading",
-     "name": "heading",
+     "@id": "source/licence",
+     "name": "licence",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wiki-differences.csv"
+       "@id": "nodes/source.csv"
       },
       "extract": {
-       "column": "heading"
+       "column": "licence"
       }
-     }
+     },
+     "description": "its licence"
     },
     {
      "@type": "cr:Field",
-     "@id": "wiki-differences/url",
+     "@id": "source/licence_url",
+     "name": "licence_url",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/source.csv"
+      },
+      "extract": {
+       "column": "licence_url"
+      }
+     },
+     "description": "the licence's text"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "source/url",
      "name": "url",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wiki-differences.csv"
+       "@id": "nodes/source.csv"
       },
       "extract": {
        "column": "url"
       }
-     }
+     },
+     "description": "where it is"
     },
     {
      "@type": "cr:Field",
-     "@id": "wiki-differences/note",
-     "name": "note",
+     "@id": "source/captured",
+     "name": "captured",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wiki-differences.csv"
+       "@id": "nodes/source.csv"
       },
       "extract": {
-       "column": "note"
+       "column": "captured"
       }
-     }
+     },
+     "description": "when it was captured"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "source/used_for",
+     "name": "used_for",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/source.csv"
+      },
+      "extract": {
+       "column": "used_for"
+      }
+     },
+     "description": "what this data takes from it"
     }
    ]
   },
   {
    "@type": "cr:RecordSet",
-   "@id": "wikidata-lineage-leads",
-   "name": "wikidata-lineage-leads",
+   "@id": "step",
+   "name": "nodes/step.csv",
    "field": [
     {
      "@type": "cr:Field",
-     "@id": "wikidata-lineage-leads/work_a",
-     "name": "work_a",
+     "@id": "step/urn",
+     "name": "urn",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-lineage-leads.csv"
+       "@id": "nodes/step.csv"
       },
       "extract": {
-       "column": "work_a"
+       "column": "urn:ID"
       }
-     }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-lineage-leads/title_a",
-     "name": "title_a",
+     "@id": "step/labels",
+     "name": "labels",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-lineage-leads.csv"
+       "@id": "nodes/step.csv"
       },
       "extract": {
-       "column": "title_a"
+       "column": ":LABEL"
       }
-     }
+     },
+     "description": "the node's labels, joined with ;"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-lineage-leads/rel",
-     "name": "rel",
+     "@id": "step/method",
+     "name": "method",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-lineage-leads.csv"
+       "@id": "nodes/step.csv"
       },
       "extract": {
-       "column": "rel"
+       "column": "method"
       }
-     }
+     },
+     "description": "script, model, reading or review"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-lineage-leads/work_b",
-     "name": "work_b",
+     "@id": "step/detail",
+     "name": "detail",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-lineage-leads.csv"
+       "@id": "nodes/step.csv"
       },
       "extract": {
-       "column": "work_b"
+       "column": "detail"
       }
-     }
+     },
+     "description": "the rule, the model or the reading"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-lineage-leads/title_b",
-     "name": "title_b",
+     "@id": "step/description",
+     "name": "description",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-lineage-leads.csv"
+       "@id": "nodes/step.csv"
       },
       "extract": {
-       "column": "title_b"
+       "column": "description"
       }
-     }
+     },
+     "description": "what it did"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "step/rows_made",
+     "name": "rows_made",
+     "dataType": "sc:Integer",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/step.csv"
+      },
+      "extract": {
+       "column": "rows_made:int"
+      }
+     },
+     "description": "how many rows it made"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "step/commit",
+     "name": "commit",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/step.csv"
+      },
+      "extract": {
+       "column": "commit"
+      }
+     },
+     "description": "the commit that recorded its results"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "step/started",
+     "name": "started",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/step.csv"
+      },
+      "extract": {
+       "column": "started"
+      }
+     },
+     "description": "when it started"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "step/ended",
+     "name": "ended",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/step.csv"
+      },
+      "extract": {
+       "column": "ended"
+      }
+     },
+     "description": "when it ended"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "step/prompt_sha256",
+     "name": "prompt_sha256",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/step.csv"
+      },
+      "extract": {
+       "column": "prompt_sha256"
+      }
+     },
+     "description": "for a model run or reading, the hash of its instructions"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "step/results_sha256",
+     "name": "results_sha256",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/step.csv"
+      },
+      "extract": {
+       "column": "results_sha256"
+      }
+     },
+     "description": "the hash of its results"
     }
    ]
   },
   {
    "@type": "cr:RecordSet",
-   "@id": "wikidata-review-queue",
-   "name": "wikidata-review-queue",
+   "@id": "work",
+   "name": "nodes/work.csv",
    "field": [
     {
      "@type": "cr:Field",
-     "@id": "wikidata-review-queue/work_id",
-     "name": "work_id",
+     "@id": "work/urn",
+     "name": "urn",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-review-queue.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
-       "column": "work_id"
+       "column": "urn:ID"
       }
-     }
+     },
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-review-queue/title",
+     "@id": "work/labels",
+     "name": "labels",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/work.csv"
+      },
+      "extract": {
+       "column": ":LABEL"
+      }
+     },
+     "description": "the node's labels, joined with ;"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "work/title",
      "name": "title",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-review-queue.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
        "column": "title"
       }
-     }
+     },
+     "description": "title of the work as the sources give it"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-review-queue/type",
-     "name": "type",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "type"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/year",
+     "@id": "work/year",
      "name": "year",
-     "dataType": "sc:Text",
+     "dataType": "sc:Integer",
      "source": {
       "fileObject": {
-       "@id": "wikidata-review-queue.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
-       "column": "year"
+       "column": "year:int"
       }
-     }
+     },
+     "description": "earliest year on its Wikidata item (publication, start or inception)"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-review-queue/reason",
-     "name": "reason",
+     "@id": "work/form_from",
+     "name": "form_from",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "wikidata-review-queue.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
-       "column": "reason"
+       "column": "form_from"
       }
-     }
+     },
+     "description": "where its form labels came from: wiki category or wikidata"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-review-queue/wiki_page",
-     "name": "wiki_page",
+     "@id": "work/traits",
+     "name": "traits",
      "dataType": "sc:Text",
+     "repeated": true,
      "source": {
       "fileObject": {
-       "@id": "wikidata-review-queue.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
-       "column": "wiki_page"
+       "column": "traits:string[]"
       }
-     }
+     },
+     "description": "animated, part animated, anthology, reality or sketch comedy, from Wikidata; empty means not known, not none"
     },
     {
      "@type": "cr:Field",
-     "@id": "wikidata-review-queue/qid_1",
-     "name": "qid_1",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "qid_1"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/label_1",
-     "name": "label_1",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "label_1"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/description_1",
-     "name": "description_1",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "description_1"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/year_1",
-     "name": "year_1",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "year_1"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/instance_of_1",
-     "name": "instance_of_1",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "instance_of_1"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/imdb_1",
-     "name": "imdb_1",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "imdb_1"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/score_1",
-     "name": "score_1",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "score_1"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/qid_2",
-     "name": "qid_2",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "qid_2"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/label_2",
-     "name": "label_2",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "label_2"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/description_2",
-     "name": "description_2",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "description_2"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/year_2",
-     "name": "year_2",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "year_2"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/instance_of_2",
-     "name": "instance_of_2",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "instance_of_2"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/imdb_2",
-     "name": "imdb_2",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "imdb_2"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/score_2",
-     "name": "score_2",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "score_2"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/qid_3",
-     "name": "qid_3",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "qid_3"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/label_3",
-     "name": "label_3",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "label_3"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/description_3",
-     "name": "description_3",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "description_3"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/year_3",
-     "name": "year_3",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "year_3"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/instance_of_3",
-     "name": "instance_of_3",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "instance_of_3"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/imdb_3",
-     "name": "imdb_3",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "imdb_3"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/score_3",
-     "name": "score_3",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "score_3"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/reading",
-     "name": "reading",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "reading"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/reading_label",
-     "name": "reading_label",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "reading_label"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/reading_description",
-     "name": "reading_description",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "reading_description"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "wikidata-review-queue/reading_basis",
-     "name": "reading_basis",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "wikidata-review-queue.csv"
-      },
-      "extract": {
-       "column": "reading_basis"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "@type": "cr:RecordSet",
-   "@id": "works",
-   "name": "works",
-   "field": [
-    {
-     "@type": "cr:Field",
-     "@id": "works/id",
-     "name": "id",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "id"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/title",
-     "name": "title",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "title"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/type",
-     "name": "type",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "type"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/on_wiki",
+     "@id": "work/on_wiki",
      "name": "on_wiki",
      "dataType": "sc:Boolean",
      "source": {
       "fileObject": {
-       "@id": "works.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
-       "column": "on_wiki"
+       "column": "on_wiki:boolean"
       }
-     }
+     },
+     "description": "it has its own page on the wiki"
     },
     {
      "@type": "cr:Field",
-     "@id": "works/wikidata_status",
+     "@id": "work/wiki_url",
+     "name": "wiki_url",
+     "dataType": "sc:Text",
+     "source": {
+      "fileObject": {
+       "@id": "nodes/work.csv"
+      },
+      "extract": {
+       "column": "wiki_url"
+      }
+     },
+     "description": "its page on the wiki"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "work/only_connection",
+     "name": "only_connection",
+     "dataType": "sc:Text",
+     "repeated": true,
+     "source": {
+      "fileObject": {
+       "@id": "nodes/work.csv"
+      },
+      "extract": {
+       "column": "only_connection:string[]"
+      }
+     },
+     "description": "the wiki's Noncontiguous, Disputed or Unsubstantiated category, where that is its only connection"
+    },
+    {
+     "@type": "cr:Field",
+     "@id": "work/wikidata_status",
      "name": "wikidata_status",
      "dataType": "sc:Text",
      "source": {
       "fileObject": {
-       "@id": "works.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
        "column": "wikidata_status"
       }
-     }
+     },
+     "description": "how its Wikidata match was settled: auto, read, review or none"
     },
     {
      "@type": "cr:Field",
-     "@id": "works/wikidata_qid",
-     "name": "wikidata_qid",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "wikidata_qid"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/wikidata_candidate",
-     "name": "wikidata_candidate",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "wikidata_candidate"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/urns",
+     "@id": "work/urns",
      "name": "urns",
      "dataType": "sc:Text",
+     "repeated": true,
      "source": {
       "fileObject": {
-       "@id": "works.csv"
+       "@id": "nodes/work.csv"
       },
       "extract": {
-       "column": "urns"
+       "column": "urns:string[]"
       }
      },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/merged_from",
-     "name": "merged_from",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "merged_from"
-      }
-     },
-     "description": "a list joined with ';'"
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/wikidata_by",
-     "name": "wikidata_by",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "wikidata_by"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/connectors",
-     "name": "connectors",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "connectors"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/shared",
-     "name": "shared",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "shared"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/visitors",
-     "name": "visitors",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "visitors"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/visiting_from",
-     "name": "visiting_from",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "visiting_from"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/year",
-     "name": "year",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "year"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/formats",
-     "name": "formats",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "formats"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/format_from",
-     "name": "format_from",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "format_from"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/only_connection",
-     "name": "only_connection",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "only_connection"
-      }
-     }
-    },
-    {
-     "@type": "cr:Field",
-     "@id": "works/traits",
-     "name": "traits",
-     "dataType": "sc:Text",
-     "source": {
-      "fileObject": {
-       "@id": "works.csv"
-      },
-      "extract": {
-       "column": "traits"
-      }
-     }
+     "description": "its ids elsewhere as URNs: urn:wikidata, urn:imdb, urn:tmdb, urn:tvmaze, urn:eidr"
     }
    ]
   }

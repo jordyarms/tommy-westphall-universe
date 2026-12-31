@@ -1,0 +1,434 @@
+{
+  "style": {
+    "font-family": "sans-serif",
+    "background-color": "#ffffff",
+    "background-image": "",
+    "background-size": "100%",
+    "node-color": "#ffffff",
+    "border-width": 4,
+    "border-color": "#000000",
+    "radius": 50,
+    "node-padding": 5,
+    "node-margin": 2,
+    "outside-position": "auto",
+    "node-icon-image": "",
+    "node-background-image": "",
+    "icon-position": "inside",
+    "icon-size": 64,
+    "caption-position": "inside",
+    "caption-max-width": 200,
+    "caption-color": "#000000",
+    "caption-font-size": 50,
+    "caption-font-weight": "normal",
+    "label-position": "inside",
+    "label-display": "pill",
+    "label-color": "#000000",
+    "label-background-color": "#ffffff",
+    "label-border-color": "#000000",
+    "label-border-width": 4,
+    "label-font-size": 40,
+    "label-padding": 5,
+    "label-margin": 4,
+    "directionality": "directed",
+    "detail-position": "inline",
+    "detail-orientation": "parallel",
+    "arrow-width": 5,
+    "arrow-color": "#000000",
+    "margin-start": 5,
+    "margin-end": 5,
+    "margin-peer": 20,
+    "attachment-start": "normal",
+    "attachment-end": "normal",
+    "relationship-icon-image": "",
+    "type-color": "#000000",
+    "type-background-color": "#ffffff",
+    "type-border-color": "#000000",
+    "type-border-width": 0,
+    "type-font-size": 16,
+    "type-padding": 5,
+    "property-position": "outside",
+    "property-alignment": "colon",
+    "property-color": "#000000",
+    "property-font-size": 16,
+    "property-font-weight": "normal"
+  },
+  "nodes": [
+    {
+      "id": "n0",
+      "position": {
+        "x": 2652.1080805811757,
+        "y": 1399.6204895708752
+      },
+      "caption": "",
+      "labels": [
+        "Work",
+        "Film",
+        "TVFilm",
+        "ShortFilm",
+        "DirectToVideo",
+        "Series",
+        "Miniseries",
+        "WebSeries",
+        "TVSpecial"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "title": "string | title of the work as the sources give it",
+        "year": "integer | earliest year on its Wikidata item (publication, start or inception)",
+        "form_from": "string | where its form labels came from: wiki category or wikidata",
+        "traits": "list | animated, part animated, anthology, reality or sketch comedy, from Wikidata; empty means not known, not none",
+        "on_wiki": "boolean | it has its own page on the wiki",
+        "wiki_url": "string | its page on the wiki",
+        "only_connection": "list | the wiki's Noncontiguous, Disputed or Unsubstantiated category, where that is its only connection",
+        "wikidata_status": "string | how its Wikidata match was settled: auto, read, review or none",
+        "urns": "list | its ids elsewhere as URNs: urn:wikidata, urn:imdb, urn:tmdb, urn:tvmaze, urn:eidr"
+      },
+      "style": {
+        "node-color": "#2B6CB0",
+        "border-color": "#2B6CB0"
+      }
+    },
+    {
+      "id": "n1",
+      "position": {
+        "x": 2387.3478434919325,
+        "y": 1246.7610954166914
+      },
+      "caption": "",
+      "labels": [
+        "Episode"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "title": "string | title as the matched database gives it",
+        "season": "integer | its season",
+        "number": "integer | its number in the season",
+        "aired": "date | its first air date",
+        "source": "string | where the match came from: wikidata, tvmaze or imdb",
+        "urns": "list | its ids elsewhere as URNs: urn:wikidata, urn:imdb, urn:tvmaze:episode"
+      },
+      "style": {
+        "node-color": "#2B6CB0",
+        "border-color": "#2B6CB0"
+      }
+    },
+    {
+      "id": "n2",
+      "position": {
+        "x": 2387.3478434919275,
+        "y": 1552.4798837250619
+      },
+      "caption": "",
+      "labels": [
+        "Figment",
+        "Character",
+        "Person",
+        "Place",
+        "Organization",
+        "Brand",
+        "Object",
+        "ConceptDesign",
+        "Event",
+        "Concept",
+        "Universe",
+        "Nonfiction"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "name": "string | name as the sources give it",
+        "scope": "string | how its identity was decided: wiki page, home work, name, reading or claim",
+        "role_kind": "string | :Character only: fictional, historical, legendary, generic, generic_intended, self or not_a_role",
+        "wiki_url": "string | its page on the wiki, where it has one",
+        "urns": "list | its ids elsewhere as URNs: urn:wikidata, urn:imdb (a person)"
+      },
+      "style": {
+        "node-color": "#2F855A",
+        "border-color": "#2F855A"
+      }
+    },
+    {
+      "id": "n3",
+      "position": {
+        "x": 2122.5876064026793,
+        "y": 1399.6204895708754
+      },
+      "caption": "",
+      "labels": [
+        "Occurrence",
+        "Appearance",
+        "Mention",
+        "Prop",
+        "Footage",
+        "Performance",
+        "Carried"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "role": "string | guest, regular, adapted (a universe retold in a canon of its own) or unknown",
+        "derivation": "string | :Carried only: the source's word, spin-off, sequel, prequel, revival, remake, reboot, franchise …",
+        "backdoor_pilot": "list | :Carried only: the episodes the sources name as its backdoor pilot, as written",
+        "intent": "string | did the makers mean it: intended, convenience, or as assessed",
+        "intent_basis": "string | why intent has its value: default from the kind, or assessed"
+      },
+      "style": {
+        "node-color": "#68A57E",
+        "border-color": "#68A57E"
+      }
+    },
+    {
+      "id": "n4",
+      "position": {
+        "x": 2122.5876064026793,
+        "y": 942.5876064026792
+      },
+      "caption": "",
+      "labels": [
+        "Claim",
+        "Review"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "url": "string | where it is: the wiki page at its revision, a Gow and Crowe file, a Wikidata item, or a review's evidence (a page or clip)",
+        "section": "string | the heading or page it sits under",
+        "quote": "string | the wiki sentence it was read from (CC BY-SA); empty for Gow and Crowe",
+        "quote_context": "string | the sentence before, where the quote alone does not name both works",
+        "kind": "string | what it asserts as read: westphall, lineage, brand, complication, disputed, non-westphall, other or unknown; for a review, confirm, correct or reject",
+        "connection_type": "string | the wiki's type of connection, from the heading it sits under",
+        "reviewer": "string | :Review only: the reviewer's GitHub handle",
+        "evidence_sha256": "string | the hash of the evidence at url, where captured"
+      },
+      "style": {
+        "node-color": "#975A16",
+        "border-color": "#975A16"
+      }
+    },
+    {
+      "id": "n5",
+      "position": {
+        "x": 2122.5876064026793,
+        "y": 719.0196657174447
+      },
+      "caption": "",
+      "labels": [
+        "Source"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "title": "string | its title",
+        "author": "string | who made it",
+        "licence": "string | its licence",
+        "licence_url": "string | the licence's text",
+        "url": "string | where it is",
+        "captured": "date | when it was captured",
+        "used_for": "string | what this data takes from it"
+      },
+      "style": {
+        "node-color": "#975A16",
+        "border-color": "#975A16"
+      }
+    },
+    {
+      "id": "n6",
+      "position": {
+        "x": 1784.7924941564993,
+        "y": 942.5876064026792
+      },
+      "caption": "",
+      "labels": [
+        "Step"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "method": "string | script, model, reading or review",
+        "detail": "string | the rule, the model or the reading",
+        "description": "string | what it did",
+        "rows_made": "integer | how many rows it made",
+        "commit": "string | the commit that recorded its results",
+        "started": "datetime | when it started",
+        "ended": "datetime | when it ended",
+        "prompt_sha256": "string | for a model run or reading, the hash of its instructions",
+        "results_sha256": "string | the hash of its results"
+      },
+      "style": {
+        "node-color": "#975A16",
+        "border-color": "#975A16"
+      }
+    },
+    {
+      "id": "n7",
+      "position": {
+        "x": 1494.5775800211175,
+        "y": 942.5876064026792
+      },
+      "caption": "",
+      "labels": [
+        "Release"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "name": "string | the release name, westphall-<commit>",
+        "commit": "string | the build's commit",
+        "licence": "string | the licence",
+        "licence_url": "string | the licence's text",
+        "attribution": "string | the attribution the licence asks for",
+        "changes": "string | the changes made to the sources, as the licence asks"
+      },
+      "style": {
+        "node-color": "#975A16",
+        "border-color": "#975A16"
+      }
+    },
+    {
+      "id": "n8",
+      "position": {
+        "x": 2820.539390194831,
+        "y": 1568.0517991845304
+      },
+      "caption": "",
+      "labels": [
+        "Question"
+      ],
+      "properties": {
+        "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+        "asks": "string | the question, in words",
+        "topic": "string | what kind: wikidata match, episode match, identity, kind, …",
+        "options": "list | answers to choose from, where there are some (Wikidata URNs, best first)",
+        "option_labels": "list | their labels",
+        "option_notes": "list | what tells them apart: description, year, score",
+        "raised": "datetime | when it was raised"
+      },
+      "style": {
+        "node-color": "#4A5568",
+        "border-color": "#4A5568"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "n0",
+      "fromId": "n3",
+      "toId": "n2",
+      "type": "PRESENTS",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "n1",
+      "fromId": "n0",
+      "toId": "n2",
+      "type": "ORIGINATES",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "n2",
+      "fromId": "n1",
+      "toId": "n3",
+      "type": "CONTAINS",
+      "properties": {
+        "as_written": "string | the episode as the claim writes it",
+        "match": "string | how it was matched: auto, read, parts (a story in several episodes) or found (the claim named none)"
+      },
+      "style": {}
+    },
+    {
+      "id": "n4",
+      "fromId": "n0",
+      "toId": "n1",
+      "type": "HAS_PART",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "n6",
+      "fromId": "n4",
+      "toId": "n3",
+      "type": "ASSERTS",
+      "properties": {
+        "mode": "string | how this claim says the figment occurs (it may disagree with other claims)",
+        "role": "string | the role this claim gives",
+        "derivation": "string | the derivation this claim gives",
+        "basis": "string | why it was read so",
+        "field": "string | for a review that corrects: the property corrected",
+        "value": "string | the corrected value"
+      },
+      "style": {}
+    },
+    {
+      "id": "n7",
+      "fromId": "n4",
+      "toId": "n5",
+      "type": "FROM",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "n8",
+      "fromId": "n4",
+      "toId": "n6",
+      "type": "MADE_BY",
+      "properties": {
+        "stage": "string | extraction (taking the statement from the text) or reading (what it asserts)"
+      },
+      "style": {}
+    },
+    {
+      "id": "n9",
+      "fromId": "n6",
+      "toId": "n7",
+      "type": "RECORDED_IN",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "r3",
+      "fromId": "n0",
+      "toId": "n3",
+      "type": "CONTAINS",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "r0",
+      "fromId": "n4",
+      "toId": "n4",
+      "type": "CONTESTS",
+      "properties": {
+        "why": "string | what it disputes: a bad reading, a wrong episode, …"
+      },
+      "style": {}
+    },
+    {
+      "id": "r1",
+      "fromId": "n4",
+      "toId": "n8",
+      "type": "ANSWERS",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "r2",
+      "fromId": "n8",
+      "toId": "n0",
+      "type": "RAISED_ON",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "r4",
+      "fromId": "n8",
+      "toId": "n3",
+      "type": "RAISED_ON",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "r5",
+      "fromId": "n8",
+      "toId": "n2",
+      "type": "RAISED_ON",
+      "properties": {},
+      "style": {}
+    }
+  ]
+}

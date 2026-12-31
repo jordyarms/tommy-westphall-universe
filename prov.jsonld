@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-511d3d2:",
+  "wp": "urn:westphall:westphall-f502e45:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -35,7 +35,7 @@
    "@id": "wp:agent/scripts",
    "@type": "prov:SoftwareAgent",
    "schema:name": "the project's scripts (tools/*.py)",
-   "commit": "511d3d2",
+   "commit": "5d27e8d",
    "prov:actedOnBehalfOf": {
     "@id": "wp:agent/maintainer"
    }
@@ -938,9 +938,9 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "recorded_in_commit": "511d3d2",
+   "recorded_in_commit": "ef25689",
    "recorded_at": {
-    "@value": "2026-12-27T00:01:45-05:00",
+    "@value": "2026-12-30T12:49:19-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
@@ -950,7 +950,7 @@
     },
     {
      "path": "model/derive.cypher",
-     "sha256": "888a77c8d7bb4ba682e054ec9e6c094b54cd78763409b4998a930388e2174cec"
+     "sha256": "c2cd0040cfe99b4f87eb5fc17cdca832945fc57881d913563c60f336ef1048ca"
     },
     {
      "path": "jobs/connection-types/types.txt",
@@ -1131,15 +1131,15 @@
      "@id": "wp:act/wikidata-match"
     }
    ],
-   "recorded_in_commit": "511d3d2",
+   "recorded_in_commit": "ef25689",
    "recorded_at": {
-    "@value": "2026-12-27T00:01:45-05:00",
+    "@value": "2026-12-30T12:49:19-05:00",
     "@type": "xsd:dateTime"
    },
    "wp:files": [
     {
      "path": "model/derive.cypher",
-     "sha256": "888a77c8d7bb4ba682e054ec9e6c094b54cd78763409b4998a930388e2174cec"
+     "sha256": "c2cd0040cfe99b4f87eb5fc17cdca832945fc57881d913563c60f336ef1048ca"
     },
     {
      "path": "tools/build_graph.py",
@@ -1232,29 +1232,72 @@
     }
    ],
    "prov:endedAtTime": {
-    "@value": "2026-12-27T05:02:04+00:00",
+    "@value": "2026-12-30T19:51:42+00:00",
     "@type": "xsd:dateTime"
    },
-   "commit": "511d3d2",
-   "wp:inputsSha256": "cf7d5aa5d76c7f57"
+   "commit": "5d27e8d",
+   "wp:inputsSha256": "de6b42edbc08fa8e"
   },
   {
    "@id": "wp:act/release",
    "@type": "prov:Activity",
-   "dct:description": "this package, from the graph (tools/release.py)",
+   "dct:description": "the source release's tables, from the graph (tools/release.py); converted here",
    "prov:wasAssociatedWith": {
     "@id": "wp:agent/scripts"
    },
    "prov:used": {
     "@id": "wp:act/build-graph"
    },
-   "commit": "511d3d2"
+   "commit": "5d27e8d"
   },
   {
-   "@id": "wp:file/links.csv",
+   "@id": "wp:act/convert4",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/scripts"
+   },
+   "prov:used": [
+    {
+     "@id": "wp:act/release"
+    },
+    {
+     "@id": "wp:act/figment-labels"
+    }
+   ],
+   "dct:description": "converted the source release to model 4 (tools/convert4.py)",
+   "commit": "f502e45",
+   "code_sha256": "dff5185833fd4abc31ad8f5027376274bc4bb75c545e96d33c27e8e983243423",
+   "source_release": "westphall-5d27e8d",
+   "source_namespace": "urn:westphall:westphall-5d27e8d:"
+  },
+  {
+   "@id": "wp:act/figment-labels",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/claude-opus-5-5"
+   },
+   "dct:description": "read the claim text of each figment the extraction left without a kind and gave it a label, or left it unsettled with a question (model/readings4/figments.csv)",
+   "rows": 396,
+   "results_sha256": "e0237fe4854f03573714a2de7b62896394d65fbd4e87baeea20e4327cfd4cf6e",
+   "commit": "f502e45"
+  },
+  {
+   "@id": "wp:act/package4",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/scripts"
+   },
+   "prov:used": {
+    "@id": "wp:act/convert4"
+   },
+   "dct:description": "this package (tools/package4.py)",
+   "commit": "f502e45"
+  },
+  {
+   "@id": "wp:file/edges/asserts.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1279,14 +1322,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "e1c280e9c6e5a2e578cddc55914d7281de2105f907ed6e43d42d97283d3548d8",
-   "rows": 55050
+   "sha256": "a92d45ebf43b63009838b4b59ca924aefb8d885f81156376dfe6bed0394c2854"
   },
   {
-   "@id": "wp:file/works.csv",
+   "@id": "wp:file/edges/contains.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1311,14 +1353,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "3dbcd7166a75154b3f05ee49ff511f16135c9c088d87539b5537a8f924ae3030",
-   "rows": 4758
+   "sha256": "6f8bf94fe858f1b9ef88b0c20ba546b3692f1d04162b0d3eed75e452c667b6d4"
   },
   {
-   "@id": "wp:file/not-works.csv",
+   "@id": "wp:file/edges/from.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1343,14 +1384,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "54f912431cc4cca700f266d6cfa331d42ca1141478695c360e92a321282601ad",
-   "rows": 40
+   "sha256": "8d96f168437d35737f3bf703524fb62968de60981950072eefbe473267e6e491"
   },
   {
-   "@id": "wp:file/connectors.csv",
+   "@id": "wp:file/edges/has_part.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1375,14 +1415,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "1e9d3c09c65587b28471cbd37020461a00e88b56fb521fe3058fce2104c867cc",
-   "rows": 3586
+   "sha256": "ea3aab66694f432ee5e531a7743cf388087ed51a71f0ac52cb0ff878dbe8c8c4"
   },
   {
-   "@id": "wp:file/appearances.csv",
+   "@id": "wp:file/edges/made_by.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1407,14 +1446,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "db0b09df6c7ed5a2917234903eeaac070ba71eb843d56f10a3a705e219e4519a",
-   "rows": 10380
+   "sha256": "5a2aa56d2b81dc3e773238773acc0a31296a008164fadc80b988707c3e2439b7"
   },
   {
-   "@id": "wp:file/episodes.csv",
+   "@id": "wp:file/edges/originates.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1439,14 +1477,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "7dc2ae6be4a3c760996b11f0f4a9551df59cc39e59c13d31bf6f4f45a48e3439",
-   "rows": 2003
+   "sha256": "167c10fefba437745e8a59f5b89a01b08b4c7c72972276f285b6cb22bdf7665e"
   },
   {
-   "@id": "wp:file/lineage.csv",
+   "@id": "wp:file/edges/presents.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1471,14 +1508,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "1b7ee45cddc3bf01a0c5f916093d80581a8c031258d1098c92f78817ed9d3887",
-   "rows": 2508
+   "sha256": "b5e1f39560e38673a827c76690fb72bc53c9fdac547b6fe80c7a0d5be5b557f2"
   },
   {
-   "@id": "wp:file/claims.csv",
+   "@id": "wp:file/edges/raised_on.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1503,14 +1539,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "9a3379e7591ccd069c27a6e85eab8df428ee51a6e58136883034262f6ac2de2f",
-   "rows": 11158
+   "sha256": "48c2a02dc4b7ed23c362be99c261ebb188c57aa97c2b7531fece9b6d168b0437"
   },
   {
-   "@id": "wp:file/asserts.csv",
+   "@id": "wp:file/edges/recorded_in.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1535,14 +1570,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "281e8b329efdf23668a31bbc9d777b17562b7dcb95a79ee826066544dbf3532b",
-   "rows": 19443
+   "sha256": "a9ae8681c5a1de596bb5942f16dcb8ba36f57591f1ce5fbcff6b391f13bee28e"
   },
   {
-   "@id": "wp:file/sources.csv",
+   "@id": "wp:file/nodes/claim.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1567,14 +1601,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "eebb85b36aab6afa4f5b3c378095071dc0c46724325c39b0de9c697112b028b6",
-   "rows": 7
+   "sha256": "bf80c4fc84ef5abf09c3d996337fe33b2221aa62d9315ed4448ccff88aca1325"
   },
   {
-   "@id": "wp:file/wikidata-review-queue.csv",
+   "@id": "wp:file/nodes/episode.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1599,14 +1632,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "db9716dc9b92fb3cba368a424d29ed3f4f6d5415631552600002ef4e8fabe22a",
-   "rows": 896
+   "sha256": "d2f749476746e915e7a640a9ea661b484ae00ab37929c8c0f535b15ce43164fd"
   },
   {
-   "@id": "wp:file/wikidata-lineage-leads.csv",
+   "@id": "wp:file/nodes/figment.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1631,14 +1663,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "5031a18ffb8449f8208d42f5ab67d6eb14864822999b9caee842f15d4d848945",
-   "rows": 546
+   "sha256": "6cad8e936cbc38e430e563d6513ca87292233a1b6da9928ee5e8d03e97f5cfd0"
   },
   {
-   "@id": "wp:file/reviews.csv",
+   "@id": "wp:file/nodes/occurrence.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1663,14 +1694,13 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "89999662af442b6337cdeb5090c99960b5579dc2c825f36c100c6b60ed781dfc",
-   "rows": 0
+   "sha256": "c0bdb011d33d9d2ccdf4cbcb8e110a522971664d760e60cee2145e14e85824d0"
   },
   {
-   "@id": "wp:file/wiki-differences.csv",
+   "@id": "wp:file/nodes/question.csv",
    "@type": "prov:Entity",
    "prov:wasGeneratedBy": {
-    "@id": "wp:act/release"
+    "@id": "wp:act/package4"
    },
    "prov:wasDerivedFrom": [
     {
@@ -1695,8 +1725,255 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "b159404d0890bc6eed82fdd924c0719682bc54b1e0dc0472e00c16bcb9e86304",
-   "rows": 979
+   "sha256": "df0398181e354bd832d3b19a09ee45088d1931ac7e60317ad90e50e1ec547cf5"
+  },
+  {
+   "@id": "wp:file/nodes/release.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "6b403ffc34575a2611b79cb967f6df34adb7c318f21cfa6dc5209c80a3f04c26"
+  },
+  {
+   "@id": "wp:file/nodes/source.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "0657a309919961a2b20e0cc18738ad2933c531965421f9edf9f3fa91d6582d02"
+  },
+  {
+   "@id": "wp:file/nodes/step.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "bf43a1b08088e49995e752042833cf9fe45a0996172f40c326ba4ab71d61a910"
+  },
+  {
+   "@id": "wp:file/nodes/work.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "2c3fa672524a71080a9624b03ca3ebd405bf29d32b225cf09521b94ed9fdbced"
+  },
+  {
+   "@id": "wp:file/model.arrows.json",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "ad03c880190cee3f7c7e37fb948263d71b02f6ae367c70393a8efadcfff7210b"
+  },
+  {
+   "@id": "wp:file/README.md",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "8c5b642d2565bf9ced28666b69051e04efed03e3df099a94ac6fa2cb8a2fc44c"
+  },
+  {
+   "@id": "wp:file/NOTICE",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "5e5daad85af90bc76d722d1b5e2982c1fd36d8fefd8b198fca9e4ca21fa3193c"
+  },
+  {
+   "@id": "wp:file/report.json",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "b2a416ebe85f234fc1fcda59ca926f59207d2766161b109a179d2b24a568075c"
   }
  ]
 }

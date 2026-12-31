@@ -1,0 +1,22 @@
+name: Answer a question
+description: An answer to one of the data's open questions (nodes/question.csv)
+title: "Answer: "
+labels: [answer]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: The question's urn
+      description: "From nodes/question.csv (urn:westphall:question:...)"
+    validations: {required: true}
+  - type: textarea
+    id: answer
+    attributes:
+      label: The answer
+      description: "For a Wikidata match, the item (Q...); for what a figment is, its kind; for what connects two works, the figment"
+    validations: {required: true}
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A page, episode or clip that shows it (optional)
