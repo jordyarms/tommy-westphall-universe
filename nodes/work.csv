@@ -27,7 +27,7 @@ urn:westphall:work:u03a1a147ea5f,Work,The Great Race,,,,false,,,review,
 urn:westphall:work:u03b4d1d39361,Work;Film,Seed of Chucky,2004,wikidata,,false,,,auto,urn:wikidata:Q925421;urn:imdb:tt0387575;urn:tmdb:movie:11249;urn:eidr:10.5240/A9AE-7C0F-B081-1823-EF27-P
 urn:westphall:work:u04008ce2e25c,Work;Series,Lovers and Friends,1977,wikidata,,false,,,read,urn:wikidata:Q6692455;urn:imdb:tt0075530;urn:tmdb:tv:20498
 urn:westphall:work:u042d88950aae,Work;Series,"Dodger, Bonzo and the Rest",1985,wikidata,,false,,,auto,urn:wikidata:Q5287906;urn:imdb:tt0397777;urn:tmdb:tv:6735
-urn:westphall:work:u0451829aadac,Work,"Vote, Vote, Vote for Nigel Barton",1965,,,false,,,auto,urn:wikidata:Q57615843;urn:imdb:tt0059886;urn:tmdb:movie:427681
+urn:westphall:work:u0451829aadac,Work;Film;TVFilm,"Vote, Vote, Vote for Nigel Barton",1965,wikidata class,,false,,,auto,urn:wikidata:Q57615843;urn:imdb:tt0059886;urn:tmdb:movie:427681
 urn:westphall:work:u047749c570ab,Work;Series,"Honey, I Shrunk the Kids: The TV Show",1997,wikidata,,false,,,auto,urn:wikidata:Q3112723;urn:imdb:tt0125622;urn:tmdb:tv:1797;urn:tvmaze:9710
 urn:westphall:work:u0487cd0b1a88,Work;Film,The Scorpion King 4: Quest for Power,2015,wikidata,,false,,,auto,urn:wikidata:Q18703885;urn:imdb:tt3086386;urn:tmdb:movie:297291;urn:eidr:10.5240/61AA-33CA-18D8-9F89-3B1B-X
 urn:westphall:work:u0495bfaa031b,Work;Film,Needful Things,1993,wikidata,,false,,,auto,urn:wikidata:Q1660749;urn:imdb:tt0107665;urn:tmdb:movie:10657;urn:eidr:10.5240/524D-7FC6-FE90-C3AC-B524-M
@@ -225,7 +225,7 @@ urn:westphall:work:u276887692cba,Work;Film,Aces Go Places 3,1984,wikidata,,false
 urn:westphall:work:u2797f5232665,Work;Film,Prospero's Books,1991,wikidata,,false,,,auto,urn:wikidata:Q1236153;urn:imdb:tt0102722;urn:tmdb:movie:5048;urn:eidr:10.5240/1D9E-B569-6E71-F789-4E4E-Y
 urn:westphall:work:u2798e195cbab,Work;Film,Beneath the Planet of the Apes,1970,wikidata,,false,,,auto,urn:wikidata:Q469620;urn:imdb:tt0065462;urn:tmdb:movie:1685;urn:eidr:10.5240/B4ED-50DD-405B-3D99-F0BC-E
 urn:westphall:work:u27d76c118686,Work;Film,Creed III,2023,wikidata,,false,,,auto,urn:wikidata:Q110664384;urn:imdb:tt11145118;urn:tmdb:movie:677179;urn:eidr:10.5240/077D-32D3-DE33-4C6E-675F-P
-urn:westphall:work:u27fa76f0c8db,Work,Munich,,,,false,,,read,urn:wikidata:Q152456
+urn:westphall:work:u27fa76f0c8db,Work;Film,Munich,2005,wikidata class,,false,,,read,urn:wikidata:Q152456
 urn:westphall:work:u282315b8a967,Work;Film,The Munsters (2022),2022,wikidata,,false,,,read,urn:wikidata:Q107675912;urn:imdb:tt14813212;urn:tmdb:movie:804413;urn:eidr:10.5240/8BAE-4A7D-BB0D-9E16-279D-B
 urn:westphall:work:u284f66a43160,Work;Film,The Sleeping Cardinal,1931,wikidata,,false,,,auto,urn:wikidata:Q7764787;urn:imdb:tt0022373;urn:tmdb:movie:97554;urn:eidr:10.5240/5381-4DD5-A8CB-1241-F49D-L
 urn:westphall:work:u287b3af857e7,Work;Film,Modern Times,1936,wikidata,,false,,,auto,urn:wikidata:Q45602;urn:imdb:tt0027977;urn:tmdb:movie:3082;urn:eidr:10.5240/1489-49A2-3956-4B2D-FE16-5
@@ -407,7 +407,7 @@ urn:westphall:work:u4bc2b2a49701,Work;Series,Racket Squad,1951,wikidata,,false,,
 urn:westphall:work:u4bcd0679aebb,Work;Series,Revenge,2011,wikidata,,false,,,read,urn:wikidata:Q663759;urn:imdb:tt1837642;urn:tmdb:tv:39358;urn:tvmaze:9
 urn:westphall:work:u4bceee89652f,Work;Series,EastEnders: E20,2010,wikidata,,false,,,auto,urn:wikidata:Q5327582;urn:imdb:tt1581724;urn:tmdb:tv:31142;urn:tvmaze:29036
 urn:westphall:work:u4beb57987edc,Work;Film,The Invisible Woman,1940,wikidata,,false,,,read,urn:wikidata:Q1219687;urn:imdb:tt0032637;urn:tmdb:movie:28423;urn:eidr:10.5240/4976-B538-3830-6149-C2DF-T
-urn:westphall:work:u4c24989cd821,Work,Power Rangers Cosmic Fury,2023,,,false,,,auto,urn:wikidata:Q113653904;urn:imdb:tt29474102;urn:tmdb:tv:280951
+urn:westphall:work:u4c24989cd821,Work;Series,Power Rangers Cosmic Fury,2023,wikidata class,,false,,,auto,urn:wikidata:Q113653904;urn:imdb:tt29474102;urn:tmdb:tv:280951
 urn:westphall:work:u4c69ed2f0565,Work;Film,The Flying Saucer,1950,wikidata,,false,,,auto,urn:wikidata:Q3837905;urn:imdb:tt0042469;urn:tmdb:movie:43391;urn:eidr:10.5240/4317-FC08-3497-8EA2-9B6C-A
 urn:westphall:work:u4c737029498c,Work;Film;TVFilm,Home Alone 4: Taking Back the House,2002,wikidata,,false,,,auto,urn:wikidata:Q946562;urn:imdb:tt0329200;urn:tmdb:movie:12536
 urn:westphall:work:u4c978fdc5993,Work;Film,The Sugarland Express,1974,wikidata,,false,,,auto,urn:wikidata:Q432526;urn:imdb:tt0072226;urn:tmdb:movie:5121;urn:eidr:10.5240/E0B8-58BB-9263-3291-AEF4-2
@@ -451,7 +451,7 @@ urn:westphall:work:u5268eec17ac9,Work;Film,A King in New York,1957,wikidata,,fal
 urn:westphall:work:u528c424578ae,Work;Film,Puppet Master: The Littlest Reich,2018,wikidata,,false,,,auto,urn:wikidata:Q56282670;urn:imdb:tt5685006;urn:tmdb:movie:396321;urn:eidr:10.5240/7177-7859-D877-3FA5-0557-J
 urn:westphall:work:u528ec39c38eb,Work;Series,Walker,2021,wikidata,,false,,,read,urn:wikidata:Q96419634;urn:imdb:tt11006642;urn:tmdb:tv:99121;urn:tvmaze:44391
 urn:westphall:work:u52f27196565a,Work;Film;ShortFilm,In the Clutches of the Gang,1914,wikidata,,false,,,auto,urn:wikidata:Q3230946;urn:imdb:tt0004146;urn:tmdb:movie:267321;urn:eidr:10.5240/88C6-515D-B40E-322B-8F78-E
-urn:westphall:work:u52fa2ede373e,Work,He-Mqn and the Masters of the Universe,,,,false,,,read,urn:wikidata:Q696870
+urn:westphall:work:u52fa2ede373e,Work;Series,He-Mqn and the Masters of the Universe,1983,wikidata class,,false,,,read,urn:wikidata:Q696870
 urn:westphall:work:u537bb8d0c0d5,Work;Film;ShortFilm,Romeo and Juliet (1908),1908,wikidata,,false,,,read,urn:wikidata:Q3326206;urn:imdb:tt0000754;urn:tmdb:movie:758242
 urn:westphall:work:u5393bd364cc9,Work;Film,"Now You See Him, Now You Don't",1972,wikidata,,false,,,auto,urn:wikidata:Q1366508;urn:imdb:tt0069031;urn:tmdb:movie:24236;urn:eidr:10.5240/4F56-195F-0C20-22B8-F79E-Q
 urn:westphall:work:u53bdf7b59808,Work;Series,Vegas (2013),2012,wikidata,,false,,,read,urn:wikidata:Q210468;urn:imdb:tt2262383;urn:tmdb:tv:44457;urn:tvmaze:231
@@ -626,7 +626,7 @@ urn:westphall:work:u6f1616e58252,Work;Series,The Reporter,1964,wikidata,,false,,
 urn:westphall:work:u6f2c754ec25c,Work;Film,Midnight Run,1988,wikidata,,false,,,auto,urn:wikidata:Q847802;urn:imdb:tt0095631;urn:tmdb:movie:9013;urn:eidr:10.5240/9B15-2DA2-A14E-ED78-6591-O
 urn:westphall:work:u6f4bba033687,Work,Perry Mason: The Case of the All-Star Assassin,,,,false,,,none,urn:imdb:tt0098081
 urn:westphall:work:u6f5eff66af72,Work;Series,The Winchesters,2022,wikidata,,false,,,auto,urn:wikidata:Q112075389;urn:imdb:tt14923244;urn:tmdb:tv:128113;urn:tvmaze:56093
-urn:westphall:work:u6f82e9f6cb3f,Work,Pinocchio (1940),,,,false,,,read,urn:wikidata:Q4341553;urn:imdb:tt0032910
+urn:westphall:work:u6f82e9f6cb3f,Work;Film,Pinocchio (1940),,wikidata class,,false,,,read,urn:wikidata:Q4341553;urn:imdb:tt0032910
 urn:westphall:work:u6f83ee26874e,Work;Film,Lost in Space (1998),1998,wikidata,,false,,,read,urn:wikidata:Q502908;urn:imdb:tt0120738;urn:tmdb:movie:2157;urn:eidr:10.5240/A58B-9FC3-B449-DD05-2897-G
 urn:westphall:work:u6fa9f4d61986,Work;Film,Catch Me if You Can,2002,wikidata,,false,,,auto,urn:wikidata:Q208108;urn:imdb:tt0264464;urn:tmdb:movie:640;urn:eidr:10.5240/8E57-0D3B-5F01-A9B2-0172-H
 urn:westphall:work:u6fae1e013cc3,Work;Film,Over 21,1945,wikidata,,false,,,read,urn:wikidata:Q1302078;urn:imdb:tt0037966;urn:tmdb:movie:101256;urn:eidr:10.5240/E14C-518D-E24A-C662-EB39-4
@@ -858,7 +858,7 @@ urn:westphall:work:u98c7ffbdcb1f,Work,A New York Christmas,,,,false,,,none,
 urn:westphall:work:u9910a7900500,Work;Series,The Dame Edna Treatment,2007,wikidata,,false,,,auto,urn:wikidata:Q7728779;urn:imdb:tt0983954;urn:tmdb:tv:4201
 urn:westphall:work:u9949a86f8633,Work;Series,Dexter: New Blood,2021,wikidata,,false,,,auto,urn:wikidata:Q107132222;urn:imdb:tt14164730;urn:tmdb:tv:131927;urn:tvmaze:58846;urn:eidr:10.5240/FD22-8542-07E2-68B9-E7CC-A
 urn:westphall:work:u994bc1aeb92a,Work;Series,Not for Publication,,wikidata,,false,,,read,urn:wikidata:Q7062300;urn:imdb:tt0043220
-urn:westphall:work:u9955cb08e114,Work;Film;ShortFilm,Phantoms,1913,wikidata,,false,,,auto,urn:wikidata:Q368061;urn:imdb:tt0003274
+urn:westphall:work:u9955cb08e114,Work,Phantoms,,,,false,,,review,
 urn:westphall:work:u9966b964194b,Work;Film,Flubber,1997,wikidata,,false,,,auto,urn:wikidata:Q1325217;urn:imdb:tt0119137;urn:tmdb:movie:9574;urn:eidr:10.5240/00BC-DB19-43FA-ED93-AF77-0
 urn:westphall:work:u997b9e55eec8,Work;Film;ShortFilm,Ghosts (UK),1996,wikidata,,false,,,auto,urn:wikidata:Q44477;urn:imdb:tt0119194;urn:tmdb:movie:37793;urn:eidr:10.5240/0109-9E08-9A92-35B1-76C0-V
 urn:westphall:work:u998d352cdbb6,Work;Film;ShortFilm,Mabel's Married Life,1914,wikidata,,false,,,auto,urn:wikidata:Q2447133;urn:imdb:tt0004282;urn:tmdb:movie:53387;urn:eidr:10.5240/6D71-1DB0-498E-E30F-256B-N
@@ -939,14 +939,14 @@ urn:westphall:work:ua4a584831e57,Work;Film,Insatiable,1980,wikidata,,false,,,aut
 urn:westphall:work:ua4ccc42a55ea,Work;Series,The Fairly OddParents,2001,wikidata,animated,false,,,read,urn:wikidata:Q39037;urn:imdb:tt0235918;urn:tmdb:tv:4630;urn:tvmaze:2565
 urn:westphall:work:ua50ba700bf45,Work;Film;TVFilm,Picture a Perfect Christmas,2019,wikidata,,false,,,auto,urn:wikidata:Q109999448;urn:imdb:tt10553910;urn:tmdb:movie:626323;urn:eidr:10.5240/C2DD-9048-DF27-911A-31C2-4
 urn:westphall:work:ua5103de509a9,Work;Film,Phantom of the Opera (1943),1943,wikidata,,false,,,read,urn:wikidata:Q1435221;urn:imdb:tt0036261;urn:tmdb:movie:15855;urn:eidr:10.5240/6F43-451D-13AD-EC44-DB61-4
-urn:westphall:work:ua5171404e831,Work,Faust,1774,,,false,,,auto,urn:wikidata:Q29478
+urn:westphall:work:ua5171404e831,Work,Faust,,,,false,,,review,
 urn:westphall:work:ua51bb88e262e,Work;Film,Don't Look Now,1973,wikidata,,false,,,read,urn:wikidata:Q660245;urn:imdb:tt0069995;urn:tmdb:movie:931;urn:eidr:10.5240/03B1-E89B-C646-12AC-66B1-E
 urn:westphall:work:ua541daa8fc90,Work;Series,12 O'Clock High,1964,wikidata,,false,,,read,urn:wikidata:Q7857634;urn:imdb:tt0057793;urn:tmdb:tv:13905;urn:tvmaze:21552
 urn:westphall:work:ua5513c8bea8c,Work;Series,Freddy's Nightmares,1988,wikidata,anthology,false,,,auto,urn:wikidata:Q2467106;urn:imdb:tt0094466;urn:tmdb:tv:4346;urn:tvmaze:4089
 urn:westphall:work:ua5515517dbb6,Work;Film,Whistling in Brooklyn,1943,wikidata,,false,,,auto,urn:wikidata:Q7994079;urn:imdb:tt0036533;urn:tmdb:movie:90465;urn:eidr:10.5240/013F-2AD2-3B54-CB62-76D1-L
 urn:westphall:work:ua57cea2fb712,Work;Film,Puppet Master: Axis of Evil,2010,wikidata,,false,,,auto,urn:wikidata:Q135298;urn:imdb:tt1504467;urn:tmdb:movie:27651;urn:eidr:10.5240/B53A-E205-F695-D263-3FAC-Q
 urn:westphall:work:ua5a83f4831c9,Work,Wreck the Halls,,,,false,,,review,
-urn:westphall:work:ua5b7ac56660f,Work;Series,Mighty Morphin Alien Rangers,1996,wikidata,,false,,,auto,urn:wikidata:Q2836862;urn:imdb:tt0106064;urn:tmdb:tv:321123
+urn:westphall:work:ua5b7ac56660f,Work;Series,Mighty Morphin Alien Rangers,1996,wikidata,,false,,,auto,urn:wikidata:Q2836862;urn:tmdb:tv:321123
 urn:westphall:work:ua5bba3fb9e43,Work;Film,Bheegi Raat,1965,wikidata,,false,,,auto,urn:wikidata:Q11107019;urn:imdb:tt0139065;urn:tmdb:movie:627655;urn:eidr:10.5240/743B-E8BE-8DE6-3EED-D036-T
 urn:westphall:work:ua5d8d6ed8ea1,Work;Film;TVFilm,The Dukes of Hazzard: Hazzard in Hollywood,2000,wikidata,,false,,,auto,urn:wikidata:Q776488;urn:imdb:tt0225573;urn:tmdb:movie:111244
 urn:westphall:work:ua61fa83aaf4e,Work;Film,The Lone Ranger (1956),1956,wikidata,,false,,,read,urn:wikidata:Q3223824;urn:imdb:tt0048310;urn:tmdb:movie:108266;urn:eidr:10.5240/6C7B-E3F1-0FB8-6616-DDBA-Z
@@ -1114,7 +1114,7 @@ urn:westphall:work:uc1ebef5591eb,Work;Film,The Tattered Dress,1957,wikidata,,fal
 urn:westphall:work:uc202341c5ca2,Work;Series,Ironside (2013),2013,wikidata,,false,,,read,urn:wikidata:Q6073242;urn:imdb:tt2787278;urn:tmdb:tv:46694;urn:tvmaze:1245
 urn:westphall:work:uc236eb5deff8,Work;Film;TVFilm,Single Santa Seeks Mrs. Claus,2004,wikidata,,false,,,auto,urn:wikidata:Q3548311;urn:imdb:tt0413900;urn:tmdb:movie:55739
 urn:westphall:work:uc2784c5787b9,Work;Series,The War Between the Land and the Sea,2025,wikidata,,false,,,auto,urn:wikidata:Q130292868;urn:imdb:tt30645193;urn:tmdb:tv:259886;urn:tvmaze:78640
-urn:westphall:work:uc29a431a4c2e,Work,American Horror Story: Murder House,2011,,,false,,,auto,urn:wikidata:Q689821
+urn:westphall:work:uc29a431a4c2e,Work;Series,American Horror Story: Murder House,2011,wikidata class,,false,,,auto,urn:wikidata:Q689821
 urn:westphall:work:uc2a6dbbeca52,Work;Film;Miniseries;Series;TVFilm,Sadat,1983,wikidata,,false,,,read,urn:wikidata:Q217542;urn:imdb:tt0086229;urn:tmdb:tv:19479
 urn:westphall:work:uc2a9822ab713,Work;Series,The Brighton Belles,1993,wikidata,,false,,,auto,urn:wikidata:Q7720130;urn:imdb:tt0105961;urn:tmdb:tv:23460;urn:tvmaze:43013
 urn:westphall:work:uc313d36d703a,Work;Film;TVFilm,Perry Mason: The Case of the Murdered Madam,1987,wikidata,,false,,,auto,urn:wikidata:Q3900105;urn:imdb:tt0093723;urn:tmdb:movie:225577
@@ -1434,7 +1434,7 @@ urn:westphall:work:uf9e1b3a6ddc5,Work;Series,Das Traumschiff,1981,wikidata,,fals
 urn:westphall:work:ufa12e2c552cf,Work;Film,Flame of the Islands,1956,wikidata,,false,,,auto,urn:wikidata:Q5457171;urn:imdb:tt0048079;urn:tmdb:movie:170174;urn:eidr:10.5240/4E63-B83A-CF8A-ED97-43C8-6
 urn:westphall:work:ufa2f6f2d034b,Work;Film,La Carapate,1978,wikidata,,false,,,auto,urn:wikidata:Q590397;urn:imdb:tt0077295;urn:tmdb:movie:61864;urn:eidr:10.5240/088B-F026-6115-B23C-01F5-7
 urn:westphall:work:ufa6ddd0d9c87,Work;Series,Power Rangers Beast Morphers,2019,wikidata,,false,,,auto,urn:wikidata:Q49117245;urn:imdb:tt8022978;urn:tmdb:tv:139439;urn:tmdb:tv:238575;urn:tmdb:tv:325505
-urn:westphall:work:ufa77d3f48652,Work,The Lone Ranger Rides Again,1939,,,false,,,read,urn:wikidata:Q7748082;urn:imdb:tt0031586;urn:tmdb:movie:316815
+urn:westphall:work:ufa77d3f48652,Work;Film,The Lone Ranger Rides Again,1939,wikidata class,,false,,,read,urn:wikidata:Q7748082;urn:imdb:tt0031586;urn:tmdb:movie:316815
 urn:westphall:work:ufa9f03d76185,Work;Film,Schlock!,1973,wikidata,,false,,,auto,urn:wikidata:Q3475437;urn:imdb:tt0067716;urn:tmdb:movie:54123;urn:eidr:10.5240/9B72-B42D-781E-4D3D-364E-B
 urn:westphall:work:ufaa2424b29d9,Work;Film,Honeymoon Lane,1931,wikidata,,false,,,auto,urn:wikidata:Q19363636;urn:imdb:tt0021968;urn:tmdb:movie:967670;urn:eidr:10.5240/65AA-067F-84D8-0A9E-CD0F-B
 urn:westphall:work:ufab7c7fb6145,Work;Series;WebSeries,Smallville: Chloe Chronicles,,wikidata,,false,,,auto,urn:wikidata:Q3658572;urn:imdb:tt0421167;urn:tmdb:tv:39783;urn:tvmaze:79504
@@ -1633,7 +1633,7 @@ urn:westphall:work:w2569,Work;Series,Matlock,1986,wiki category,,true,https://to
 urn:westphall:work:w2570,Work;Series,Medium,2005,wiki category,,true,https://tommywestphall.fandom.com/?curid=2570,,auto,urn:wikidata:Q470111;urn:imdb:tt0412175;urn:tmdb:tv:36;urn:tvmaze:773
 urn:westphall:work:w2571,Work;Series,Passions,1999,wiki category,,true,https://tommywestphall.fandom.com/?curid=2571,,auto,urn:wikidata:Q1969978;urn:imdb:tt0192917;urn:tmdb:tv:9912;urn:tvmaze:10949
 urn:westphall:work:w2572,Work;Series,Leave It to Beaver,1957,wiki category,,true,https://tommywestphall.fandom.com/?curid=2572,,auto,urn:wikidata:Q1247688;urn:imdb:tt0050032;urn:tmdb:tv:5133;urn:tvmaze:2128;urn:eidr:10.5240/C52B-FF52-1793-1600-52A6-Y
-urn:westphall:work:w2573,Work;Series,The New Leave It to Beaver,1983,wiki category,,true,https://tommywestphall.fandom.com/?curid=2573,,auto,urn:wikidata:Q978243;urn:imdb:tt0088616;urn:imdb:tt0086367;urn:tmdb:movie:368336;urn:tmdb:tv:4759;urn:tvmaze:48030
+urn:westphall:work:w2573,Work;Series,The New Leave It to Beaver,1983,wiki category,,true,https://tommywestphall.fandom.com/?curid=2573,,auto,urn:wikidata:Q978243;urn:imdb:tt0088616;urn:tmdb:movie:368336;urn:tmdb:tv:4759;urn:tvmaze:48030
 urn:westphall:work:w2574,Work;Series,Father Knows Best,1954,wiki category,,true,https://tommywestphall.fandom.com/?curid=2574,,auto,urn:wikidata:Q1287308;urn:imdb:tt0046600;urn:tmdb:tv:10118;urn:tvmaze:4537
 urn:westphall:work:w2575,Work;Series,Diff'rent Strokes,1978,wiki category,,true,https://tommywestphall.fandom.com/?curid=2575,,auto,urn:wikidata:Q2478848;urn:imdb:tt0077003;urn:tmdb:tv:2410;urn:tvmaze:4606
 urn:westphall:work:w2576,Work;Series,In the House,1995,wiki category,,true,https://tommywestphall.fandom.com/?curid=2576,,auto,urn:wikidata:Q1305660;urn:imdb:tt0112015;urn:tmdb:tv:81;urn:tvmaze:15428
@@ -1849,7 +1849,7 @@ urn:westphall:work:w2915,Work;Series,24: Legacy,2017,wiki category,,true,https:/
 urn:westphall:work:w2916,Work;Series,FlashForward,2009,wiki category,,true,https://tommywestphall.fandom.com/?curid=2916,,auto,urn:wikidata:Q476857;urn:imdb:tt1441135;urn:tmdb:tv:19092;urn:tvmaze:458
 urn:westphall:work:w2917,Work;Series,Once Upon a Time,2011,wiki category,,true,https://tommywestphall.fandom.com/?curid=2917,,auto,urn:wikidata:Q23673;urn:imdb:tt1843230;urn:tmdb:tv:39272;urn:tvmaze:111
 urn:westphall:work:w2918,Work;Series,Once Upon a Time in Wonderland,2013,wiki category,,true,https://tommywestphall.fandom.com/?curid=2918,,auto,urn:wikidata:Q13219070;urn:imdb:tt2802008;urn:tmdb:tv:57754;urn:tvmaze:23
-urn:westphall:work:w2919,Work;Series,Twin Peaks (2017),2017,wiki category,,true,https://tommywestphall.fandom.com/?curid=2919,,auto,urn:wikidata:Q23971551;urn:imdb:tt4093826;urn:tmdb:tv:1920;urn:tmdb:tv:304265;urn:tmdb:tv:327618;urn:tmdb:tv:342451
+urn:westphall:work:w2919,Work;Series,Twin Peaks (2017),2017,wiki category,,true,https://tommywestphall.fandom.com/?curid=2919,,auto,urn:wikidata:Q23971551;urn:imdb:tt4093826;urn:tmdb:tv:304265;urn:tmdb:tv:327618;urn:tmdb:tv:342451
 urn:westphall:work:w2920,Work;Series,The Librarians,2014,wiki category,,true,https://tommywestphall.fandom.com/?curid=2920,,auto,urn:wikidata:Q18608417;urn:imdb:tt3663490;urn:tmdb:tv:61599;urn:tvmaze:340
 urn:westphall:work:w2921,Work;Series,Eli Stone,2008,wiki category,,true,https://tommywestphall.fandom.com/?curid=2921,,auto,urn:wikidata:Q965409;urn:imdb:tt0892535;urn:tmdb:tv:1365;urn:tvmaze:941
 urn:westphall:work:w2922,Work;Series,Adventures of Superman,1952,wiki category,,true,https://tommywestphall.fandom.com/?curid=2922,disputed,auto,urn:wikidata:Q2359442;urn:imdb:tt0044231;urn:tmdb:tv:12662;urn:tvmaze:1306
@@ -2397,7 +2397,7 @@ urn:westphall:work:w4020,Work;Film,Airplane II: The Sequel,1982,wiki category,,t
 urn:westphall:work:w4021,Work;Film,Aliens,1986,wiki category,,true,https://tommywestphall.fandom.com/?curid=4021,,auto,urn:wikidata:Q104814;urn:imdb:tt0090605;urn:tmdb:movie:679;urn:eidr:10.5240/52D5-69C2-9DCD-AF72-E8CD-S
 urn:westphall:work:w4022,Work;Film,Arrival,2016,wiki category,,true,https://tommywestphall.fandom.com/?curid=4022,,auto,urn:wikidata:Q20382729;urn:imdb:tt2543164;urn:tmdb:movie:329865;urn:eidr:10.5240/631C-EC64-EDBA-8D0F-D3A1-8
 urn:westphall:work:w4024,Work;Film,Close Encounters of the Third Kind,1977,wiki category,,true,https://tommywestphall.fandom.com/?curid=4024,,auto,urn:wikidata:Q320588;urn:imdb:tt0075860;urn:tmdb:movie:840;urn:eidr:10.5240/FCE5-BE93-73F4-666E-B962-0
-urn:westphall:work:w4025,Work;Film,Dune (2021),,wiki category,,true,https://tommywestphall.fandom.com/?curid=4025,,read,urn:wikidata:Q60834962;urn:imdb:tt1160419
+urn:westphall:work:w4025,Work;Film,Dune (2021),2021,wiki category,,true,https://tommywestphall.fandom.com/?curid=4025,,read,urn:wikidata:Q60834962;urn:imdb:tt1160419
 urn:westphall:work:w4027,Work;Series,Bay City Blues,1983,wiki category,,true,https://tommywestphall.fandom.com/?curid=4027,,auto,urn:wikidata:Q4873957;urn:imdb:tt0084982;urn:tmdb:tv:10989;urn:tvmaze:57608
 urn:westphall:work:w4028,Work;Series,Starsky & Hutch,1975,wiki category,,true,https://tommywestphall.fandom.com/?curid=4028,,auto,urn:wikidata:Q196226;urn:imdb:tt0072567;urn:tmdb:tv:1532;urn:tvmaze:5487
 urn:westphall:work:w4029,Work;Series,Run For Your Life,1965,wiki category,,true,https://tommywestphall.fandom.com/?curid=4029,,auto,urn:wikidata:Q3298256;urn:imdb:tt0058844;urn:tmdb:tv:11912;urn:tvmaze:21739
@@ -2451,7 +2451,7 @@ urn:westphall:work:w4096,Work;Film,White Heat,1949,wiki category,,true,https://t
 urn:westphall:work:w4097,Work;Film,Pulp Fiction,1994,wiki category,,true,https://tommywestphall.fandom.com/?curid=4097,,auto,urn:wikidata:Q104123;urn:imdb:tt0110912;urn:tmdb:movie:680;urn:eidr:10.5240/4EB2-DFF8-6B78-660F-C61B-D
 urn:westphall:work:w4098,Work;Film,Reservoir Dogs,1992,wiki category,,true,https://tommywestphall.fandom.com/?curid=4098,,auto,urn:wikidata:Q72962;urn:imdb:tt0105236;urn:tmdb:movie:500;urn:eidr:10.5240/9772-6B29-AD65-C217-A201-I
 urn:westphall:work:w4099,Work;Film,She's Having a Baby,1988,wiki category,,true,https://tommywestphall.fandom.com/?curid=4099,,auto,urn:wikidata:Q910178;urn:imdb:tt0096094;urn:tmdb:movie:12714;urn:eidr:10.5240/12B1-3A5D-E717-1BFA-4C19-J
-urn:westphall:work:w4100,Work;Film,Batman (1989),,wiki category,,true,https://tommywestphall.fandom.com/?curid=4100,,read,urn:wikidata:Q116852;urn:imdb:tt0096895
+urn:westphall:work:w4100,Work;Film,Batman (1989),1989,wiki category,,true,https://tommywestphall.fandom.com/?curid=4100,,read,urn:wikidata:Q116852;urn:imdb:tt0096895
 urn:westphall:work:w4101,Work;Film,Batman Returns,1992,wiki category,,true,https://tommywestphall.fandom.com/?curid=4101,,auto,urn:wikidata:Q189054;urn:imdb:tt0103776;urn:tmdb:movie:364;urn:eidr:10.5240/CDA3-6A33-E7D0-ED42-1509-Q
 urn:westphall:work:w4102,Work;Film,Sex and Death 101,2007,wiki category,,true,https://tommywestphall.fandom.com/?curid=4102,,auto,urn:wikidata:Q425579;urn:imdb:tt0497972;urn:tmdb:movie:14424;urn:eidr:10.5240/BE48-6055-8907-C390-3F95-B
 urn:westphall:work:w4104,Work;Film,Vertigo,1958,wiki category,,true,https://tommywestphall.fandom.com/?curid=4104,,auto,urn:wikidata:Q202548;urn:imdb:tt0052357;urn:tmdb:movie:426;urn:eidr:10.5240/39FE-B96B-01BE-453E-64D7-E

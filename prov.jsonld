@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-f502e45:",
+  "wp": "urn:westphall:westphall-f52229c:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -1262,11 +1262,14 @@
     },
     {
      "@id": "wp:act/figment-labels"
+    },
+    {
+     "@id": "wp:act/figment-homes"
     }
    ],
    "dct:description": "converted the source release to model 4 (tools/convert4.py)",
-   "commit": "f502e45",
-   "code_sha256": "dff5185833fd4abc31ad8f5027376274bc4bb75c545e96d33c27e8e983243423",
+   "commit": "f52229c",
+   "code_sha256": "90d0c123c22c7c43af1d97e78c36f3c22a19f152923c132324356d8b5c3e25a0",
    "source_release": "westphall-5d27e8d",
    "source_namespace": "urn:westphall:westphall-5d27e8d:"
   },
@@ -1277,9 +1280,21 @@
     "@id": "wp:agent/claude-opus-5-5"
    },
    "dct:description": "read the claim text of each figment the extraction left without a kind and gave it a label, or left it unsettled with a question (model/readings4/figments.csv)",
-   "rows": 396,
-   "results_sha256": "e0237fe4854f03573714a2de7b62896394d65fbd4e87baeea20e4327cfd4cf6e",
-   "commit": "f502e45"
+   "rows": 491,
+   "results_sha256": "8248cb23b9d67f8581542e5d7712d926c98fd8c2241e36247090377660101c93",
+   "commit": "f52229c"
+  },
+  {
+   "@id": "wp:act/figment-homes",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/claude-opus-5-5"
+   },
+   "dct:description": "read figments with no home work and gave a home where a quote names it, or replaced a wrong one (model/readings4/homes.csv); read figments written twice as one (model/readings4/merges.csv); moved appearances from a speaker to the figment the quote names (model/readings4/repoint.csv)",
+   "rows": 240,
+   "results_sha256": "582f9dcab426303734a95b60421a8d14475bf25fb2fd518f6abccd0513763d30",
+   "merges_sha256": "e5d9735efc2045f4a6119f0c05213124ad3da65d454f2687cbefebbb1221e001",
+   "commit": "f52229c"
   },
   {
    "@id": "wp:act/package4",
@@ -1291,7 +1306,7 @@
     "@id": "wp:act/convert4"
    },
    "dct:description": "this package (tools/package4.py)",
-   "commit": "f502e45"
+   "commit": "f52229c"
   },
   {
    "@id": "wp:file/edges/asserts.csv",
@@ -1322,7 +1337,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "a92d45ebf43b63009838b4b59ca924aefb8d885f81156376dfe6bed0394c2854"
+   "sha256": "7961431d80e49601008d807276c86575499015cc4735314ac0707d271c823e37"
   },
   {
    "@id": "wp:file/edges/contains.csv",
@@ -1353,7 +1368,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "6f8bf94fe858f1b9ef88b0c20ba546b3692f1d04162b0d3eed75e452c667b6d4"
+   "sha256": "4665579650a521fae9b7fe67dcc4d62f0c08a7e94c8d280a2f8c89c56b669f8a"
   },
   {
    "@id": "wp:file/edges/from.csv",
@@ -1415,7 +1430,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "ea3aab66694f432ee5e531a7743cf388087ed51a71f0ac52cb0ff878dbe8c8c4"
+   "sha256": "dad71e48df123e0f4aa4bc8b6a8c6c4202227fc0d2a2b0625244bd1ce63da10f"
   },
   {
    "@id": "wp:file/edges/made_by.csv",
@@ -1477,7 +1492,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "167c10fefba437745e8a59f5b89a01b08b4c7c72972276f285b6cb22bdf7665e"
+   "sha256": "762cc3a582fa32687751a26e7914603d12c43d68f6fc09a5d798f39a014cc10c"
   },
   {
    "@id": "wp:file/edges/presents.csv",
@@ -1508,7 +1523,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "b5e1f39560e38673a827c76690fb72bc53c9fdac547b6fe80c7a0d5be5b557f2"
+   "sha256": "b1c445ae88879491054a0dcb8b82587a3e0283d973ecf1de1298eb7e78d028e0"
   },
   {
    "@id": "wp:file/edges/raised_on.csv",
@@ -1539,7 +1554,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "48c2a02dc4b7ed23c362be99c261ebb188c57aa97c2b7531fece9b6d168b0437"
+   "sha256": "380806e656c420fb6bf9cb3fd1b6779d37541888890510bbe63baf7b3848eb47"
   },
   {
    "@id": "wp:file/edges/recorded_in.csv",
@@ -1570,7 +1585,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "a9ae8681c5a1de596bb5942f16dcb8ba36f57591f1ce5fbcff6b391f13bee28e"
+   "sha256": "f648e708c887edd56a7d6c0820a9a729ad58908013af2352082f6f2231a1b92a"
   },
   {
    "@id": "wp:file/nodes/claim.csv",
@@ -1632,7 +1647,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "d2f749476746e915e7a640a9ea661b484ae00ab37929c8c0f535b15ce43164fd"
+   "sha256": "77cc4e6154c870e78b2d6bad4589331bf7a39c23b279ef5e52796e71f457a356"
   },
   {
    "@id": "wp:file/nodes/figment.csv",
@@ -1663,7 +1678,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "6cad8e936cbc38e430e563d6513ca87292233a1b6da9928ee5e8d03e97f5cfd0"
+   "sha256": "85b11df4b4c81fd9747f7a19cd6f169129f575c50fed1e665be4abcf1d163114"
   },
   {
    "@id": "wp:file/nodes/occurrence.csv",
@@ -1694,7 +1709,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "c0bdb011d33d9d2ccdf4cbcb8e110a522971664d760e60cee2145e14e85824d0"
+   "sha256": "76c60cac0aab354d2ad5b33b0a99ded35ef08c26e30f744b3928847c138352de"
   },
   {
    "@id": "wp:file/nodes/question.csv",
@@ -1725,7 +1740,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "df0398181e354bd832d3b19a09ee45088d1931ac7e60317ad90e50e1ec547cf5"
+   "sha256": "657043eb0acaf4818ed87134ca711680907d21be208f807febbd4b4b7ab491e2"
   },
   {
    "@id": "wp:file/nodes/release.csv",
@@ -1756,7 +1771,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "6b403ffc34575a2611b79cb967f6df34adb7c318f21cfa6dc5209c80a3f04c26"
+   "sha256": "28f31f1e153ba2cfa22c64f193420d44cb6382ed70b6aa30a35e620a1d14ecc3"
   },
   {
    "@id": "wp:file/nodes/source.csv",
@@ -1818,7 +1833,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "bf43a1b08088e49995e752042833cf9fe45a0996172f40c326ba4ab71d61a910"
+   "sha256": "2d4cb15ad1adb642896f7305d949c37b0c9331c9409acbb6f1ff02562d750e9e"
   },
   {
    "@id": "wp:file/nodes/work.csv",
@@ -1849,7 +1864,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "2c3fa672524a71080a9624b03ca3ebd405bf29d32b225cf09521b94ed9fdbced"
+   "sha256": "55c4eddc53fca3b4a10f9241989349789deff567eeaf7b831a7a1bc7baad95d8"
   },
   {
    "@id": "wp:file/model.arrows.json",
@@ -1911,7 +1926,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "8c5b642d2565bf9ced28666b69051e04efed03e3df099a94ac6fa2cb8a2fc44c"
+   "sha256": "321f0b1f4d4cda5f968a192eb694bff11ee01715a3eee056d1c35cd64163b65e"
   },
   {
    "@id": "wp:file/NOTICE",
@@ -1973,7 +1988,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "b2a416ebe85f234fc1fcda59ca926f59207d2766161b109a179d2b24a568075c"
+   "sha256": "ec4e9051804fdef48989f375c44fce0bee18ec9085d6a4c7daea6282a52e8578"
   }
  ]
 }

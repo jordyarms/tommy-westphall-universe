@@ -103,13 +103,13 @@
    "url": "https://www.wikidata.org"
   }
  ],
- "name": "westphall-f502e45",
- "version": "westphall-f502e45",
+ "name": "westphall-f52229c",
+ "version": "westphall-f52229c",
  "description": "The Tommy Westphall universe as a graph: films and television works, the figments (characters, places, brands, universes...) that turn up in more than one, each occurrence, and the claims that say so, with their sources and the steps that made them.",
  "dateCreated": "2026-12-30T19:51:42Z",
  "isLiveDataset": false,
  "prov:wasGeneratedBy": {
-  "@id": "urn:westphall:westphall-f502e45:act/package4"
+  "@id": "urn:westphall:westphall-f52229c:act/package4"
  },
  "distribution": [
   {
@@ -117,7 +117,7 @@
    "@id": "edges/asserts.csv",
    "name": "edges/asserts.csv",
    "contentUrl": "edges/asserts.csv",
-   "sha256": "a92d45ebf43b63009838b4b59ca924aefb8d885f81156376dfe6bed0394c2854",
+   "sha256": "7961431d80e49601008d807276c86575499015cc4735314ac0707d271c823e37",
    "encodingFormat": "text/csv"
   },
   {
@@ -125,7 +125,7 @@
    "@id": "edges/contains.csv",
    "name": "edges/contains.csv",
    "contentUrl": "edges/contains.csv",
-   "sha256": "6f8bf94fe858f1b9ef88b0c20ba546b3692f1d04162b0d3eed75e452c667b6d4",
+   "sha256": "4665579650a521fae9b7fe67dcc4d62f0c08a7e94c8d280a2f8c89c56b669f8a",
    "encodingFormat": "text/csv"
   },
   {
@@ -141,7 +141,7 @@
    "@id": "edges/has_part.csv",
    "name": "edges/has_part.csv",
    "contentUrl": "edges/has_part.csv",
-   "sha256": "ea3aab66694f432ee5e531a7743cf388087ed51a71f0ac52cb0ff878dbe8c8c4",
+   "sha256": "dad71e48df123e0f4aa4bc8b6a8c6c4202227fc0d2a2b0625244bd1ce63da10f",
    "encodingFormat": "text/csv"
   },
   {
@@ -157,7 +157,7 @@
    "@id": "edges/originates.csv",
    "name": "edges/originates.csv",
    "contentUrl": "edges/originates.csv",
-   "sha256": "167c10fefba437745e8a59f5b89a01b08b4c7c72972276f285b6cb22bdf7665e",
+   "sha256": "762cc3a582fa32687751a26e7914603d12c43d68f6fc09a5d798f39a014cc10c",
    "encodingFormat": "text/csv"
   },
   {
@@ -165,7 +165,7 @@
    "@id": "edges/presents.csv",
    "name": "edges/presents.csv",
    "contentUrl": "edges/presents.csv",
-   "sha256": "b5e1f39560e38673a827c76690fb72bc53c9fdac547b6fe80c7a0d5be5b557f2",
+   "sha256": "b1c445ae88879491054a0dcb8b82587a3e0283d973ecf1de1298eb7e78d028e0",
    "encodingFormat": "text/csv"
   },
   {
@@ -173,7 +173,7 @@
    "@id": "edges/raised_on.csv",
    "name": "edges/raised_on.csv",
    "contentUrl": "edges/raised_on.csv",
-   "sha256": "48c2a02dc4b7ed23c362be99c261ebb188c57aa97c2b7531fece9b6d168b0437",
+   "sha256": "380806e656c420fb6bf9cb3fd1b6779d37541888890510bbe63baf7b3848eb47",
    "encodingFormat": "text/csv"
   },
   {
@@ -181,7 +181,7 @@
    "@id": "edges/recorded_in.csv",
    "name": "edges/recorded_in.csv",
    "contentUrl": "edges/recorded_in.csv",
-   "sha256": "a9ae8681c5a1de596bb5942f16dcb8ba36f57591f1ce5fbcff6b391f13bee28e",
+   "sha256": "f648e708c887edd56a7d6c0820a9a729ad58908013af2352082f6f2231a1b92a",
    "encodingFormat": "text/csv"
   },
   {
@@ -197,7 +197,7 @@
    "@id": "nodes/episode.csv",
    "name": "nodes/episode.csv",
    "contentUrl": "nodes/episode.csv",
-   "sha256": "d2f749476746e915e7a640a9ea661b484ae00ab37929c8c0f535b15ce43164fd",
+   "sha256": "77cc4e6154c870e78b2d6bad4589331bf7a39c23b279ef5e52796e71f457a356",
    "encodingFormat": "text/csv"
   },
   {
@@ -205,7 +205,7 @@
    "@id": "nodes/figment.csv",
    "name": "nodes/figment.csv",
    "contentUrl": "nodes/figment.csv",
-   "sha256": "6cad8e936cbc38e430e563d6513ca87292233a1b6da9928ee5e8d03e97f5cfd0",
+   "sha256": "85b11df4b4c81fd9747f7a19cd6f169129f575c50fed1e665be4abcf1d163114",
    "encodingFormat": "text/csv"
   },
   {
@@ -213,7 +213,7 @@
    "@id": "nodes/occurrence.csv",
    "name": "nodes/occurrence.csv",
    "contentUrl": "nodes/occurrence.csv",
-   "sha256": "c0bdb011d33d9d2ccdf4cbcb8e110a522971664d760e60cee2145e14e85824d0",
+   "sha256": "76c60cac0aab354d2ad5b33b0a99ded35ef08c26e30f744b3928847c138352de",
    "encodingFormat": "text/csv"
   },
   {
@@ -221,7 +221,7 @@
    "@id": "nodes/question.csv",
    "name": "nodes/question.csv",
    "contentUrl": "nodes/question.csv",
-   "sha256": "df0398181e354bd832d3b19a09ee45088d1931ac7e60317ad90e50e1ec547cf5",
+   "sha256": "657043eb0acaf4818ed87134ca711680907d21be208f807febbd4b4b7ab491e2",
    "encodingFormat": "text/csv"
   },
   {
@@ -229,7 +229,7 @@
    "@id": "nodes/release.csv",
    "name": "nodes/release.csv",
    "contentUrl": "nodes/release.csv",
-   "sha256": "6b403ffc34575a2611b79cb967f6df34adb7c318f21cfa6dc5209c80a3f04c26",
+   "sha256": "28f31f1e153ba2cfa22c64f193420d44cb6382ed70b6aa30a35e620a1d14ecc3",
    "encodingFormat": "text/csv"
   },
   {
@@ -245,7 +245,7 @@
    "@id": "nodes/step.csv",
    "name": "nodes/step.csv",
    "contentUrl": "nodes/step.csv",
-   "sha256": "bf43a1b08088e49995e752042833cf9fe45a0996172f40c326ba4ab71d61a910",
+   "sha256": "2d4cb15ad1adb642896f7305d949c37b0c9331c9409acbb6f1ff02562d750e9e",
    "encodingFormat": "text/csv"
   },
   {
@@ -253,7 +253,7 @@
    "@id": "nodes/work.csv",
    "name": "nodes/work.csv",
    "contentUrl": "nodes/work.csv",
-   "sha256": "2c3fa672524a71080a9624b03ca3ebd405bf29d32b225cf09521b94ed9fdbced",
+   "sha256": "55c4eddc53fca3b4a10f9241989349789deff567eeaf7b831a7a1bc7baad95d8",
    "encodingFormat": "text/csv"
   }
  ],

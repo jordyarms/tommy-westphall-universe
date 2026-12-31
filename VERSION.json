@@ -1,87 +1,87 @@
 {
- "name": "westphall-f502e45",
- "commit": "f502e45",
+ "name": "westphall-f52229c",
+ "commit": "f52229c",
  "model": "draft 4.5",
  "source_release": "westphall-5d27e8d",
  "licence": "CC BY-SA 4.0",
  "files": {
   "edges/asserts.csv": {
-   "rows": 23217,
-   "sha256": "a92d45ebf43b63009838b4b59ca924aefb8d885f81156376dfe6bed0394c2854"
+   "rows": 23105,
+   "sha256": "7961431d80e49601008d807276c86575499015cc4735314ac0707d271c823e37"
   },
   "edges/contains.csv": {
-   "rows": 11874,
-   "sha256": "6f8bf94fe858f1b9ef88b0c20ba546b3692f1d04162b0d3eed75e452c667b6d4"
+   "rows": 11599,
+   "sha256": "4665579650a521fae9b7fe67dcc4d62f0c08a7e94c8d280a2f8c89c56b669f8a"
   },
   "edges/from.csv": {
    "rows": 11754,
    "sha256": "8d96f168437d35737f3bf703524fb62968de60981950072eefbe473267e6e491"
   },
   "edges/has_part.csv": {
-   "rows": 2055,
-   "sha256": "ea3aab66694f432ee5e531a7743cf388087ed51a71f0ac52cb0ff878dbe8c8c4"
+   "rows": 1997,
+   "sha256": "dad71e48df123e0f4aa4bc8b6a8c6c4202227fc0d2a2b0625244bd1ce63da10f"
   },
   "edges/made_by.csv": {
    "rows": 23112,
    "sha256": "5a2aa56d2b81dc3e773238773acc0a31296a008164fadc80b988707c3e2439b7"
   },
   "edges/originates.csv": {
-   "rows": 3350,
-   "sha256": "167c10fefba437745e8a59f5b89a01b08b4c7c72972276f285b6cb22bdf7665e"
+   "rows": 3346,
+   "sha256": "762cc3a582fa32687751a26e7914603d12c43d68f6fc09a5d798f39a014cc10c"
   },
   "edges/presents.csv": {
-   "rows": 11791,
-   "sha256": "b5e1f39560e38673a827c76690fb72bc53c9fdac547b6fe80c7a0d5be5b557f2"
+   "rows": 11519,
+   "sha256": "b1c445ae88879491054a0dcb8b82587a3e0283d973ecf1de1298eb7e78d028e0"
   },
   "edges/raised_on.csv": {
-   "rows": 1240,
-   "sha256": "48c2a02dc4b7ed23c362be99c261ebb188c57aa97c2b7531fece9b6d168b0437"
+   "rows": 1246,
+   "sha256": "380806e656c420fb6bf9cb3fd1b6779d37541888890510bbe63baf7b3848eb47"
   },
   "edges/recorded_in.csv": {
-   "rows": 27,
-   "sha256": "a9ae8681c5a1de596bb5942f16dcb8ba36f57591f1ce5fbcff6b391f13bee28e"
+   "rows": 28,
+   "sha256": "f648e708c887edd56a7d6c0820a9a729ad58908013af2352082f6f2231a1b92a"
   },
   "nodes/claim.csv": {
    "rows": 11754,
    "sha256": "bf80c4fc84ef5abf09c3d996337fe33b2221aa62d9315ed4448ccff88aca1325"
   },
   "nodes/episode.csv": {
-   "rows": 2055,
-   "sha256": "d2f749476746e915e7a640a9ea661b484ae00ab37929c8c0f535b15ce43164fd"
+   "rows": 1997,
+   "sha256": "77cc4e6154c870e78b2d6bad4589331bf7a39c23b279ef5e52796e71f457a356"
   },
   "nodes/figment.csv": {
-   "rows": 4072,
-   "sha256": "6cad8e936cbc38e430e563d6513ca87292233a1b6da9928ee5e8d03e97f5cfd0"
+   "rows": 3925,
+   "sha256": "85b11df4b4c81fd9747f7a19cd6f169129f575c50fed1e665be4abcf1d163114"
   },
   "nodes/occurrence.csv": {
-   "rows": 11791,
-   "sha256": "c0bdb011d33d9d2ccdf4cbcb8e110a522971664d760e60cee2145e14e85824d0"
+   "rows": 11519,
+   "sha256": "76c60cac0aab354d2ad5b33b0a99ded35ef08c26e30f744b3928847c138352de"
   },
   "nodes/question.csv": {
-   "rows": 1048,
-   "sha256": "df0398181e354bd832d3b19a09ee45088d1931ac7e60317ad90e50e1ec547cf5"
+   "rows": 1052,
+   "sha256": "657043eb0acaf4818ed87134ca711680907d21be208f807febbd4b4b7ab491e2"
   },
   "nodes/release.csv": {
    "rows": 1,
-   "sha256": "6b403ffc34575a2611b79cb967f6df34adb7c318f21cfa6dc5209c80a3f04c26"
+   "sha256": "28f31f1e153ba2cfa22c64f193420d44cb6382ed70b6aa30a35e620a1d14ecc3"
   },
   "nodes/source.csv": {
    "rows": 7,
    "sha256": "0657a309919961a2b20e0cc18738ad2933c531965421f9edf9f3fa91d6582d02"
   },
   "nodes/step.csv": {
-   "rows": 27,
-   "sha256": "bf43a1b08088e49995e752042833cf9fe45a0996172f40c326ba4ab71d61a910"
+   "rows": 28,
+   "sha256": "2d4cb15ad1adb642896f7305d949c37b0c9331c9409acbb6f1ff02562d750e9e"
   },
   "nodes/work.csv": {
    "rows": 4758,
-   "sha256": "2c3fa672524a71080a9624b03ca3ebd405bf29d32b225cf09521b94ed9fdbced"
+   "sha256": "55c4eddc53fca3b4a10f9241989349789deff567eeaf7b831a7a1bc7baad95d8"
   },
   "model.arrows.json": {
    "sha256": "ad03c880190cee3f7c7e37fb948263d71b02f6ae367c70393a8efadcfff7210b"
   },
   "README.md": {
-   "sha256": "8c5b642d2565bf9ced28666b69051e04efed03e3df099a94ac6fa2cb8a2fc44c"
+   "sha256": "321f0b1f4d4cda5f968a192eb694bff11ee01715a3eee056d1c35cd64163b65e"
   },
   "LICENSE": {
    "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
@@ -90,23 +90,23 @@
    "sha256": "5e5daad85af90bc76d722d1b5e2982c1fd36d8fefd8b198fca9e4ca21fa3193c"
   },
   "prov.jsonld": {
-   "sha256": "e00d4030bb1d4f679ab88bf2449e223f04f7d71f4a987a73b22d2bd185bcde9a"
+   "sha256": "b681a566f823979e246f640552c54cefe2844a423eadf0fac87646f0d3cb782d"
   },
   "croissant.json": {
-   "sha256": "3e48db147dc8e6abc4cd6b178f91647e9a93760a66e0832c2f1ed0ef2ae38178"
+   "sha256": "71072335e1eff02c02b476297d9ad0ce17b709d1f16ce006b23188fa52f5b26d"
   },
   "report.json": {
-   "sha256": "b2a416ebe85f234fc1fcda59ca926f59207d2766161b109a179d2b24a568075c"
+   "sha256": "ec4e9051804fdef48989f375c44fce0bee18ec9085d6a4c7daea6282a52e8578"
   }
  },
  "downloads": {
-  "westphall-f502e45.rl.gz": {
-   "bytes": 2020804,
-   "sha256": "df09a1fb9ba3933d302d55bf47ea48e7829ea7f346c0399e9abd4b355d3efc78"
+  "westphall-f52229c.rl.gz": {
+   "bytes": 2006245,
+   "sha256": "41e913de3991ac7dd99ed3a2d0345d2316a164496c0b027173f70765f0f38a64"
   },
-  "westphall-f502e45.sqlite.gz": {
-   "bytes": 4021040,
-   "sha256": "7bb54c4ffa1c904e6fe9ab1e2de861189828527bbcdb89973b394ec7cd65fca6"
+  "westphall-f52229c.sqlite.gz": {
+   "bytes": 3980534,
+   "sha256": "4671e839fa6bf62336d0c56939c2887e747a42f2e82da0bc199e18b4124cde6b"
   }
  }
 }

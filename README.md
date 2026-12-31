@@ -1,4 +1,4 @@
-# Tommy Westphall universe: crossover graph (westphall-f502e45)
+# Tommy Westphall universe: crossover graph (westphall-f52229c)
 
 **Status: request for comments.** A second public draft, on a new model, open to challenge. Does it serve your
 purposes? See [Request for comments](#request-for-comments).
@@ -60,23 +60,25 @@ figment occurs in both, or occurs in one and comes from the other:
 - **Work** (`nodes/work.csv`, 4,758): a film or a series. Its labels say what kind: `:Film`, `:TVFilm`,
   `:ShortFilm`, `:DirectToVideo`, `:Series`, `:Miniseries`, `:WebSeries`, `:TVSpecial`. `urns` holds its ids in
   other systems (Wikidata, IMDb, TMDB, TVmaze).
-- **Episode** (`nodes/episode.csv`, 2,055): a part of a work (`HAS_PART`), with season, number and air date.
-- **Figment** (`nodes/figment.csv`, 4,072): `:Character`, `:Person`, `:Place`, `:Organization`, `:Brand`,
+- **Episode** (`nodes/episode.csv`, 1,997): a part of a work (`HAS_PART`), with season, number and air date.
+- **Figment** (`nodes/figment.csv`, 3,925): `:Character`, `:Person`, `:Place`, `:Organization`, `:Brand`,
   `:Object`, `:ConceptDesign` (a design such as a ship, seen outside its universe), `:Event`, `:Concept` (a story,
   a language, a line, an idea), or `:Universe`. Fiction is the norm: real things carry `:Nonfiction`. A work
   `ORIGINATES` the figments that come from it.
-- **Occurrence** (`nodes/occurrence.csv`, 11,791): one figment in one work or episode. Its labels say how:
+- **Occurrence** (`nodes/occurrence.csv`, 11,519): one figment in one work or episode. Its labels say how:
   `:Appearance`, `:Mention`, `:Prop` (a prop or logo), `:Footage`, `:Performance` (the same actor in another role),
   `:Carried` (a universe carried on into a sequel, spin-off or adaptation, with the source's word for it in
-  `derivation`).
+  `derivation`). The labels say how a figment occurs away from home: in its own home work an occurrence is an
+  `:Appearance`, and the claim's `mode` on `ASSERTS` keeps how the source put it.
 - **Universe** figments are drawn from lineage: a work and the sequels, prequels and spin-offs the sources say came
   from it share its universe, and a work can be home to more than one (*Alien vs. Predator*). A universe is named
-  after the work or works it began with.
+  after the work or works it began with; where more than three tie, after the one the sources tie the rest to, and
+  a count.
 - **Claim** (`nodes/claim.csv`, 11,754): one statement in a source, `FROM` that **Source**, that `ASSERTS`
   occurrences. Each claim is `MADE_BY` the **Steps** that took it from the text (`stage` extraction) and read what
   it asserts (`stage` reading). Every step is `RECORDED_IN` this **Release**. A claim may `CONTEST` another.
   A person's review is a `:Claim:Review`.
-- **Question** (`nodes/question.csv`, 1,048): what the data cannot settle yet, `RAISED_ON` the work,
+- **Question** (`nodes/question.csv`, 1,052): what the data cannot settle yet, `RAISED_ON` the work,
   occurrence or figment it is about. A claim that settles one `ANSWERS` it.
 
 No property holds an id of ours except a node's own `urn`; ids in other systems are URNs (`urn:wikidata:Q…`,
@@ -128,7 +130,7 @@ two works the sources connect may be missing. Give the `urn` where you can, and 
 Accepted corrections become reviews, logged by GitHub handle. Nothing is confirmed by a person yet, so every review
 counts.
 
-1,048 questions wait for people: 864 on wikidata match; 179 on what connects; 5 on what figment. Each has a `urn`; answer one with the
+1,052 questions wait for people: 866 on wikidata match; 181 on what connects; 5 on what figment. Each has a `urn`; answer one with the
 *Answer a question* form.
 
 ### 3. Properties to add or take away
@@ -149,8 +151,10 @@ around figments, and the change breaks compatibility:
 - Wikidata's lineage leads are now claims from Wikidata, nothing in them confirmed by another source. The review queue
   is now questions. `wiki-differences.csv` and the Wikidata comparisons are gone: they were process, and stale as soon
   as either side changed.
-- Performers are not recorded: a role played by an actor is not what the graph is for. A real person who turns up as
-  themselves is a `:Person` figment.
+- Performers are not recorded: a role played by an actor is not what the graph is for. Where a source names an actor,
+  director or writer in place of a figment, the role it names is the figment; where it names none, the claim's
+  other figments carry the connection, and the name is not recorded. A real person who turns up as themselves is a
+  `:Person` figment.
 
 `report.json` says what the conversion merged, left out and asked, with a reason for each.
 
@@ -162,7 +166,7 @@ submodule and pin a release:
 
 ```
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-f502e45
+git -C data/westphall checkout westphall-f52229c
 ```
 
 `nodes/` holds one UTF-8 CSV per kind of node and `edges/` one per kind of relationship, in the bulk-import form
@@ -187,36 +191,36 @@ same licence: see Licence below.
 
 ## Downloads
 
-The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-f502e45) of each tag rather than kept
+The same data as databases, attached to the [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-f52229c) of each tag rather than kept
 in git:
 
-- [`westphall-f502e45.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-f502e45/westphall-f502e45.rl.gz) (2.0 MB), sha256 `df09a1fb9ba3933d302d55bf47ea48e7829ea7f346c0399e9abd4b355d3efc78`
-- [`westphall-f502e45.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-f502e45/westphall-f502e45.sqlite.gz) (4.0 MB), sha256 `7bb54c4ffa1c904e6fe9ab1e2de861189828527bbcdb89973b394ec7cd65fca6`
+- [`westphall-f52229c.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-f52229c/westphall-f52229c.rl.gz) (2.0 MB), sha256 `41e913de3991ac7dd99ed3a2d0345d2316a164496c0b027173f70765f0f38a64`
+- [`westphall-f52229c.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-f52229c/westphall-f52229c.sqlite.gz) (4.0 MB), sha256 `4671e839fa6bf62336d0c56939c2887e747a42f2e82da0bc199e18b4124cde6b`
 
 The Relate file is the graph, ready for openCypher queries: `gunzip` it and run `relate query "MATCH (w:Work)
-RETURN count(w)" -d westphall-f502e45.rl`. The SQLite file has one table per CSV file, with the same columns.
+RETURN count(w)" -d westphall-f52229c.rl`. The SQLite file has one table per CSV file, with the same columns.
 
 ## Files
 
 | File | Rows |
 |---|---|
-| `edges/asserts.csv` | 23,217 |
-| `edges/contains.csv` | 11,874 |
+| `edges/asserts.csv` | 23,105 |
+| `edges/contains.csv` | 11,599 |
 | `edges/from.csv` | 11,754 |
-| `edges/has_part.csv` | 2,055 |
+| `edges/has_part.csv` | 1,997 |
 | `edges/made_by.csv` | 23,112 |
-| `edges/originates.csv` | 3,350 |
-| `edges/presents.csv` | 11,791 |
-| `edges/raised_on.csv` | 1,240 |
-| `edges/recorded_in.csv` | 27 |
+| `edges/originates.csv` | 3,346 |
+| `edges/presents.csv` | 11,519 |
+| `edges/raised_on.csv` | 1,246 |
+| `edges/recorded_in.csv` | 28 |
 | `nodes/claim.csv` | 11,754 |
-| `nodes/episode.csv` | 2,055 |
-| `nodes/figment.csv` | 4,072 |
-| `nodes/occurrence.csv` | 11,791 |
-| `nodes/question.csv` | 1,048 |
+| `nodes/episode.csv` | 1,997 |
+| `nodes/figment.csv` | 3,925 |
+| `nodes/occurrence.csv` | 11,519 |
+| `nodes/question.csv` | 1,052 |
 | `nodes/release.csv` | 1 |
 | `nodes/source.csv` | 7 |
-| `nodes/step.csv` | 27 |
+| `nodes/step.csv` | 28 |
 | `nodes/work.csv` | 4,758 |
 | `model.arrows.json` | |
 | `report.json` | |
@@ -253,7 +257,7 @@ if you want them:
 | fictional products that matter to a work count; real products do not | `:Brand` without `:Nonfiction` |
 | stock footage counts only if it implies a shared continuity | `:Footage`: recorded, never weighted |
 
-Some nodes have no kind label yet: 212 works with no known form, 5 figments, 131 occurrences whose claims do not say how. They are counted in `report.json`, and the figments among them
+Some nodes have no kind label yet: 206 works with no known form, 5 figments, 119 occurrences whose claims do not say how. They are counted in `report.json`, and the figments among them
 carry a question.
 
 ## How it was made, and how good it is
@@ -262,16 +266,31 @@ Claims were taken from the sources by script and by a self-hosted model (qwen3:3
 by Claude (claude-opus-5-5); each claim's `MADE_BY` steps say which. The figments the extraction left without a kind
 were read by Claude, one by one, from their claims' text (Gow and Crowe's from a local copy, which is not
 published): each was given its kind, or read as no figment at all ("crossed over", "follows", an episode title),
-in which case a question asks what connects the works its claim names. That reading is a step of its own. Works are matched to
+in which case a question asks what connects the works its claim names. The same reading gave homes to figments the
+extraction left without one where a quote names where they come from ("Cyberdyne from *The Terminator*"), merged
+figments written twice under one home ("Tyrell Corporation", "The Tyrell corporation"), and corrected names and
+labels where the extraction took an actor or a maker for the figment. These readings are steps of their own (`nodes/step.csv`,
+`prov.jsonld`). Works are matched to
 Wikidata by title, type and year (`wikidata_status`: `auto` is a machine match no person has confirmed yet; an
-automatic match to a television episode, a company, a list or a meteor shower was dropped, with the year and traits
+automatic match to a television episode, a company, a list, a literary work or a meteor shower was dropped, with the year and traits
 it gave, and became a question).
 
-Accuracy was measured on random samples of the first draft's links, about 100 each, read against the sources:
-links through fictional characters in character, or lineage within one continuity, 95 of 100 right (95% interval
-89% to 98%); links the makers meant, through any connector, 98 of 99 (94% to 100%); the same where only the model's
-reading supports them, 97 of 100 (92% to 99%); links of every kind, 91 of 97 (87% to 97%). This draft holds the same
-claims in a new shape and has not been sampled again.
+Accuracy was measured on a simple random sample of 100 occurrences, each read against its sources by Claude
+(claude-opus-5-5), on the build just before this release (westphall-d9b5201). Each was asked two questions. Does the
+figment occur in that work or episode, as the source says? 99 of 100 (95% interval 95% to 100%). Are its labels, name,
+home and role right? 85 of 100 (77% to 91%): the errors were mostly in how a figment occurs (a place that is the
+setting labelled a prop) or what kind it is (a newspaper headline read as an object, a crew as a brand). A home the
+data leaves blank was not counted as an error. Eleven of the fifteen errors were corrected for this release; four
+remain (two characters held as one figment, an episode of a series shown on a TV, an episode title taken from the
+source's sentence, a label the source does not support). This release also moves seven connections from the character
+who speaks of another work to the figment they speak of (Paul Lochner, the lead of *Medical Center*, mentioned in
+*St. Elsewhere*, among them); nothing else changed. Of 32 works matched to Wikidata automatically and read,
+31 were the right item, and the wrong one was dropped. These figures are not comparable to the first draft's, which
+measured links between works.
+
+Wikidata's "follows" and "followed by" were taken as lineage. For some series of films they record the order of
+release rather than one film carrying on from another, as in the Marvel Cinematic Universe: 57 `:Carried`
+occurrences rest on them alone (their claims' `basis` on `ASSERTS` says so).
 
 Nothing here is confirmed by a person yet. Corrections are welcome.
 

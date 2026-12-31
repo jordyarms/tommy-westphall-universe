@@ -1,58 +1,89 @@
 {
  "files": {
   "nodes/work.csv": 4758,
-  "nodes/episode.csv": 2055,
-  "nodes/figment.csv": 4072,
-  "nodes/occurrence.csv": 11791,
+  "nodes/episode.csv": 1997,
+  "nodes/figment.csv": 3925,
+  "nodes/occurrence.csv": 11519,
   "nodes/claim.csv": 11754,
   "nodes/source.csv": 7,
-  "nodes/step.csv": 27,
+  "nodes/step.csv": 28,
   "nodes/release.csv": 1,
-  "nodes/question.csv": 1048,
-  "edges/asserts.csv": 23217,
-  "edges/contains.csv": 11874,
+  "nodes/question.csv": 1052,
+  "edges/asserts.csv": 23105,
+  "edges/contains.csv": 11599,
   "edges/from.csv": 11754,
-  "edges/has_part.csv": 2055,
+  "edges/has_part.csv": 1997,
   "edges/made_by.csv": 23112,
-  "edges/originates.csv": 3350,
-  "edges/presents.csv": 11791,
-  "edges/raised_on.csv": 1240,
-  "edges/recorded_in.csv": 27
+  "edges/originates.csv": 3346,
+  "edges/presents.csv": 11519,
+  "edges/raised_on.csv": 1246,
+  "edges/recorded_in.csv": 28
  },
- "wikidata matches dropped (automatic, to an episode, company, list or meteor shower)": {
-  "works": 16
+ "wikidata matches dropped (automatic, to an episode, company, list, literary work or meteor shower)": {
+  "works": 17,
+  "read as the wrong item": 1
  },
  "work forms": {
-  "no form known": 205,
+  "no form known": 199,
+  "from the Wikidata item's class": 7,
   "from type, no format": 1
+ },
+ "work years": {
+  "from the Wikidata item, where the release had none": 4,
+  "item year disagrees with the title's, not taken": 1
  },
  "work formats with no label": {
   "television (unspecified)": 6,
   "television pilot": 1
  },
+ "work ids removed by reading (held by another work)": {
+  "urns": 3
+ },
  "episodes": {
-  "stories in parts, split": 26
+  "stories in parts, split": 26,
+  "dropped: nothing occurs in it": 58
  },
  "figments merged": {
-  "claim-scoped: same name, kind and works": 93
+  "claim-scoped: same name, kind and works": 93,
+  "read as the same (same name, home and kind)": 107
  },
  "figments labelled by reading": {
   "Universe": 40,
-  "Organization": 11,
+  "Organization": 10,
   "Concept": 47,
   "Brand": 12,
-  "Character": 80,
-  "Object": 9,
-  "Event": 28,
+  "Character": 74,
+  "Object": 7,
+  "Event": 29,
   "Place": 6,
   "Event;Nonfiction": 6,
-  "Person;Nonfiction": 3,
+  "Person;Nonfiction": 2,
   "Brand;Nonfiction": 4,
   "ConceptDesign": 1
  },
  "figments with no kind label": {
-  "not a figment (its claims name works but no figment)": 112,
+  "not a figment (its claims name works but no figment)": 114,
   "unsettled by reading": 14
+ },
+ "figments not recorded (read)": {
+  "a performer (not recorded)": 22,
+  "an author or studio (analysis only)": 20
+ },
+ "figments relabelled by reading": {
+  "Character": 20,
+  "Object": 2,
+  "Organization": 3,
+  "Character;Nonfiction": 15,
+  "Person;Nonfiction": 2,
+  "Brand": 5,
+  "Place": 1,
+  "Concept": 1,
+  "Event": 1
+ },
+ "figment homes by reading": {
+  "the extraction's home replaced": 5,
+  "applied": 104,
+  "not applied: already has a home": 22
  },
  "figments from not-works": {
   "thing": 20,
@@ -60,14 +91,32 @@
   "character": 12,
   "franchise": 1
  },
+ "figments made by a re-pointing reading": {
+  "Character": 4
+ },
+ "appearances re-pointed by reading": {
+  "re-pointed, with an occurrence in the speaker's work": 7
+ },
  "occurrences excluded": {
-  "its figment was read as no figment: a Question asks what connects the works": 255,
+  "its figment was read as no figment: a Question asks what connects the works": 259,
   "author (analysis only)": 86,
+  "in a home read as wrong, and not there": 1,
+  "its figment was read as a performer (not recorded)": 50,
   "in a name read as not a work": 35,
+  "its figment was read as an author or studio (analysis only)": 44,
+  "read as not there": 8,
+  "read as not recorded": 1,
   "... of which in one work only (no question)": 7
  },
+ "occurrences in a home read as wrong, kept as a guest's": {
+  "occurrences": 4
+ },
+ "occurrences in the figment's home, as Appearance (the mode is the other work's)": {
+  "home work": 2774,
+  "home role, no home work": 462
+ },
  "occurrence modes with no label": {
-  "other": 139
+  "other": 128
  },
  "occurrences of a named universe, carried": {
   "prop_or_logo": 66,
@@ -76,18 +125,20 @@
   "mentioned": 4
  },
  "occurrences labelled by reading": {
-  "Appearance": 25,
-  "Performance": 1,
-  "Mention": 1
+  "Mention": 11,
+  "Appearance": 89,
+  "Prop": 5,
+  "Footage": 1
  },
  "occurrences": {
-  "appearances kept": 10004,
-  "merged into another (same figment and work or episode)": 657
+  "appearances kept": 9903,
+  "merged into another (same figment and work or episode)": 828
  },
  "lineage": {
   "no direction: the earlier work as the original": 831,
-  "no direction or year order: both originate the universe": 72,
+  "no direction or year order: both originate the universe": 68,
   "works in a cycle of lineage": 63,
+  "universes with more than three co-origins, named for one and a count": 3,
   "immediate parent not kept (the parent has a parent of its own)": 679
  },
  "lineage excluded": {
@@ -101,11 +152,11 @@
   "lineage not kept or with no direction": 6
  },
  "asserts": {
-  "to an occurrence": 15873,
+  "to an occurrence": 15761,
   "to a universe's occurrences": 3104
  },
  "asserts excluded": {
-  "its appearance was excluded": 454,
+  "its appearance was excluded": 579,
   "its lineage was excluded": 12
  },
  "claims": {
@@ -116,21 +167,25 @@
  },
  "questions": {
   "wikidata match": 848,
-  "wikidata match (an automatic match to an episode, company, list or meteor shower was dropped)": 16,
+  "wikidata match (an automatic match to an episode, company, list, literary work or meteor shower was dropped)": 18,
   "what connects (a claim names both works, no figment)": 87,
-  "what connects (a claim names the works, read as no figment)": 92,
+  "what connects (a claim names the works, read as no figment)": 94,
   "what figment (a reading left it unsettled)": 5
  },
+ "questions not raised": {
+  "a figment read as not in a work it speaks of, and another figment connects the works": 8
+ },
  "figments dropped (nothing presents them, no home)": {
-  "claim": 65,
+  "claim": 66,
   "name": 56,
+  "home work": 1,
   "named where a work was expected": 40
  },
  "reviews": {
   "rows": 0
  },
  "checks": {
-  "occurrences": 11791,
+  "occurrences": 11519,
   "occurrences not presenting exactly one figment": 0,
   "occurrences with no container": 0,
   "occurrences no claim asserts": 0
@@ -138,54 +193,54 @@
  "relate": {
   "check": false,
   "store": "westphall.rl",
-  "nodes": 35513,
-  "relationships": 88420,
+  "nodes": 35041,
+  "relationships": 87706,
   "nodes_by_label": {
-   "Appearance": 4356,
-   "Brand": 272,
+   "Appearance": 5384,
+   "Brand": 254,
    "Carried": 1875,
-   "Character": 2080,
+   "Character": 2015,
    "Claim": 11754,
-   "Concept": 47,
+   "Concept": 48,
    "ConceptDesign": 1,
    "DirectToVideo": 30,
-   "Episode": 2055,
-   "Event": 34,
-   "Figment": 4072,
-   "Film": 2854,
-   "Footage": 41,
-   "Mention": 1450,
+   "Episode": 1997,
+   "Event": 36,
+   "Figment": 3925,
+   "Film": 2857,
+   "Footage": 24,
+   "Mention": 1063,
    "Miniseries": 44,
-   "Nonfiction": 177,
-   "Object": 477,
-   "Occurrence": 11791,
-   "Organization": 11,
-   "Performance": 67,
-   "Person": 36,
-   "Place": 369,
-   "Prop": 3238,
-   "Question": 1048,
+   "Nonfiction": 184,
+   "Object": 427,
+   "Occurrence": 11519,
+   "Organization": 13,
+   "Performance": 6,
+   "Person": 29,
+   "Place": 357,
+   "Prop": 2409,
+   "Question": 1052,
    "Release": 1,
-   "Series": 1694,
-   "ShortFilm": 93,
+   "Series": 1697,
+   "ShortFilm": 92,
    "Source": 7,
-   "Step": 27,
-   "TVFilm": 313,
+   "Step": 28,
+   "TVFilm": 314,
    "TVSpecial": 2,
    "Universe": 740,
    "WebSeries": 3,
    "Work": 4758
   },
   "relationships_by_type": {
-   "ASSERTS": 23217,
-   "CONTAINS": 11874,
+   "ASSERTS": 23105,
+   "CONTAINS": 11599,
    "FROM": 11754,
-   "HAS_PART": 2055,
+   "HAS_PART": 1997,
    "MADE_BY": 23112,
-   "ORIGINATES": 3350,
-   "PRESENTS": 11791,
-   "RAISED_ON": 1240,
-   "RECORDED_IN": 27
+   "ORIGINATES": 3346,
+   "PRESENTS": 11519,
+   "RAISED_ON": 1246,
+   "RECORDED_IN": 28
   },
   "indexes": [],
   "schema": [
@@ -781,8 +836,8 @@
    "rows": [],
    "truncated": false
   },
-  "elapsed_ms": 244,
-  "peak_rss_bytes": 34963456
+  "elapsed_ms": 229,
+  "peak_rss_bytes": 34209792
  },
  "lists": {
   "dropped wikidata matches": [
@@ -809,6 +864,12 @@
     "Counterstrike",
     "Q988922",
     "Q21191270"
+   ],
+   [
+    "ua5171404e831",
+    "Faust",
+    "Q29478",
+    "Q7725634;Q7725310"
    ],
    [
     "uac611a5a27b3",
@@ -871,6 +932,12 @@
     "Q1331793;Q2085381;Q891723;Q85790789"
    ],
    [
+    "u9955cb08e114",
+    "Phantoms",
+    "Q368061",
+    "Q24862"
+   ],
+   [
     "u5e26ef25a94e",
     "Red Dwarf: The Promised Land",
     "Q96279248",
@@ -881,6 +948,43 @@
     "Sunday in the Park with George",
     "Q1402423",
     "Q21191270"
+   ]
+  ],
+  "work forms from the wikidata class": [
+   [
+    "uc29a431a4c2e",
+    "American Horror Story: Murder House",
+    "Q3464665"
+   ],
+   [
+    "u52fa2ede373e",
+    "He-Mqn and the Masters of the Universe",
+    "Q117467246"
+   ],
+   [
+    "u27fa76f0c8db",
+    "Munich",
+    "Q11424"
+   ],
+   [
+    "u6f82e9f6cb3f",
+    "Pinocchio (1940)",
+    "Q202866"
+   ],
+   [
+    "u4c24989cd821",
+    "Power Rangers Cosmic Fury",
+    "Q3464665"
+   ],
+   [
+    "ufa77d3f48652",
+    "The Lone Ranger Rides Again",
+    "Q7751682"
+   ],
+   [
+    "u0451829aadac",
+    "Vote, Vote, Vote for Nigel Barton",
+    "Q7697093"
    ]
   ],
   "excluded appearances": [
@@ -909,12 +1013,20 @@
     "author"
    ],
    [
+    "a01d9649ea1f0",
+    "home read as wrong, and not there"
+   ],
+   [
     "a0213f06e1a84",
     "author"
    ],
    [
     "a021dd2e2eb3e",
     "no figment"
+   ],
+   [
+    "a0357ff3b7012",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a0615e7402603",
@@ -961,12 +1073,32 @@
     "no figment"
    ],
    [
+    "a0ea40c5c3c7b",
+    "no figment"
+   ],
+   [
     "a0fb7e6eecec2",
     "no figment"
    ],
    [
+    "a0fe163c9ed9e",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a10aa52dcf288",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a10ab0b8dc5e6",
     "author"
+   ],
+   [
+    "a10b56bf3e562",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a10cb738e2cf0",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a110e4fe4ca97",
@@ -989,12 +1121,20 @@
     "author"
    ],
    [
+    "a133ae0c1cee3",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a13da874fe899",
     "no figment"
    ],
    [
     "a13f5b435aa44",
     "no figment"
+   ],
+   [
+    "a14852d43cf3a",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a148f2e41db15",
@@ -1005,8 +1145,16 @@
     "no figment"
    ],
    [
+    "a14be1dd2b5fa",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a153b693c84e1",
     "no figment"
+   ],
+   [
+    "a153d085bfd81",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a15bb8830871b",
@@ -1021,7 +1169,19 @@
     "no figment"
    ],
    [
+    "a1847b40b7bd6",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a1906a4b1fa12",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a194311b40c85",
+    "no figment"
+   ],
+   [
+    "a199525a05bbf",
     "no figment"
    ],
    [
@@ -1065,6 +1225,18 @@
     "not a work: Chicago Examiner"
    ],
    [
+    "a1f9764120682",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a1fbbec2a97f4",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a2078e650cfd5",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a21042f9624f7",
     "no figment"
    ],
@@ -1085,8 +1257,16 @@
     "no figment"
    ],
    [
+    "a2291a01a12b0",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a22ebaff56665",
     "author"
+   ],
+   [
+    "a25a1fc1dfa4e",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a25a42171f3df",
@@ -1099,6 +1279,14 @@
    [
     "a263214bc41db",
     "no figment"
+   ],
+   [
+    "a267279a76c79",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "a26c7223f16d4",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a274f2571afc9",
@@ -1197,6 +1385,10 @@
     "no figment"
    ],
    [
+    "a32efeec38389",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a33289c937b59",
     "not a work: Crisis on Infinite Earths"
    ],
@@ -1209,12 +1401,20 @@
     "no figment"
    ],
    [
+    "a3518525fddea",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a353e195e2d1b",
     "no figment"
    ],
    [
     "a35bc509efa0b",
     "no figment"
+   ],
+   [
+    "a35c70754e98a",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a365877494ab1",
@@ -1257,12 +1457,20 @@
     "no figment"
    ],
    [
+    "a3a3dbda66d46",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a3a56caed6057",
     "no figment"
    ],
    [
     "a3b483fffa6ee",
     "no figment"
+   ],
+   [
+    "a3bbe9b7e6cf5",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a3bc0f5244de7",
@@ -1277,12 +1485,24 @@
     "no figment"
    ],
    [
+    "a3dd6ffc9bbab",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a3e6762b4d391",
     "no figment"
    ],
    [
     "a3e938fa88b51",
     "author"
+   ],
+   [
+    "a3f045b62a2ca",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a3fb85cb62988",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a41a293c02273",
@@ -1337,12 +1557,20 @@
     "author"
    ],
    [
+    "a475e8e674005",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a488c5bb22b80",
     "no figment"
    ],
    [
     "a497419b7bbf3",
     "author"
+   ],
+   [
+    "a49c49ac0f75e",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a4a9e7a43b2d4",
@@ -1369,6 +1597,10 @@
     "no figment"
    ],
    [
+    "a4bfb6a0d7184",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a4c41f083479e",
     "no figment"
    ],
@@ -1379,6 +1611,10 @@
    [
     "a4d080d1a369c",
     "no figment"
+   ],
+   [
+    "a4d4170fc6cfe",
+    "read as not there"
    ],
    [
     "a4def24447470",
@@ -1397,6 +1633,10 @@
     "no figment"
    ],
    [
+    "a4ea1268fbc91",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a4f6a7b59196e",
     "no figment"
    ],
@@ -1411,6 +1651,18 @@
    [
     "a51acbd99df0b",
     "author"
+   ],
+   [
+    "a51e7a1cdc629",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a52645d376fcc",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "a531f8872b991",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a53207d19b3ea",
@@ -1449,6 +1701,10 @@
     "no figment"
    ],
    [
+    "a568f569750e7",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a56ba8f5adf42",
     "author"
    ],
@@ -1477,8 +1733,16 @@
     "no figment"
    ],
    [
+    "a582f55a6105b",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a58bb33a299c3",
     "no figment"
+   ],
+   [
+    "a596bf0be11ce",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a5a3094078f86",
@@ -1487,6 +1751,18 @@
    [
     "a5b121191d3db",
     "author"
+   ],
+   [
+    "a5b9ad3f75009",
+    "read as not there"
+   ],
+   [
+    "a5bb8ff7ffd6f",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a5c0843ce7a7f",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a5c86f5157ee9",
@@ -1517,6 +1793,10 @@
     "no figment"
    ],
    [
+    "a5ea2ca3ae80e",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a5fe6b3b350b1",
     "no figment"
    ],
@@ -1527,6 +1807,10 @@
    [
     "a627f047835a2",
     "no figment"
+   ],
+   [
+    "a6304b01c0285",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a63ffeb3bdff3",
@@ -1565,8 +1849,16 @@
     "no figment"
    ],
    [
+    "a68354b32492c",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a68919dfdf4f3",
     "author"
+   ],
+   [
+    "a68ab8ac1f317",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a68aff7b4754c",
@@ -1581,6 +1873,10 @@
     "no figment"
    ],
    [
+    "a69b8b017d956",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a6a4b11324e0a",
     "no figment"
    ],
@@ -1593,12 +1889,28 @@
     "no figment"
    ],
    [
+    "a6ae08e4123fc",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a6bc2335b1b21",
     "no figment"
    ],
    [
     "a6c0af7418376",
     "no figment"
+   ],
+   [
+    "a6cbafad215ba",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a6cc409dd7358",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a6d3c47f4595a",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a6e15e1e4ff1d",
@@ -1633,8 +1945,16 @@
     "no figment"
    ],
    [
+    "a728271071621",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a72970cab80bd",
     "no figment"
+   ],
+   [
+    "a72af0ee299c6",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a72d89f9e63bb",
@@ -1653,12 +1973,24 @@
     "no figment"
    ],
    [
+    "a75f77983f677",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a794b61368f6b",
     "no figment"
    ],
    [
     "a7a1ca9f3089f",
     "no figment"
+   ],
+   [
+    "a7aa60ab6c3c7",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "a7b40054680a1",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a7b7381895efd",
@@ -1693,6 +2025,10 @@
     "author"
    ],
    [
+    "a7ff86089412b",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a811b8a97ad67",
     "no figment"
    ],
@@ -1715,6 +2051,14 @@
    [
     "a8367a6828491",
     "no figment"
+   ],
+   [
+    "a8412d6109c40",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "a84e116f85f42",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a8520fb79ec2f",
@@ -1745,6 +2089,10 @@
     "no figment"
    ],
    [
+    "a88cafc233dc3",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a88e62114c0e5",
     "no figment"
    ],
@@ -1773,6 +2121,10 @@
     "author"
    ],
    [
+    "a8f32df401a9c",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a8f636a6fc67a",
     "author"
    ],
@@ -1787,6 +2139,14 @@
    [
     "a92412a0d503b",
     "no figment"
+   ],
+   [
+    "a9255185d7904",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "a926fbf0506ca",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "a938d4e4c48d3",
@@ -1813,6 +2173,10 @@
     "no figment"
    ],
    [
+    "a98f4094b8016",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "a9917ff0d0a3d",
     "author"
    ],
@@ -1823,6 +2187,10 @@
    [
     "a9a02a6266400",
     "not a work: Wizards on Deck with Hannah Montana"
+   ],
+   [
+    "a9b80cf7a4351",
+    "read as not there"
    ],
    [
     "a9ba44ea5d4eb",
@@ -1845,16 +2213,36 @@
     "no figment"
    ],
    [
+    "aa065737831bc",
+    "read as not recorded"
+   ],
+   [
     "aa10f5b66f35f",
     "no figment"
+   ],
+   [
+    "aa2195e020aa2",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "aa2267bb2bd24",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "aa23a9c554f9b",
     "no figment"
    ],
    [
+    "aa329fc181bd2",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "aa4a5d2e5893b",
     "not a work: County"
+   ],
+   [
+    "aa4e10f6dd47d",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "aa5182a3ba50c",
@@ -1897,12 +2285,20 @@
     "author"
    ],
    [
+    "aaa696b6e0a6a",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "aaa821262f236",
     "no figment"
    ],
    [
     "aaae644d17c65",
     "not a work: The Library"
+   ],
+   [
+    "aab158320d7a0",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "aabb362079df1",
@@ -1925,6 +2321,10 @@
     "no figment"
    ],
    [
+    "aad535f434fdf",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "aaf4484f964ed",
     "no figment"
    ],
@@ -1935,6 +2335,10 @@
    [
     "ab011a940e12d",
     "no figment"
+   ],
+   [
+    "ab08f2098b6fa",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "ab0f4ac386cc2",
@@ -1965,6 +2369,10 @@
     "no figment"
    ],
    [
+    "ab6159e70fcb4",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "ab6904d5cc775",
     "no figment"
    ],
@@ -1975,6 +2383,10 @@
    [
     "ab74f53dc2745",
     "not a work: Cambridge Latin Course"
+   ],
+   [
+    "ab8c6d62adcdf",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "ab92494e47cd7",
@@ -2025,6 +2437,10 @@
     "not a work: Tommy Westphall Universe"
    ],
    [
+    "abe35842c3888",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "abe9fefb97a19",
     "no figment"
    ],
@@ -2041,6 +2457,14 @@
     "no figment"
    ],
    [
+    "ac052444d8bdf",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "ac0e2cdbb6965",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "ac1309f64e906",
     "no figment"
    ],
@@ -2051,6 +2475,10 @@
    [
     "ac27411adbf5c",
     "no figment"
+   ],
+   [
+    "ac295a97345fb",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "ac2c8c8b1d85f",
@@ -2073,8 +2501,16 @@
     "no figment"
    ],
    [
+    "ac6ee69d5211f",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "ac875e1dd2165",
     "no figment"
+   ],
+   [
+    "ac8c303f351ed",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "ac8d2a0763160",
@@ -2083,6 +2519,10 @@
    [
     "ac9667d0ae275",
     "no figment"
+   ],
+   [
+    "ac988cdba326a",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "ac9c3f9fa12f8",
@@ -2097,6 +2537,10 @@
     "no figment"
    ],
    [
+    "acb87affe6874",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "acba3b9bb1a76",
     "no figment"
    ],
@@ -2107,6 +2551,10 @@
    [
     "acc6582a235ba",
     "no figment"
+   ],
+   [
+    "acc82f979cbb3",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "accdcd646c639",
@@ -2133,8 +2581,16 @@
     "not a work: New York Star"
    ],
    [
+    "acff42e028bf2",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "ad0821d7bbf61",
     "no figment"
+   ],
+   [
+    "ad1c65338f701",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "ad29a5eb157b9",
@@ -2173,12 +2629,20 @@
     "no figment"
    ],
    [
+    "ad8bf3dabbaa5",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "ad97e9fe19449",
     "no figment"
    ],
    [
     "ada1c7ce63a47",
     "author"
+   ],
+   [
+    "adbc460bd00db",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "adcac146a18f6",
@@ -2221,16 +2685,48 @@
     "author"
    ],
    [
+    "ae1ad01cbaa69",
+    "no figment"
+   ],
+   [
     "ae21df9292a43",
     "no figment"
+   ],
+   [
+    "ae221af5c7921",
+    "read as not there"
    ],
    [
     "ae301da1597cd",
     "no figment"
    ],
    [
+    "ae419a5d465a3",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "ae4933851a331",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "ae5502a50980a",
     "no figment"
+   ],
+   [
+    "ae5c8ed96bb4e",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "ae64bb7130d15",
+    "read as not there"
+   ],
+   [
+    "ae6b45730397a",
+    "read as not there"
+   ],
+   [
+    "ae80a3c4c6bd6",
+    "read as not there"
    ],
    [
     "ae82d1ba1c804",
@@ -2261,12 +2757,28 @@
     "author"
    ],
    [
+    "ae993cb5cae3c",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "ae9d9c5349bec",
+    "no figment"
+   ],
+   [
+    "aea586f47b783",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "aeb18400671d0",
     "no figment"
    ],
    [
     "aeb1b02cbdae2",
     "no figment"
+   ],
+   [
+    "aeb6062c2660a",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "aebb7eb5feef8",
@@ -2329,6 +2841,10 @@
     "no figment"
    ],
    [
+    "af3a2cf73dd04",
+    "not recorded: an author or studio (analysis only)"
+   ],
+   [
     "af41996a42adb",
     "no figment"
    ],
@@ -2349,12 +2865,24 @@
     "not a work: Cambridge Latin Course"
    ],
    [
+    "af5cd5e61af30",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "af645fae28fe8",
     "no figment"
    ],
    [
     "af693dca63d02",
     "not a work: Angel’s Wolfram & Hart"
+   ],
+   [
+    "af7243755336a",
+    "read as not there"
+   ],
+   [
+    "af74bb52c3904",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "af7ff2bbc9ba2",
@@ -2367,6 +2895,14 @@
    [
     "af854bd985ff3",
     "author"
+   ],
+   [
+    "afa05b29912cd",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "afb497ec4fb4d",
+    "not recorded: an author or studio (analysis only)"
    ],
    [
     "afb86c6b4d2b4",
@@ -2387,6 +2923,460 @@
    [
     "aff70147b9440",
     "no figment"
+   ]
+  ],
+  "occurrences with no label": [
+   [
+    "urn:westphall:occurrence:a004e97881c4a",
+    "a004e97881c4a"
+   ],
+   [
+    "urn:westphall:occurrence:a027fa27fd5cd",
+    "a027fa27fd5cd"
+   ],
+   [
+    "urn:westphall:occurrence:a031535e1e865",
+    "a031535e1e865"
+   ],
+   [
+    "urn:westphall:occurrence:ac3fee4b23a48",
+    "a05cbf9cae25f;a9aab6e91e460"
+   ],
+   [
+    "urn:westphall:occurrence:a086447c2e0cd",
+    "a086447c2e0cd"
+   ],
+   [
+    "urn:westphall:occurrence:a09b5cd272427",
+    "a09b5cd272427"
+   ],
+   [
+    "urn:westphall:occurrence:aab2011f5e900",
+    "a0ae49e332f22;a3d0aef23ba12"
+   ],
+   [
+    "urn:westphall:occurrence:a0b4ce38cb27c",
+    "a0b4ce38cb27c"
+   ],
+   [
+    "urn:westphall:occurrence:a0c48857713e9",
+    "a0c48857713e9"
+   ],
+   [
+    "urn:westphall:occurrence:a0d74e5e5761d",
+    "a0d74e5e5761d"
+   ],
+   [
+    "urn:westphall:occurrence:a123e3693ef5f",
+    "a123e3693ef5f"
+   ],
+   [
+    "urn:westphall:occurrence:a1863d887d90d",
+    "a1863d887d90d"
+   ],
+   [
+    "urn:westphall:occurrence:a1ce683826bda",
+    "a1ce683826bda"
+   ],
+   [
+    "urn:westphall:occurrence:a204dd754695d",
+    "a204dd754695d"
+   ],
+   [
+    "urn:westphall:occurrence:a22c49158af99",
+    "a22c49158af99"
+   ],
+   [
+    "urn:westphall:occurrence:a284a4580cfef",
+    "a284a4580cfef"
+   ],
+   [
+    "urn:westphall:occurrence:a2b502f4fd39d",
+    "a2b502f4fd39d"
+   ],
+   [
+    "urn:westphall:occurrence:a2b72a5998e0f",
+    "a2b72a5998e0f"
+   ],
+   [
+    "urn:westphall:occurrence:a2bf4e7e14e83",
+    "a2bf4e7e14e83"
+   ],
+   [
+    "urn:westphall:occurrence:a2dc3929d634c",
+    "a2dc3929d634c"
+   ],
+   [
+    "urn:westphall:occurrence:a30961e302e21",
+    "a30961e302e21"
+   ],
+   [
+    "urn:westphall:occurrence:a30accf122dc3",
+    "a30accf122dc3"
+   ],
+   [
+    "urn:westphall:occurrence:a30cc0ad94816",
+    "a30cc0ad94816"
+   ],
+   [
+    "urn:westphall:occurrence:a32e8f8a96797",
+    "a32e8f8a96797"
+   ],
+   [
+    "urn:westphall:occurrence:a3ced6efac30c",
+    "a3ced6efac30c"
+   ],
+   [
+    "urn:westphall:occurrence:a3e1ad2756198",
+    "a3e1ad2756198"
+   ],
+   [
+    "urn:westphall:occurrence:a3eb3a63d8773",
+    "a3eb3a63d8773"
+   ],
+   [
+    "urn:westphall:occurrence:a3fe4d3701fd1",
+    "a3fe4d3701fd1"
+   ],
+   [
+    "urn:westphall:occurrence:a3fea88abc386",
+    "a3fea88abc386"
+   ],
+   [
+    "urn:westphall:occurrence:a418a8134864d",
+    "a418a8134864d"
+   ],
+   [
+    "urn:westphall:occurrence:a41e5f65db859",
+    "a41e5f65db859"
+   ],
+   [
+    "urn:westphall:occurrence:a4670d0cbe17e",
+    "a4670d0cbe17e"
+   ],
+   [
+    "urn:westphall:occurrence:a472ffda8e2c6",
+    "a472ffda8e2c6"
+   ],
+   [
+    "urn:westphall:occurrence:a4795047b0744",
+    "a4795047b0744"
+   ],
+   [
+    "urn:westphall:occurrence:a4804b6ee95f6",
+    "a4804b6ee95f6"
+   ],
+   [
+    "urn:westphall:occurrence:a4fdd0a62aa79",
+    "a4fdd0a62aa79"
+   ],
+   [
+    "urn:westphall:occurrence:a516daa1c6523",
+    "a516daa1c6523"
+   ],
+   [
+    "urn:westphall:occurrence:a53e77865724a",
+    "a53e77865724a"
+   ],
+   [
+    "urn:westphall:occurrence:a5857ce2de411",
+    "a5857ce2de411"
+   ],
+   [
+    "urn:westphall:occurrence:a590451f5fd77",
+    "a590451f5fd77"
+   ],
+   [
+    "urn:westphall:occurrence:a617b1b6d950a",
+    "a617b1b6d950a"
+   ],
+   [
+    "urn:westphall:occurrence:a681732f23b34",
+    "a681732f23b34"
+   ],
+   [
+    "urn:westphall:occurrence:a6aa8463ec1e9",
+    "a6aa8463ec1e9"
+   ],
+   [
+    "urn:westphall:occurrence:a6f87ccd50fff",
+    "a6f87ccd50fff"
+   ],
+   [
+    "urn:westphall:occurrence:a73ff6b3666b4",
+    "a73ff6b3666b4"
+   ],
+   [
+    "urn:westphall:occurrence:a7574aa90d8ee",
+    "a7574aa90d8ee"
+   ],
+   [
+    "urn:westphall:occurrence:a77cb04ba9d7b",
+    "a77cb04ba9d7b"
+   ],
+   [
+    "urn:westphall:occurrence:a7b2b21fad48b",
+    "a7b2b21fad48b"
+   ],
+   [
+    "urn:westphall:occurrence:a7d384e2382e9",
+    "a7d384e2382e9"
+   ],
+   [
+    "urn:westphall:occurrence:a801e4b0d830f",
+    "a801e4b0d830f"
+   ],
+   [
+    "urn:westphall:occurrence:a831c18ef7d48",
+    "a831c18ef7d48"
+   ],
+   [
+    "urn:westphall:occurrence:a83afd7408a43",
+    "a83afd7408a43"
+   ],
+   [
+    "urn:westphall:occurrence:a87790033e952",
+    "a87790033e952"
+   ],
+   [
+    "urn:westphall:occurrence:a8834f0396927",
+    "a8834f0396927"
+   ],
+   [
+    "urn:westphall:occurrence:a8b42212fc4e1",
+    "a8b42212fc4e1"
+   ],
+   [
+    "urn:westphall:occurrence:a8cecf36d2dc7",
+    "a8cecf36d2dc7"
+   ],
+   [
+    "urn:westphall:occurrence:a8dd5c519a05a",
+    "a8dd5c519a05a"
+   ],
+   [
+    "urn:westphall:occurrence:a903d2b8872c9",
+    "a903d2b8872c9"
+   ],
+   [
+    "urn:westphall:occurrence:a90a00c8ea074",
+    "a90a00c8ea074"
+   ],
+   [
+    "urn:westphall:occurrence:a9778edb3986f",
+    "a9778edb3986f"
+   ],
+   [
+    "urn:westphall:occurrence:a9adc8827ad83",
+    "a9adc8827ad83"
+   ],
+   [
+    "urn:westphall:occurrence:a9d5b73137b7f",
+    "a9d5b73137b7f"
+   ],
+   [
+    "urn:westphall:occurrence:a9df383a3093d",
+    "a9df383a3093d"
+   ],
+   [
+    "urn:westphall:occurrence:a9f2d02ddb043",
+    "a9f2d02ddb043"
+   ],
+   [
+    "urn:westphall:occurrence:aa0c00e808c7d",
+    "aa0c00e808c7d"
+   ],
+   [
+    "urn:westphall:occurrence:aa2bf0cd518fa",
+    "aa2bf0cd518fa"
+   ],
+   [
+    "urn:westphall:occurrence:aa3eb51eeda3b",
+    "aa3eb51eeda3b"
+   ],
+   [
+    "urn:westphall:occurrence:aa75455e161ab",
+    "aa75455e161ab"
+   ],
+   [
+    "urn:westphall:occurrence:aa9c17664d138",
+    "aa9c17664d138"
+   ],
+   [
+    "urn:westphall:occurrence:aa9d61e81e79c",
+    "aa9d61e81e79c"
+   ],
+   [
+    "urn:westphall:occurrence:aabdbb014f4ec",
+    "aabdbb014f4ec"
+   ],
+   [
+    "urn:westphall:occurrence:aafc440284308",
+    "aafc440284308"
+   ],
+   [
+    "urn:westphall:occurrence:ab08fca7358ad",
+    "ab08fca7358ad"
+   ],
+   [
+    "urn:westphall:occurrence:ab1db082f7669",
+    "ab1db082f7669"
+   ],
+   [
+    "urn:westphall:occurrence:ab391d6fc3392",
+    "ab391d6fc3392"
+   ],
+   [
+    "urn:westphall:occurrence:ab6f864bdaf60",
+    "ab6f864bdaf60"
+   ],
+   [
+    "urn:westphall:occurrence:ab840b551a16f",
+    "ab840b551a16f"
+   ],
+   [
+    "urn:westphall:occurrence:aba76d451e264",
+    "aba76d451e264"
+   ],
+   [
+    "urn:westphall:occurrence:abcbfffe5b975",
+    "abcbfffe5b975"
+   ],
+   [
+    "urn:westphall:occurrence:ac083cba91e9c",
+    "ac083cba91e9c"
+   ],
+   [
+    "urn:westphall:occurrence:ac1e166f258a7",
+    "ac1e166f258a7"
+   ],
+   [
+    "urn:westphall:occurrence:ac247efda3b64",
+    "ac247efda3b64"
+   ],
+   [
+    "urn:westphall:occurrence:ac27a06674918",
+    "ac27a06674918"
+   ],
+   [
+    "urn:westphall:occurrence:ac6100cd146c9",
+    "ac6100cd146c9"
+   ],
+   [
+    "urn:westphall:occurrence:ac67dd97b56e5",
+    "ac67dd97b56e5"
+   ],
+   [
+    "urn:westphall:occurrence:ac938cb7a2423",
+    "ac938cb7a2423"
+   ],
+   [
+    "urn:westphall:occurrence:acc6c91f6faa4",
+    "acc6c91f6faa4"
+   ],
+   [
+    "urn:westphall:occurrence:ad00c705dbaac",
+    "ad00c705dbaac"
+   ],
+   [
+    "urn:westphall:occurrence:ad1087d27e628",
+    "ad1087d27e628"
+   ],
+   [
+    "urn:westphall:occurrence:ad2a49a947573",
+    "ad2a49a947573"
+   ],
+   [
+    "urn:westphall:occurrence:ad3e641f660b2",
+    "ad3e641f660b2"
+   ],
+   [
+    "urn:westphall:occurrence:ad3e7c662fac2",
+    "ad3e7c662fac2"
+   ],
+   [
+    "urn:westphall:occurrence:ad7b6c1830d85",
+    "ad7b6c1830d85"
+   ],
+   [
+    "urn:westphall:occurrence:ad97de4b81297",
+    "ad97de4b81297"
+   ],
+   [
+    "urn:westphall:occurrence:adb43e1304a97",
+    "adb43e1304a97"
+   ],
+   [
+    "urn:westphall:occurrence:addde3153c9ca",
+    "addde3153c9ca"
+   ],
+   [
+    "urn:westphall:occurrence:ade9b926b0532",
+    "ade9b926b0532"
+   ],
+   [
+    "urn:westphall:occurrence:ae026850ca538",
+    "ae026850ca538"
+   ],
+   [
+    "urn:westphall:occurrence:ae24547a4d478",
+    "ae24547a4d478"
+   ],
+   [
+    "urn:westphall:occurrence:ae30f4377249e",
+    "ae30f4377249e"
+   ],
+   [
+    "urn:westphall:occurrence:ae36732a437e4",
+    "ae36732a437e4"
+   ],
+   [
+    "urn:westphall:occurrence:ae3cf8eb9eb6a",
+    "ae3cf8eb9eb6a"
+   ],
+   [
+    "urn:westphall:occurrence:aeb2aa968f537",
+    "aeb2aa968f537"
+   ],
+   [
+    "urn:westphall:occurrence:aec0913be3536",
+    "aec0913be3536"
+   ],
+   [
+    "urn:westphall:occurrence:aedb0a62a99ac",
+    "aedb0a62a99ac"
+   ],
+   [
+    "urn:westphall:occurrence:af09bd39c3054",
+    "af09bd39c3054"
+   ],
+   [
+    "urn:westphall:occurrence:af101443a74d2",
+    "af101443a74d2"
+   ],
+   [
+    "urn:westphall:occurrence:af3b828ab834d",
+    "af3b828ab834d"
+   ],
+   [
+    "urn:westphall:occurrence:af3c46a9440d6",
+    "af3c46a9440d6"
+   ],
+   [
+    "urn:westphall:occurrence:afa8a88d062bb",
+    "afa8a88d062bb"
+   ],
+   [
+    "urn:westphall:occurrence:afb5b5d080a63",
+    "afb5b5d080a63"
+   ],
+   [
+    "urn:westphall:occurrence:afeeb7da71d99",
+    "afeeb7da71d99"
+   ],
+   [
+    "urn:westphall:occurrence:affe5264248ec",
+    "affe5264248ec"
    ]
   ],
   "excluded lineage": [
@@ -2434,17 +3424,34 @@
  },
  "pairs": {
   "old pairs": 37115,
-  "new pairs": 43275,
+  "new pairs": 43394,
   "lost": {
    "no figment": 28,
    "a source names both works but no figment: now a Question": 29,
+   "unexplained": 3,
    "the same work at both ends": 3,
    "remake with no direction or year order": 2,
+   "not recorded": 4,
+   "read as not recorded": 1,
    "a source names both works but no figment: now a Question | no figment": 1
   },
   "gained": {
+   "share a figment the old table did not pair": 127,
    "share a universe only": 6223
   },
-  "unexplained lost": []
+  "unexplained lost": [
+   [
+    "urn:westphall:work:w2843",
+    "urn:westphall:work:w5223"
+   ],
+   [
+    "urn:westphall:work:w3564",
+    "urn:westphall:work:w5223"
+   ],
+   [
+    "urn:westphall:work:w3066",
+    "urn:westphall:work:w5223"
+   ]
+  ]
  }
 }
