@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-f52229c:",
+  "wp": "urn:westphall:westphall-1ed0b41:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -25,11 +25,16 @@
    "@id": "wp:agent/maintainer",
    "@type": [
     "prov:Agent",
-    "schema:Organization"
+    "schema:Person"
    ],
-   "schema:name": "The Assembly",
-   "schema:roleName": "assembler",
-   "note": "assembled the dataset: directed the work and chose what to accept"
+   "schema:name": "Jordan Armstrong",
+   "schema:roleName": "compiler",
+   "note": "compiled the dataset from the sources it credits: directed the work and chose what to accept",
+   "schema:affiliation": {
+    "@type": "schema:Organization",
+    "schema:name": "The Administration of Wonder",
+    "schema:url": "https://addwonder.com"
+   }
   },
   {
    "@id": "wp:agent/scripts",
@@ -1268,8 +1273,8 @@
     }
    ],
    "dct:description": "converted the source release to model 4 (tools/convert4.py)",
-   "commit": "f52229c",
-   "code_sha256": "90d0c123c22c7c43af1d97e78c36f3c22a19f152923c132324356d8b5c3e25a0",
+   "commit": "1ed0b41",
+   "code_sha256": "1428aec950af26cd472b959c920d02ed1405c507eb55db2a53337eb21372b0c1",
    "source_release": "westphall-5d27e8d",
    "source_namespace": "urn:westphall:westphall-5d27e8d:"
   },
@@ -1280,9 +1285,9 @@
     "@id": "wp:agent/claude-opus-5-5"
    },
    "dct:description": "read the claim text of each figment the extraction left without a kind and gave it a label, or left it unsettled with a question (model/readings4/figments.csv)",
-   "rows": 491,
-   "results_sha256": "8248cb23b9d67f8581542e5d7712d926c98fd8c2241e36247090377660101c93",
-   "commit": "f52229c"
+   "rows": 557,
+   "results_sha256": "98ccfe79d791f2e2ed33a3e519d8966de5a8844feb93ee96686c3863fab0bc77",
+   "commit": "1ed0b41"
   },
   {
    "@id": "wp:act/figment-homes",
@@ -1291,10 +1296,65 @@
     "@id": "wp:agent/claude-opus-5-5"
    },
    "dct:description": "read figments with no home work and gave a home where a quote names it, or replaced a wrong one (model/readings4/homes.csv); read figments written twice as one (model/readings4/merges.csv); moved appearances from a speaker to the figment the quote names (model/readings4/repoint.csv)",
-   "rows": 240,
-   "results_sha256": "582f9dcab426303734a95b60421a8d14475bf25fb2fd518f6abccd0513763d30",
-   "merges_sha256": "e5d9735efc2045f4a6119f0c05213124ad3da65d454f2687cbefebbb1221e001",
-   "commit": "f52229c"
+   "rows": 599,
+   "results_sha256": "ab759a8ea752d25b16148a15f6ae6821871db7055bd19149526c1474447cc954",
+   "merges_sha256": "5a8932a34be75cbebfe769159a37a8fe848812bd285c2e48d2c2d22a8397e2d3",
+   "commit": "1ed0b41"
+  },
+  {
+   "@id": "wp:act/episode-readings",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/claude-opus-5-5"
+   },
+   "dct:description": "read the episodes the extraction named by a placeholder: those naming no one episode leave their occurrences in the work; those the source names by place became that episode, with title, season, number and air date from TVmaze (CC BY-SA 4.0) (model/readings4/episodes.csv)",
+   "rows": 77,
+   "results_sha256": "0889b3027234c4e75e859a905ac45cd2947c8a94e2fba986916619ce9e02947c",
+   "commit": "1ed0b41"
+  },
+  {
+   "@id": "wp:act/lineage-readings",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/claude-opus-5-5"
+   },
+   "dct:description": "read each pair of works whose lineage rests only on Wikidata's follows or followed by: one carries on the other, or only the order of release or broadcast, which raises a question (model/readings4/wikidata-lineage.csv)",
+   "rows": 87,
+   "results_sha256": "122362abf0c8f0570c4ceb785d91824d80fb5e2b8c48aa42f8f4e009a416d19d",
+   "commit": "1ed0b41"
+  },
+  {
+   "@id": "wp:act/splits",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/claude-opus-5-5"
+   },
+   "dct:description": "split a group figment whose quote names its characters into those characters (model/readings4/splits.csv)",
+   "rows": 30,
+   "results_sha256": "908d7f3a05f15092d7f65889977c7410765d90a7061194a7b2b99cccdaae5b34",
+   "commit": "1ed0b41"
+  },
+  {
+   "@id": "wp:act/members",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/claude-opus-5-5"
+   },
+   "dct:description": "read which figments belong to a group figment (MEMBER_OF) (model/readings4/members.csv)",
+   "rows": 28,
+   "results_sha256": "8c25491c94649df14e8f67a77243edcb5c2bf770a5f5ce73cfb44a43dbda18c6",
+   "commit": "1ed0b41"
+  },
+  {
+   "@id": "wp:act/figment-urns",
+   "@type": "prov:Activity",
+   "prov:wasAssociatedWith": {
+    "@id": "wp:agent/scripts"
+   },
+   "dct:description": "entity resolution: a figment's Wikidata id where Wikidata ties an item of the same name and a fitting class to one of the figment's own works; only the id is taken (tools/figment_urns4.py)",
+   "rows": 554,
+   "results_sha256": "7351cdb934755bb2cbfafc94ede737c420f274e378cc60c3297ba5570d3ce068",
+   "commit": "1ed0b41"
   },
   {
    "@id": "wp:act/package4",
@@ -1306,7 +1366,7 @@
     "@id": "wp:act/convert4"
    },
    "dct:description": "this package (tools/package4.py)",
-   "commit": "f52229c"
+   "commit": "1ed0b41"
   },
   {
    "@id": "wp:file/edges/asserts.csv",
@@ -1337,7 +1397,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "7961431d80e49601008d807276c86575499015cc4735314ac0707d271c823e37"
+   "sha256": "5e24d1c059576e685ee556b187a8213233edeb3f86d183f3ca99571592fb7eaa"
   },
   {
    "@id": "wp:file/edges/contains.csv",
@@ -1368,7 +1428,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "4665579650a521fae9b7fe67dcc4d62f0c08a7e94c8d280a2f8c89c56b669f8a"
+   "sha256": "9e306389f42d4d9eb3d495219361a4860ecfa1d461b6e1e44e11b2a6ef9047eb"
   },
   {
    "@id": "wp:file/edges/from.csv",
@@ -1399,7 +1459,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "8d96f168437d35737f3bf703524fb62968de60981950072eefbe473267e6e491"
+   "sha256": "88be4f29f15690a4bc669da6c94986a729676ca13588cb26a972bb1496f84ab5"
   },
   {
    "@id": "wp:file/edges/has_part.csv",
@@ -1430,7 +1490,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "dad71e48df123e0f4aa4bc8b6a8c6c4202227fc0d2a2b0625244bd1ce63da10f"
+   "sha256": "74ae0b1a9e9149eacdb1a2a49b5821bc0a7bfcb8e6020b277d2c21072ad0646a"
   },
   {
    "@id": "wp:file/edges/made_by.csv",
@@ -1461,7 +1521,38 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "5a2aa56d2b81dc3e773238773acc0a31296a008164fadc80b988707c3e2439b7"
+   "sha256": "7d7d7982e7cb362f373e901a3a6da749b4463e0aa52dd43c61d027643676bccc"
+  },
+  {
+   "@id": "wp:file/edges/member_of.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "c86ac89f0129fec80c86c51201588fee4da097bb7d3d9d14b9b892fffaf2b07c"
   },
   {
    "@id": "wp:file/edges/originates.csv",
@@ -1492,7 +1583,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "762cc3a582fa32687751a26e7914603d12c43d68f6fc09a5d798f39a014cc10c"
+   "sha256": "e23ca62314a7647f955467517cb1e0950dd5439d3a7084459afbcf535e8c31bb"
   },
   {
    "@id": "wp:file/edges/presents.csv",
@@ -1523,7 +1614,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "b1c445ae88879491054a0dcb8b82587a3e0283d973ecf1de1298eb7e78d028e0"
+   "sha256": "101f8f7e44e964abeb2bc54807ef848509beebd0b1df438192e575917b089e71"
   },
   {
    "@id": "wp:file/edges/raised_on.csv",
@@ -1554,7 +1645,38 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "380806e656c420fb6bf9cb3fd1b6779d37541888890510bbe63baf7b3848eb47"
+   "sha256": "7426b6725d18afddb24745407ce3121da8e28df976b99032fbe746ba23508c0a"
+  },
+  {
+   "@id": "wp:file/edges/raises.csv",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "e8052592b7d55f4a0822319ad617e0b1f91a8e095ed1b25327fac7581233fef4"
   },
   {
    "@id": "wp:file/edges/recorded_in.csv",
@@ -1585,7 +1707,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "f648e708c887edd56a7d6c0820a9a729ad58908013af2352082f6f2231a1b92a"
+   "sha256": "65307795be409d8624a8f7694510461a219de353f68c374120922558d4cbcd49"
   },
   {
    "@id": "wp:file/nodes/claim.csv",
@@ -1616,7 +1738,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "bf80c4fc84ef5abf09c3d996337fe33b2221aa62d9315ed4448ccff88aca1325"
+   "sha256": "bec11f25adcfdb22228ceaf6e973e52c346ca2f12e010817d80620b3cf45b438"
   },
   {
    "@id": "wp:file/nodes/episode.csv",
@@ -1647,7 +1769,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "77cc4e6154c870e78b2d6bad4589331bf7a39c23b279ef5e52796e71f457a356"
+   "sha256": "4d2786abf8f96249156f9ec6259d94f9273dbd009e34b9bf2efe2f86a4c74a69"
   },
   {
    "@id": "wp:file/nodes/figment.csv",
@@ -1678,7 +1800,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "85b11df4b4c81fd9747f7a19cd6f169129f575c50fed1e665be4abcf1d163114"
+   "sha256": "30e44359a80b2a9940454a3b5a4429196605baeba5e8af44ba6b68c5e1a99bb3"
   },
   {
    "@id": "wp:file/nodes/occurrence.csv",
@@ -1709,7 +1831,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "76c60cac0aab354d2ad5b33b0a99ded35ef08c26e30f744b3928847c138352de"
+   "sha256": "ccee2557f2117cf12ecc2c7ddc1d2cdcc7b362662e3fb8c6e44a288267681af9"
   },
   {
    "@id": "wp:file/nodes/question.csv",
@@ -1740,7 +1862,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "657043eb0acaf4818ed87134ca711680907d21be208f807febbd4b4b7ab491e2"
+   "sha256": "9114cfb73dd7dacbc778b98695abd121fd3dcb08c0e6cb6b6f0ebda8388b9006"
   },
   {
    "@id": "wp:file/nodes/release.csv",
@@ -1771,7 +1893,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "28f31f1e153ba2cfa22c64f193420d44cb6382ed70b6aa30a35e620a1d14ecc3"
+   "sha256": "385cba7c9340afa387a94f92e313477927402363b6dabe84c1bf2190c7bdaca0"
   },
   {
    "@id": "wp:file/nodes/source.csv",
@@ -1802,7 +1924,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "0657a309919961a2b20e0cc18738ad2933c531965421f9edf9f3fa91d6582d02"
+   "sha256": "7a206f00a01366fc4f9c033ddb327aae2619195e5f20931fa832764877fa64dd"
   },
   {
    "@id": "wp:file/nodes/step.csv",
@@ -1833,7 +1955,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "2d4cb15ad1adb642896f7305d949c37b0c9331c9409acbb6f1ff02562d750e9e"
+   "sha256": "6c79a605e17da9e3c9201735ca687ed39bfa4270de8a1c254410a6c7d4ac31c5"
   },
   {
    "@id": "wp:file/nodes/work.csv",
@@ -1864,7 +1986,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "55c4eddc53fca3b4a10f9241989349789deff567eeaf7b831a7a1bc7baad95d8"
+   "sha256": "8c77faa7ee2932e7ef56e0c836b511365f6ccee17e16f59b6d25b9c43af9b1b8"
   },
   {
    "@id": "wp:file/model.arrows.json",
@@ -1895,7 +2017,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "ad03c880190cee3f7c7e37fb948263d71b02f6ae367c70393a8efadcfff7210b"
+   "sha256": "18772bc174d30d85f4f895ea4d39abdabc285d0be7b7b63ea98d87b45cb92be4"
   },
   {
    "@id": "wp:file/README.md",
@@ -1926,7 +2048,38 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "321f0b1f4d4cda5f968a192eb694bff11ee01715a3eee056d1c35cd64163b65e"
+   "sha256": "038b46543309bcc0f1b1915614684daf34a68078729720e4eb5dfd96a5d95b8f"
+  },
+  {
+   "@id": "wp:file/METHOD.md",
+   "@type": "prov:Entity",
+   "prov:wasGeneratedBy": {
+    "@id": "wp:act/package4"
+   },
+   "prov:wasDerivedFrom": [
+    {
+     "@id": "wp:source/fandom-westphall"
+    },
+    {
+     "@id": "wp:source/gc-key-2016"
+    },
+    {
+     "@id": "wp:source/gc-list-2015"
+    },
+    {
+     "@id": "wp:source/gc-list-2016"
+    },
+    {
+     "@id": "wp:source/imdb"
+    },
+    {
+     "@id": "wp:source/tvmaze"
+    },
+    {
+     "@id": "wp:source/wikidata"
+    }
+   ],
+   "sha256": "7a3848c400173189819ff56d0906a77ac709a719c7ba3ac2995518d3d54ef3d7"
   },
   {
    "@id": "wp:file/NOTICE",
@@ -1957,7 +2110,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "5e5daad85af90bc76d722d1b5e2982c1fd36d8fefd8b198fca9e4ca21fa3193c"
+   "sha256": "d4b1a299d7b309532d398e3246914888852823bbb775295341e085a99d1e39ed"
   },
   {
    "@id": "wp:file/report.json",
@@ -1988,7 +2141,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "ec4e9051804fdef48989f375c44fce0bee18ec9085d6a4c7daea6282a52e8578"
+   "sha256": "e87771303a1a715205110e8f46d6c198775cc1337ae40ba6c949329d93c83bb5"
   }
  ]
 }

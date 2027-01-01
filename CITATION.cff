@@ -2,12 +2,15 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below, and keep the attribution in README.md (CC BY-SA 4.0)."
 type: dataset
 title: "Tommy Westphall universe crossover graph"
-version: "westphall-f52229c"
-date-released: "2026-12-31"
+version: "westphall-1ed0b41"
+date-released: "2027-01-01"
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/jordyarms/tommy-westphall-universe"
 authors:
-  - name: "The Assembly"
+  - family-names: "Armstrong"
+    given-names: "Jordan"
+    affiliation: "The Administration of Wonder"
+    website: "https://addwonder.com"
 references:
   - type: website
     title: "Tommy Westphall Universe wiki"

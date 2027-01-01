@@ -1,4 +1,4 @@
-urn:ID,:LABEL,title,season:int,number:int,aired,source,urns:string[]
+urn:ID,:LABEL,title:string,season:int,number:int,aired,source:string,urns:string[]
 urn:westphall:episode:e000ddf8c8842,Episode,The Adventures of Grover and Khokha,,,,,
 urn:westphall:episode:e001f73a31899,Episode,They Say it's Your Birthday,,,,,
 urn:westphall:episode:e004d91639be9,Episode,Stole P's HD Cart,1,13,2006-01-19,wikidata,urn:wikidata:Q49845120;urn:imdb:tt0654816
@@ -13,7 +13,7 @@ urn:westphall:episode:e01225e5a7b81,Episode,We'll Always Have Paris,1,24,1988-05
 urn:westphall:episode:e0129786966ca,Episode,"The War Without, the War Within",1,14,2018-02-04,tvmaze,urn:imdb:tt6902342;urn:tvmaze:episode:1352520
 urn:westphall:episode:e013212870e8c,Episode,And the Whiner Is...,2,8,1989-11-13,wikidata,urn:wikidata:Q114528614;urn:imdb:tt0653724
 urn:westphall:episode:e01a2a6459e3a,Episode,The Mentalists,7,7,2011-11-04,wikidata,urn:wikidata:Q28149430;urn:imdb:tt1995122
-urn:westphall:episode:e01e015d606e5,Episode,finale,,,,,
+urn:westphall:episode:e01e015d606e5,Episode,"I, Done (2)",6,24,1996-05-20,tvmaze,urn:tvmaze:episode:55266;urn:imdb:tt0582990
 urn:westphall:episode:e0239259c4214,Episode,Haunted,1,5,2003-12-04,wikidata,urn:wikidata:Q142959034;urn:imdb:tt0733923
 urn:westphall:episode:e0254cf67d1c1,Episode,Day 7: 11:00 A.M. - 12:00 P.M.,7,4,2009-01-12,tvmaze,urn:wikidata:Q52263211;urn:imdb:tt1091253;urn:tvmaze:episode:12038
 urn:westphall:episode:e0265147b0636,Episode,Go,2,10,2026-01-30,tvmaze,urn:imdb:tt37363437;urn:tvmaze:episode:3535328
@@ -28,14 +28,12 @@ urn:westphall:episode:e039b11bd501e,Episode,Bully and the Beast,1,1,2007-06-06,w
 urn:westphall:episode:e03a189a01788,Episode,Tallahassee,,,2019-04-03,wikidata,urn:wikidata:Q142931780;urn:imdb:tt9041356
 urn:westphall:episode:e03dc5e7a4e83,Episode,Death Be Not Weird,1,18,1987-02-28,tvmaze,urn:imdb:tt1499149;urn:tvmaze:episode:769507
 urn:westphall:episode:e042911e4f2cf,Episode,Bad Eggs,2,12,1998-01-12,wikidata,urn:wikidata:Q745429;urn:imdb:tt0533391
-urn:westphall:episode:e042cd3274f46,Episode,two episodes,,,,,
 urn:westphall:episode:e0438eabba4a6,Episode,Chapter Nine: The Piggyback,4,9,2022-07-01,wikidata,urn:wikidata:Q116243559;urn:imdb:tt12810166
 urn:westphall:episode:e04565e0d4977,Episode,Delighting in Sounds,,,,imdb,urn:imdb:tt2072770
 urn:westphall:episode:e046e0f6410af,Episode,Making the Grade,5,14,2001-02-02,wikidata,urn:wikidata:Q142931433;urn:imdb:tt0693079
 urn:westphall:episode:e047be1b9a808,Episode,The Trial of the Canary Kid,3,1,1959-09-15,tvmaze,urn:imdb:tt0712924;urn:tvmaze:episode:285895
 urn:westphall:episode:e04acb0ec8c52,Episode,The Love Doctor' / 'The Pleasure Palace' / 'Possessed,4,5,1980-11-22,wikidata,urn:wikidata:Q142982909;urn:imdb:tt0577825
 urn:westphall:episode:e04af457a5ff2,Episode,Off Duty Cop,2,17,1972-04-12,tvmaze,urn:imdb:tt0703281;urn:tvmaze:episode:1705078
-urn:westphall:episode:e04cd9eb4f88b,Episode,Season 4,,,,,
 urn:westphall:episode:e04d159be5be5,Episode,Oracle,7,1,2020-02-09,tvmaze,urn:imdb:tt9878010;urn:tvmaze:episode:1797358
 urn:westphall:episode:e04da61a0a4d9,Episode,Chapter Two,,,,,
 urn:westphall:episode:e04e1b84edeed,Episode,"My Friend, The Executrix / Programmed For Love / Baby Talk",6,12,1982-12-11,tvmaze,urn:tvmaze:episode:133871
@@ -54,7 +52,6 @@ urn:westphall:episode:e05da70a5e056,Episode,The Iron Trail,2,9,1957-01-01,wikida
 urn:westphall:episode:e05e50abf9ca2,Episode,Fear of Flying,6,11,1994-12-18,wikidata,urn:wikidata:Q3211591;urn:imdb:tt0701097
 urn:westphall:episode:e060b4d8c3161,Episode,The Great Repression,2,5,2010-01-01,wikidata,urn:wikidata:Q108908467;urn:imdb:tt1568175
 urn:westphall:episode:e060e6d18b36c,Episode,iStart a Fan War,4,6,2010-11-19,wikidata,urn:wikidata:Q10299486;urn:imdb:tt1753341
-urn:westphall:episode:e0615db002148,Episode,The Days Dwindle Down,3,21,1987-04-19,wikidata,urn:wikidata:Q114523365;urn:imdb:tt0653638
 urn:westphall:episode:e063933f5258e,Episode,Family 8108,5,11,2007-12-09,wikidata,urn:wikidata:Q16082154;urn:imdb:tt1135176
 urn:westphall:episode:e06684222d7d9,Episode,In Her Dreams,3,15,1997-02-03,wikidata,urn:wikidata:Q114476138;urn:imdb:tt0551762
 urn:westphall:episode:e0673b2c3018a,Episode,Yet Another Side of Me,2,26,2008-08-03,wikidata,urn:wikidata:Q48406619;urn:imdb:tt1260981
@@ -96,7 +93,6 @@ urn:westphall:episode:e09e63895c17d,Episode,SRP,1,6,1991-08-23,tvmaze,urn:imdb:t
 urn:westphall:episode:e0a2577273d81,Episode,H.O.U.S.E. Rules,1,11,2006-09-26,wikidata,urn:wikidata:Q52668869;urn:imdb:tt0853526
 urn:westphall:episode:e0a483a1b5eaf,Episode,Somewhere Under the Rainbow,2,7,1985-11-19,wikidata,urn:wikidata:Q114530532;urn:imdb:tt0651083
 urn:westphall:episode:e0a66db576a04,Episode,I'll Kick Your Ass,1,16,2001-02-25,tvmaze,urn:imdb:tt0661079;urn:tvmaze:episode:698740
-urn:westphall:episode:e0a819f8ff58a,Episode,2005,,,,,
 urn:westphall:episode:e0a9c03f9110d,Episode,Viva Las Ratings,9,15,1997-02-26,wikidata,urn:wikidata:Q114503966;urn:imdb:tt0543650
 urn:westphall:episode:e0ab6765f10db,Episode,No Campus for Old Rules,1,19,2008-05-19,wikidata,urn:wikidata:Q114481022;urn:imdb:tt1228816
 urn:westphall:episode:e0ab9f1c1b057,Episode,And the Apple of Discord,1,5,2014-12-28,wikidata,urn:wikidata:Q114522820;urn:imdb:tt3846542
@@ -141,11 +137,9 @@ urn:westphall:episode:e0f3fe1180734,Episode,Ep. #1153,5,137,2004-01-15,tvmaze,ur
 urn:westphall:episode:e0f86aaeb82a0,Episode,Bolt From the Blue,4,11,1960-11-27,wikidata,urn:wikidata:Q114487070;urn:imdb:tt0644430
 urn:westphall:episode:e0f95c197ad32,Episode,Rats on a Train,1,5,,wikidata,urn:wikidata:Q31094249;urn:imdb:tt2247591
 urn:westphall:episode:e0f99e875bcba,Episode,#MadAboutShoe,1,20,2013-11-30,wikidata,urn:wikidata:Q112127434;urn:imdb:tt3089744
-urn:westphall:episode:e0fc310c5be7c,Episode,a separate episode of ER,,,,,
 urn:westphall:episode:e101afc7d0ba0,Episode,Not Without Honor,,,,,
 urn:westphall:episode:e1029e7d3b652,Episode,"Drive, They Said",1,20,1999-05-03,wikidata,urn:wikidata:Q114465416;urn:imdb:tt0520583
 urn:westphall:episode:e108df606fbe2,Episode,Hausbesuche,1,12,1983-01-07,tvmaze,urn:imdb:tt0622074;urn:tvmaze:episode:466383
-urn:westphall:episode:e1096996f179f,Episode,Danny John-Jules (as Lenny Bicknall),,,,,
 urn:westphall:episode:e10df730c1c7d,Episode,Seed,3,1,2012-10-14,wikidata,urn:wikidata:Q767635;urn:imdb:tt2107527
 urn:westphall:episode:e110cb381cbc1,Episode,The One Where Rachel Smokes,5,18,1999-04-08,wikidata,urn:wikidata:Q7755066;urn:imdb:tt0583475
 urn:westphall:episode:e1175ed15f73b-5,Episode,Planet of Evil,13,5,1975-09-27,wikidata,urn:wikidata:Q22342189;urn:wikidata:Q22342190;urn:wikidata:Q22342191;urn:wikidata:Q22342192
@@ -179,7 +173,7 @@ urn:westphall:episode:e134c48bc91cb,Episode,Cheap Burgundy,4,17,2012-03-08,wikid
 urn:westphall:episode:e136611a91c8b,Episode,Civil Wars,2,17,1992-01-19,wikidata,urn:wikidata:Q114466324;urn:imdb:tt0669670
 urn:westphall:episode:e13c7ea03ac9d,Episode,Legends Are Forever,1,5,1982-10-20,tvmaze,urn:imdb:tt0717327;urn:tvmaze:episode:576763
 urn:westphall:episode:e14467c763f50,Episode,Mission 31: Space Sheriff Gavan Arrives!,,,,,
-urn:westphall:episode:e1468a5a9b7d8,Episode,"Not So Fast, Gopher/Haven't We Met Before/Foreign Exchange",,,,,
+urn:westphall:episode:e1468a5a9b7d8,Episode,"Not So Fast, Gopher / Haven't We Met Before / Foreign Exchange",,,,reading,
 urn:westphall:episode:e14964908c094,Episode,Comic Perversion,15,15,2014-02-26,wikidata,urn:wikidata:Q18029695;urn:imdb:tt3494020
 urn:westphall:episode:e14adc4dc0789,Episode,Rosie's Contract,2,2,1962-09-27,wikidata,urn:wikidata:Q114462782;urn:imdb:tt0598520
 urn:westphall:episode:e14eba306cb89,Episode,Joel Larsen's Day Off,1,11,2002-12-05,tvmaze,urn:imdb:tt0562549;urn:tvmaze:episode:301445
@@ -222,7 +216,6 @@ urn:westphall:episode:e1abf30a0cac4,Episode,Community Property,4,22,1996-06-29,w
 urn:westphall:episode:e1ae1712180d0,Episode,Gambling Again,2,12,2012-01-31,wikidata,urn:wikidata:Q107359070;urn:imdb:tt2108896
 urn:westphall:episode:e1b2c7e9c3394,Episode,Self-Defense,,,,,
 urn:westphall:episode:e1b70b012eab7,Episode,pilot film,,,,,
-urn:westphall:episode:e1b9aa285d7b8,Episode,10 episode,,,,,
 urn:westphall:episode:e1bef0beed6e8,Episode,The Forbidden Phrase,1,2,2022-03-31,wikidata,urn:wikidata:Q124629105;urn:imdb:tt15130486
 urn:westphall:episode:e1c3000ec475b,Episode,Requiem for a Son,1,1,1973-01-28,wikidata,urn:wikidata:Q114542116;urn:imdb:tt0518910
 urn:westphall:episode:e1c31f67da650,Episode,Episode 18,,,,,
@@ -248,7 +241,6 @@ urn:westphall:episode:e1f9cbe6f4c9b,Episode,Year of the Monkey,2,1,2016-04-18,wi
 urn:westphall:episode:e1fd081871585,Episode,Aliens of London,27,4,2005-04-16,wikidata,urn:wikidata:Q2477751;urn:imdb:tt0562985
 urn:westphall:episode:e1fe546e8cffe,Episode,Jeff,2,12,2019-05-19,wikidata,urn:wikidata:Q110014007;urn:imdb:tt10261242
 urn:westphall:episode:e202618a4b187,Episode,Fear No Evil,14,3,2024-03-01,tvmaze,urn:imdb:tt31149641;urn:tvmaze:episode:2761662
-urn:westphall:episode:e202cc9b30a82,Episode,MIA/NYC Nonstop,,,,,
 urn:westphall:episode:e205a74da1029,Episode,The French Connection,4,10,,wikidata,urn:wikidata:Q51154504;urn:imdb:tt0928303
 urn:westphall:episode:e206eef3196a4,Episode,Manhattan,2,14,2013-02-17,wikidata,urn:wikidata:Q6749221;urn:imdb:tt2630486
 urn:westphall:episode:e20864070eb3b,Episode,Crisis on Infinite Earths: Part Four,8,8,2020-01-14,wikidata,urn:wikidata:Q90351655;urn:imdb:tt9641260
@@ -280,7 +272,6 @@ urn:westphall:episode:e23f29eeac399,Episode,Parce que tout doit avoir une fin (p
 urn:westphall:episode:e241556115079,Episode,Mickey's 60th Birthday,,,,,
 urn:westphall:episode:e245178131a1e,Episode,Nocturne,2,2,2014-04-06,tvmaze,urn:imdb:tt2999204;urn:tvmaze:episode:109895
 urn:westphall:episode:e24c2840529ff,Episode,Real Estate for Beginners,8,10,2019-12-18,wikidata,urn:wikidata:Q114549376;urn:imdb:tt10927684
-urn:westphall:episode:e24d2d3d787ff,Episode,Season 4,,,,,
 urn:westphall:episode:e251671e12055,Episode,Method to His Madness,2,11,2006-01-02,wikidata,urn:wikidata:Q114483442;urn:imdb:tt0645627
 urn:westphall:episode:e25290281c3bc,Episode,True North,9,9,1998-12-09,wikidata,urn:wikidata:Q7847487;urn:imdb:tt0629477
 urn:westphall:episode:e254005a920ae,Episode,Rock Clones,,,,imdb,urn:imdb:tt5375850
@@ -292,11 +283,9 @@ urn:westphall:episode:e25b225c7962f,Episode,Shindig,1,4,2002-11-01,wikidata,urn:
 urn:westphall:episode:e25ecd14eb3fe,Episode,Unwilling Witness,12,11,1995-12-14,wikidata,urn:wikidata:Q114517982;urn:imdb:tt0653691
 urn:westphall:episode:e2605e869fd8e,Episode,Crazy Little Thing Called Love,6,4,2007-02-11,wikidata,urn:wikidata:Q114499725;urn:imdb:tt0900484
 urn:westphall:episode:e26315e221054,Episode,Points of Departure,2,1,1994-11-02,wikidata,urn:wikidata:Q7208398;urn:imdb:tt0517680
-urn:westphall:episode:e2651a0071a46,Episode,4th season opening,,,,,
 urn:westphall:episode:e266182dd6b19,Episode,Episode 10,2,10,2016-11-06,tvmaze,urn:imdb:tt5713302;urn:tvmaze:episode:963521
 urn:westphall:episode:e26a89e31b0c7,Episode,Dead Elvis,1,6,1997-06-14,tvmaze,urn:imdb:tt0630381;urn:tvmaze:episode:2450283
 urn:westphall:episode:e26af1cfffc8e,Episode,Serenity,1,1,2002-12-20,wikidata,urn:wikidata:Q7453220;urn:imdb:tt0579535
-urn:westphall:episode:e26baf52d821c,Episode,four episodes,,,,,
 urn:westphall:episode:e26dc052e2a0d,Episode,Novel Connection,7,9,1986-11-19,wikidata,urn:wikidata:Q18145695;urn:imdb:tt0639701
 urn:westphall:episode:e271b661f8128,Episode,The End of the World as We Know It,9,23,1999-04-28,wikidata,urn:wikidata:Q1959581;urn:imdb:tt0522945
 urn:westphall:episode:e274937a978ae,Episode,Despite Yourself,1,10,2018-01-07,tvmaze,urn:imdb:tt6011050;urn:tvmaze:episode:1352515
@@ -314,7 +303,6 @@ urn:westphall:episode:e28adf4f7d7d1,Episode,True Colors,1,6,,wikidata,urn:wikida
 urn:westphall:episode:e28d958c9003b,Episode,Big Hand for the Little Lady,5,15,,wikidata,urn:wikidata:Q142832239;urn:imdb:tt0540213
 urn:westphall:episode:e291c942c17fd,Episode,Basil Hears a Noise,,,,,
 urn:westphall:episode:e29277e78bf0f,Episode,Hurricane Saturday,,,,,
-urn:westphall:episode:e292efb8415ef,Episode,Axe Murderer,,,,,
 urn:westphall:episode:e293a46c083f9,Episode,Scary Spirits & Spooky Stories,4,15,2015-10-04,wikidata,urn:wikidata:Q114466710;urn:imdb:tt4675704
 urn:westphall:episode:e294d212e2a97,Episode,Big Time Beach Party,2,11,2011-01-01,wikidata,urn:wikidata:Q4906567;urn:imdb:tt1784818
 urn:westphall:episode:e295179759ff1,Episode,Neighbors,1,20,,wikidata,urn:wikidata:Q51159343;urn:imdb:tt0574196
@@ -324,7 +312,6 @@ urn:westphall:episode:e29ac31dd8071,Episode,Rescue Mission,,,,,
 urn:westphall:episode:e29af5b1a8029,Episode,Pursuit,1,16,1983-03-06,tvmaze,urn:imdb:tt0742364;urn:tvmaze:episode:136211
 urn:westphall:episode:e29afda75b993,Episode,A Star Is Born,7,2,1997-09-26,wikidata,urn:wikidata:Q114552471;urn:imdb:tt0709937
 urn:westphall:episode:e29cb59420670,Episode,Honor Council,2,14,2004-11-28,wikidata,urn:wikidata:Q114503709;urn:imdb:tt0566027
-urn:westphall:episode:e29eaad6dd044,Episode,the film of the same name,,,,,
 urn:westphall:episode:e29f15c0f28a7,Episode,Admiral Peralta,7,10,2020-04-02,wikidata,urn:wikidata:Q107418907;urn:imdb:tt10322298
 urn:westphall:episode:e29f448fda793,Episode,Black Pearl,1,4,1982-10-13,tvmaze,urn:imdb:tt0717318;urn:tvmaze:episode:576762
 urn:westphall:episode:e2a18908f233e,Episode,Deadly Access,1,3,1983-10-26,tvmaze,urn:imdb:tt0747593;urn:tvmaze:episode:830124
@@ -385,12 +372,10 @@ urn:westphall:episode:e30cf0f44b928,Episode,Arthur Meets Mr. Rogers,2,1,1997-09-
 urn:westphall:episode:e31130f84a197,Episode,Salvation,1,21,2006-04-27,wikidata,urn:wikidata:Q1175485;urn:imdb:tt0772002
 urn:westphall:episode:e31199b1e1d5a,Episode,Chapter Twenty-Nine: Primary Colors,2,16,2018-03-21,wikidata,urn:wikidata:Q107480529;urn:imdb:tt7124328
 urn:westphall:episode:e311bdfe0a469,Episode,Vegas,5,19,2009-01-02,wikidata,urn:wikidata:Q29415943;urn:imdb:tt1252208
-urn:westphall:episode:e31b86f8d17a6,Episode,several season two episodes,,,,,
 urn:westphall:episode:e31d8dcae8db1,Episode,Panzini,8,23,1983-05-02,wikidata,urn:wikidata:Q114486142;urn:imdb:tt1296664
 urn:westphall:episode:e31e17ddc134b,Episode,Mother Simpson,7,8,1995-11-19,wikidata,urn:wikidata:Q2578602;urn:imdb:tt0701182
 urn:westphall:episode:e31f8850a63e2,Episode,Kimmy and the Trolley Problem!,3,12,2017-05-19,wikidata,urn:wikidata:Q114481705;urn:imdb:tt6489274
 urn:westphall:episode:e32033890af42,Episode,Aunt Bea's Pickles,8,25,1998-03-25,wikidata,urn:wikidata:Q2724066;urn:imdb:tt0522744
-urn:westphall:episode:e3209b0e25fe8,Episode,first season,,,,,
 urn:westphall:episode:e3214f542d149,Episode,Noon Doomsday,6,10,1968-11-27,tvmaze,urn:imdb:tt0516872;urn:tvmaze:episode:159613
 urn:westphall:episode:e325d248bd7d1,Episode,The Ten Days That Shook Kid Curry,3,7,1972-11-04,wikidata,urn:wikidata:Q114525550;urn:imdb:tt0508573
 urn:westphall:episode:e32855252db59,Episode,So Help Me God,2,9,1989-11-29,wikidata,urn:wikidata:Q142933190;urn:imdb:tt0681166
@@ -424,7 +409,6 @@ urn:westphall:episode:e35f20cfcc566-6,Episode,This Case is Closed,1,6,1974-10-18
 urn:westphall:episode:e35f20cfcc566-7,Episode,This Case is Closed,1,7,1974-10-18,tvmaze,urn:tvmaze:episode:77607;urn:tvmaze:episode:77608
 urn:westphall:episode:e35fa872c0c18,Episode,Kimmy Can't Help You!,3,3,2017-05-19,wikidata,urn:wikidata:Q114534355;urn:imdb:tt6201156
 urn:westphall:episode:e360e4aa2810c,Episode,Let It Go,3,20,2018-05-04,wikidata,urn:wikidata:Q114514233;urn:imdb:tt8277442
-urn:westphall:episode:e361b667a5432,Episode,all episodes,,,,,
 urn:westphall:episode:e363a25c4fab9,Episode,Deadlock in Parma,6,12,1980-01-10,wikidata,urn:wikidata:Q114537612;urn:imdb:tt0687998
 urn:westphall:episode:e363b6405aa0b,Episode,Rest and Revolution,1,6,1988-04-10,tvmaze,urn:imdb:tt0713515;urn:tvmaze:episode:1677434
 urn:westphall:episode:e3677a0b97f8e,Episode,Homesick,,,1983-11-10,wikidata,urn:wikidata:Q5890443;urn:imdb:tt0666555
@@ -432,7 +416,7 @@ urn:westphall:episode:e36b15a50270e,Episode,First Date,2,5,1994-10-12,tvmaze,urn
 urn:westphall:episode:e3728dbc640da,Episode,The Long and Winding Shortcut,3,22,1999-04-30,wikidata,urn:wikidata:Q142931346;urn:imdb:tt0693151
 urn:westphall:episode:e374f124e490c,Episode,Cry Wolf,1,18,1978-02-16,wikidata,urn:wikidata:Q114498785;urn:imdb:tt0534440
 urn:westphall:episode:e3764153ad53d,Episode,Bloodlines,1,20,1997-05-31,tvmaze,urn:imdb:tt0554686;urn:tvmaze:episode:42778
-urn:westphall:episode:e3767da12248a,Episode,(untitled) fifth episode of the first season,,,,,
+urn:westphall:episode:e3767da12248a,Episode,Episode 5,1,5,2010-06-01,tvmaze,urn:tvmaze:episode:59018;urn:imdb:tt1623895
 urn:westphall:episode:e37786d413a27,Episode,Pilot,,,,,
 urn:westphall:episode:e37a22cd872d5,Episode,Emotional Rescue,2,19,2020-03-31,wikidata,urn:wikidata:Q96377244;urn:imdb:tt11986728
 urn:westphall:episode:e37a55d14be17,Episode,iOwe You,2,3,2008-10-11,wikidata,urn:wikidata:Q114524005;urn:imdb:tt1290049
@@ -450,13 +434,11 @@ urn:westphall:episode:e397b07bceb03,Episode,Bali Ha'i,2,6,2016-03-21,wikidata,ur
 urn:westphall:episode:e39a9e326cc15,Episode,Who's in the Box?,4,14,2014-01-07,wikidata,urn:wikidata:Q110930986;urn:imdb:tt2961290
 urn:westphall:episode:e39d2f646a3ad,Episode,If You're Lucky,,,2017-12-15,wikidata,urn:wikidata:Q142978933;urn:imdb:tt7478664
 urn:westphall:episode:e3a03d34db080,Episode,Joanie's Weird Boyfriend,4,21,,wikidata,urn:wikidata:Q52692650;urn:imdb:tt0596250
-urn:westphall:episode:e3a1095b27a61,Episode,an episode of The Lucy Show,,,,,
 urn:westphall:episode:e3a488c0b9c48,Episode,Lost Girl,3,2,2013-10-06,wikidata,urn:wikidata:Q15648478;urn:imdb:tt3126290
 urn:westphall:episode:e3a519cb1af86,Episode,We're So Happy You're So Happy,5,2,2008-10-05,wikidata,urn:wikidata:Q269628;urn:imdb:tt1263197
 urn:westphall:episode:e3a79187ca0a5,Episode,Jimmy Walker,,,,,
 urn:westphall:episode:e3a7cb927e1c5,Episode,Hope,,,,,
 urn:westphall:episode:e3a8f5ab3a4a5,Episode,Sway,2,3,2014-04-13,tvmaze,urn:imdb:tt2999214;urn:tvmaze:episode:109896
-urn:westphall:episode:e3a90d9889913,Episode,first episode,,,,,
 urn:westphall:episode:e3b241710efe5,Episode,The Cherry Blossom Affair,2,10,1965-11-19,wikidata,urn:wikidata:Q114484885;urn:imdb:tt0641071
 urn:westphall:episode:e3b2e91a89088,Episode,Hollyoaks 30th anniversary in October 2025,,,,,
 urn:westphall:episode:e3b326cf93d1e,Episode,You Are So Sue-Able To Me,2,3,2007-04-25,wikidata,urn:wikidata:Q48406576;urn:imdb:tt0998437
@@ -473,14 +455,13 @@ urn:westphall:episode:e3cef32f9f987,Episode,Comings and Goings,,,,imdb,urn:imdb:
 urn:westphall:episode:e3d05379874b1,Episode,X-Cops,7,12,2000-02-20,wikidata,urn:wikidata:Q8041438;urn:imdb:tt0751264
 urn:westphall:episode:e3d7177238f24,Episode,Show 1126,3,61,1970-04-27,tvmaze,urn:tvmaze:episode:421305
 urn:westphall:episode:e3d77f0c30310,Episode,Never Let Me Go,1,5,,wikidata,urn:wikidata:Q52672035;urn:imdb:tt1185999
-urn:westphall:episode:e3dc2e5ec66be,Episode,The Cameo Show,1,8,1997-11-03,tvmaze,urn:tvmaze:episode:2449228
 urn:westphall:episode:e3dc38abe39c9,Episode,Scavenger Hunt Thing!,1,9,2015-09-19,wikidata,urn:wikidata:Q124815150;urn:imdb:tt4357588
 urn:westphall:episode:e3ddf1c34238f,Episode,Not in Vain,,,,imdb,urn:imdb:tt8061066
 urn:westphall:episode:e3e1974d16fb5,Episode,World Wide Web of Lies,1,14,2012-03-09,wikidata,urn:wikidata:Q114494394;urn:imdb:tt2090921
 urn:westphall:episode:e3e368e1f9ef7,Episode,Chuck Versus the Fear of Death,4,8,,wikidata,urn:wikidata:Q21283371;urn:imdb:tt1682455
 urn:westphall:episode:e3e37f7af5639,Episode,"Old, Unhappy, Far Off Things",5,1,2011-04-03,tvmaze,urn:imdb:tt1781368;urn:tvmaze:episode:219318
 urn:westphall:episode:e3e38f0cdb998,Episode,Thanks for the Memory,2,3,1988-09-20,wikidata,urn:wikidata:Q11862874;urn:imdb:tt0684180
-urn:westphall:episode:e3e441ef0baa4,Episode,M*A*S*H finale,,,,,
+urn:westphall:episode:e3e441ef0baa4,Episode,"Goodbye, Farewell and Amen",11,16,1983-02-28,tvmaze,urn:tvmaze:episode:58758;urn:imdb:tt0213826
 urn:westphall:episode:e3ebfc7cdc26e,Episode,The Number of Rats,2,20,2015-04-29,wikidata,urn:wikidata:Q92986067;urn:imdb:tt4597412
 urn:westphall:episode:e3f1c985afae5,Episode,British Bulldog,,,,imdb,urn:imdb:tt1212790
 urn:westphall:episode:e3f3a376e97d3,Episode,Mindwarp,,,,,
@@ -505,7 +486,6 @@ urn:westphall:episode:e40bf0055e17d,Episode,That's So Sonny,2,15,2010-08-29,wiki
 urn:westphall:episode:e40dab6b426bb,Episode,iMove Out,3,7,2009-11-28,wikidata,urn:wikidata:Q114528325;urn:imdb:tt1539488
 urn:westphall:episode:e40dfd5953f1f,Episode,Mr. Wright,1,17,1997-02-07,wikidata,urn:wikidata:Q114489097;urn:imdb:tt0543423
 urn:westphall:episode:e4116c17bd1c0,Episode,Charity Crossover,,,,,
-urn:westphall:episode:e414b40f30709,Episode,series finale,,,,,
 urn:westphall:episode:e4173f9b997fc,Episode,Under Another Roof,,,,imdb,urn:imdb:tt1037539
 urn:westphall:episode:e417a4da80a66,Episode,Come and Knock on Our Door,3,3,2015-07-26,wikidata,urn:wikidata:Q142924998;urn:imdb:tt4257120
 urn:westphall:episode:e419847c78496,Episode,Acceptable Loss,5,17,,wikidata,urn:wikidata:Q51268822;urn:imdb:tt2095095
@@ -527,12 +507,11 @@ urn:westphall:episode:e435277664933,Episode,Sweet Caroline,2,19,2007-03-05,wikid
 urn:westphall:episode:e4355b52d154d,Episode,Race to Death,12,21,1996-04-28,wikidata,urn:wikidata:Q114486756;urn:imdb:tt0653602
 urn:westphall:episode:e43b8fa6ee69a,Episode,Episode 6,1,6,2024-05-30,tvmaze,urn:imdb:tt26654398;urn:tvmaze:episode:2804079
 urn:westphall:episode:e43d9de27da74,Episode,Eric Gets Suspended,2,9,1999-11-30,wikidata,urn:wikidata:Q111983939;urn:imdb:tt0720073
-urn:westphall:episode:e44175cc2e37b,Episode,pilot episode,,,,,
+urn:westphall:episode:e44175cc2e37b,Episode,Pilot (1),1,1,2002-06-21,tvmaze,urn:tvmaze:episode:294310;urn:imdb:tt0287602
 urn:westphall:episode:e443237055c49,Episode,Changing of the Guard,,,1983-02-11,wikidata,urn:wikidata:Q143064398;urn:imdb:tt1254648
 urn:westphall:episode:e4458be384b6a,Episode,Allow Me to Reintroduce Myself,7,12,2018-03-01,wikidata,urn:wikidata:Q60967075;urn:imdb:tt7069566
 urn:westphall:episode:e447457d2af5f,Episode,River of No Return: Part I,3,1,,wikidata,urn:wikidata:Q52421846;urn:imdb:tt0123433
 urn:westphall:episode:e447fc48b49e7,Episode,Fear of Flying,,,,,
-urn:westphall:episode:e4497ebad1c3a,Episode,Apocalypse Maybe,,,,,
 urn:westphall:episode:e45098f0e573d,Episode,Trust,9,6,2018-11-02,wikidata,urn:wikidata:Q114546281;urn:imdb:tt9165430
 urn:westphall:episode:e45210641774a,Episode,Flemming - 03 - Tod eines Wachmanns,1992,13,1992-10-25,tvmaze,urn:tvmaze:episode:380569
 urn:westphall:episode:e45973d90dffe,Episode,All Howl's Eve,1,22,2015-10-04,wikidata,urn:wikidata:Q114461012;urn:imdb:tt4473964
@@ -565,10 +544,8 @@ urn:westphall:episode:e484ba8fbecab,Episode,Deadpan,4,21,1988-05-01,wikidata,urn
 urn:westphall:episode:e484c77576636,Episode,Lucy Takes a Cruise to Havana,,,,,
 urn:westphall:episode:e484de21a566a,Episode,Freedom,8,13,2011-02-01,wikidata,urn:wikidata:Q5500457;urn:imdb:tt1683253
 urn:westphall:episode:e48683621d8a8,Episode,The Plague Ship of Val Verde,1,10,2003-01-20,tvmaze,urn:imdb:tt0505574;urn:tvmaze:episode:42671
-urn:westphall:episode:e4868ab722cc4,Episode,"Chandler and Joey tried to impress CITC's Caroline with Ross' baby, Ben",,,,,
 urn:westphall:episode:e487602135a15,Episode,Promises to Keep,5,22,1998-04-23,wikidata,urn:wikidata:Q114512923;urn:imdb:tt0559253
 urn:westphall:episode:e48b8114887d9,Episode,Lola Wlodkowski,6,8,2009-12-02,wikidata,urn:wikidata:Q111441757;urn:imdb:tt1058354
-urn:westphall:episode:e48bc9fa7531a,Episode,Nobody Touches Anything,,,,,
 urn:westphall:episode:e48cc6fa3557d,Episode,Chapter III,1,3,1976-10-14,tvmaze,urn:imdb:tt1716851;urn:tvmaze:episode:628093
 urn:westphall:episode:e4909759d0238,Episode,Shirley Bassey,1,5,2019-08-18,wikidata,urn:wikidata:Q143011266;urn:imdb:tt8434532
 urn:westphall:episode:e4912058bb30c,Episode,Alive at Five,5,7,,wikidata,urn:wikidata:Q48709778;urn:imdb:tt0504147
@@ -602,7 +579,6 @@ urn:westphall:episode:e4cf3f7e8a024,Episode,creative consultANT,2,1,2012-06-01,w
 urn:westphall:episode:e4d01534df526,Episode,Nancy Remembers Laverne,1,8,1977-04-09,tvmaze,urn:imdb:tt1009159;urn:tvmaze:episode:1342183
 urn:westphall:episode:e4d0973370024,Episode,Breakdown,5,12,2023-01-24,wikidata,urn:wikidata:Q123296277;urn:imdb:tt26028068
 urn:westphall:episode:e4d09a467e6f3,Episode,The Dreamscape,1,9,2008-11-25,wikidata,urn:wikidata:Q7730992;urn:imdb:tt1248549
-urn:westphall:episode:e4d1c6235a049,Episode,first episode,,,,,
 urn:westphall:episode:e4d22a404eadf,Episode,Johnny Ringo,3,36,1966-05-14,wikidata,urn:wikidata:Q22341149;urn:imdb:tt0785295
 urn:westphall:episode:e4d410aa4089b,Episode,The Bow Wow Affair,1,20,1965-02-15,wikidata,urn:wikidata:Q114484874;urn:imdb:tt0641065
 urn:westphall:episode:e4da13ac1c9e4-5,Episode,DEATH OF THE DOCTOR,4,5,2010-10-25,tvmaze,urn:tvmaze:episode:94484;urn:tvmaze:episode:94485
@@ -621,7 +597,6 @@ urn:westphall:episode:e4e90879005df,Episode,And the Tears of a Clown,3,5,2016-12
 urn:westphall:episode:e4f17425a839e,Episode,Episode Four,,,2022-06-05,wikidata,urn:wikidata:Q143011064;urn:imdb:tt14791308
 urn:westphall:episode:e4f1e505bb629,Episode,Close to You,4,15,2010-01-11,wikidata,urn:wikidata:Q5135280;urn:imdb:tt1510007
 urn:westphall:episode:e4f20a4b2a870,Episode,Manimal,2,6,1998-11-15,wikidata,urn:wikidata:Q114538110;urn:imdb:tt0660929
-urn:westphall:episode:e4f40ad21916e,Episode,second episode of the first season,,,,,
 urn:westphall:episode:e4f4c0ef44413,Episode,Girl in the Flower Dress,1,5,2013-10-22,wikidata,urn:wikidata:Q18150806;urn:imdb:tt3229400
 urn:westphall:episode:e4f7e42aa1bd8,Episode,"The Hawaiian Connection, Part 2",,,,,
 urn:westphall:episode:e4f9a82ba1d00,Episode,The Brothers Grimm,2,5,1987-11-12,wikidata,urn:wikidata:Q114495116;urn:imdb:tt0624127
@@ -645,7 +620,6 @@ urn:westphall:episode:e516ce89dfc74,Episode,Intern in the Incinerator,3,6,2007-1
 urn:westphall:episode:e5197fb7c4e40,Episode,"Oh, Say, Can You Ski?",6,9,,wikidata,urn:wikidata:Q51228972;urn:imdb:tt0657289
 urn:westphall:episode:e51a5167694a8,Episode,Chapter Thirty-Three: Shadow of a Doubt,2,20,2018-05-02,wikidata,urn:wikidata:Q107480532;urn:imdb:tt7124490
 urn:westphall:episode:e51e082384cd9,Episode,The Long Game,27,7,2005-05-07,wikidata,urn:wikidata:Q958270;urn:imdb:tt0562999
-urn:westphall:episode:e5224bbf0d8c6,Episode,three crossover episodes with the same name,,,,,
 urn:westphall:episode:e522f1c1d2be4,Episode,Sliding Van Doors,4,9,2019-01-25,wikidata,urn:wikidata:Q114490055;urn:imdb:tt8367930
 urn:westphall:episode:e5253feb80440-1,Episode,Destiny of the Daleks,17,1,1979-09-01,wikidata,urn:wikidata:Q22342369;urn:wikidata:Q22342370;urn:wikidata:Q22342371;urn:wikidata:Q22342372
 urn:westphall:episode:e5253feb80440-2,Episode,Destiny of the Daleks,17,2,1979-09-01,wikidata,urn:wikidata:Q22342369;urn:wikidata:Q22342370;urn:wikidata:Q22342371;urn:wikidata:Q22342372
@@ -673,11 +647,9 @@ urn:westphall:episode:e55b3f7e54c4a,Episode,The Diabolical Kind,2,12,2014-02-02,
 urn:westphall:episode:e55d8a54ab412,Episode,First Heartbeat,1,12,2025-10-24,wikidata,urn:wikidata:Q136419644;urn:imdb:tt38207618
 urn:westphall:episode:e5617045646a2,Episode,People vs. Saydo,,,,imdb,urn:imdb:tt1328665
 urn:westphall:episode:e56330897365b,Episode,There's No Place Like Home,3,22,2014-05-11,wikidata,urn:wikidata:Q16934475;urn:imdb:tt3635890
-urn:westphall:episode:e5680220a4839,Episode,3 episodes,,,,,
 urn:westphall:episode:e5683bf1ac1ff,Episode,Prophet Motive,3,16,1995-02-26,tvmaze,urn:imdb:tt0708585;urn:tvmaze:episode:44868
 urn:westphall:episode:e56a92ce9d345,Episode,Skeleton,1,8,2005-04-15,wikidata,urn:wikidata:Q15882101;urn:imdb:tt0629766
 urn:westphall:episode:e56b32d5fb6c1,Episode,Christmas Eve,3,7,2017-12-05,wikidata,urn:wikidata:Q109682213;urn:imdb:tt7322058
-urn:westphall:episode:e56b3d91828b5,Episode,six episodes,,,,,
 urn:westphall:episode:e56b411474dd6,Episode,The Amazing Maleeni,7,8,2000-01-16,wikidata,urn:wikidata:Q7713324;urn:imdb:tt0751219
 urn:westphall:episode:e56b653f63dbf,Episode,Erasing History,8,13,2018-01-19,wikidata,urn:wikidata:Q114534596;urn:imdb:tt7689530
 urn:westphall:episode:e56d859943fd9,Episode,Flashback,3,2,1996-09-11,tvmaze,urn:imdb:tt0708897;urn:tvmaze:episode:44678
@@ -695,7 +667,6 @@ urn:westphall:episode:e58aa61e10861,Episode,Through the Valley of Death,1,12,202
 urn:westphall:episode:e58b1592d8c66,Episode,The Void,,,,,
 urn:westphall:episode:e58b23c3c5446,Episode,New York and Queens,2,24,1997-05-14,wikidata,urn:wikidata:Q16746293;urn:imdb:tt0566470
 urn:westphall:episode:e58b41ea89f62,Episode,Watcher,2,4,2022-03-24,wikidata,urn:wikidata:Q111342740;urn:imdb:tt14435140
-urn:westphall:episode:e58b6a00272c9,Episode,Casino Week,,,,,
 urn:westphall:episode:e58ffb83ec3db,Episode,Death in the Slow Lane,14,1,2011-03-23,tvmaze,urn:imdb:tt1722764;urn:tvmaze:episode:31836
 urn:westphall:episode:e59280c460e61,Episode,Grand Master,3,19,1999-05-08,wikidata,urn:wikidata:Q114474541;urn:imdb:tt0679668
 urn:westphall:episode:e593c98231911,Episode,To Have A Tea Party,,,,,
@@ -703,7 +674,6 @@ urn:westphall:episode:e594ecdf094aa,Episode,Grey Skies,1,5,1991-08-16,tvmaze,urn
 urn:westphall:episode:e598549ac5218,Episode,Defection,3,21,2018-05-11,wikidata,urn:wikidata:Q114490084;urn:imdb:tt8214814
 urn:westphall:episode:e5991184ba09f,Episode,Filet of Soul/Golden Diskette,2,8,1997-09-03,tvmaze,urn:imdb:tt0791942;urn:tvmaze:episode:160097
 urn:westphall:episode:e599279b7c794,Episode,Trouble in Tokyo,3,10,2010-09-29,wikidata,urn:wikidata:Q114538587;urn:imdb:tt1735795
-urn:westphall:episode:e599dd69501d5,Episode,The Inmates,,,,,
 urn:westphall:episode:e599ecfdd04d1,Episode,Eager Man,,,,,
 urn:westphall:episode:e59b4dc010f6a,Episode,Sesame Street Stays Up Late,,,,,
 urn:westphall:episode:e59c040b30c6c,Episode,A Black Day for Bluebeard,1,4,1974-03-19,tvmaze,urn:imdb:tt0071223;urn:tvmaze:episode:541277
@@ -727,7 +697,6 @@ urn:westphall:episode:e5ce5e66c706a,Episode,Two of a Kind,2,8,2004-11-08,wikidat
 urn:westphall:episode:e5cf2ffa0d74a,Episode,Ryan's Tricky Playdate / Ryan's Super Playdate,1,3,2019-04-26,wikidata,urn:wikidata:Q125200175
 urn:westphall:episode:e5cfc3673b18b,Episode,Pilot,1,1,1993-01-19,tvmaze,urn:imdb:tt1184618;urn:tvmaze:episode:936001
 urn:westphall:episode:e5d06602157b8,Episode,Tell Me No Lies,,,2012-04-05,wikidata,urn:wikidata:Q142983880;urn:imdb:tt2319275
-urn:westphall:episode:e5d0dfdc4d272,Episode,season finale,,,,,
 urn:westphall:episode:e5d1022a1ff90,Episode,Vanished,3,6,,wikidata,urn:wikidata:Q49163068;urn:imdb:tt0613406
 urn:westphall:episode:e5d2c514f1c5f,Episode,The Pariah,10,30,1965-04-17,wikidata,urn:wikidata:Q114500688;urn:imdb:tt0594489
 urn:westphall:episode:e5d2d1144bbfb,Episode,Ring of Silence,4,6,1965-10-27,wikidata,urn:wikidata:Q114537866;urn:imdb:tt0741022
@@ -759,11 +728,11 @@ urn:westphall:episode:e5fb121e51601,Episode,1912,3,16,2012-03-15,wikidata,urn:wi
 urn:westphall:episode:e5fb2ce276024,Episode,Race Across Yorkshire,,,,,
 urn:westphall:episode:e5fb4b4f1199d,Episode,Emma Dilemma,1,12,2023-04-28,tvmaze,urn:imdb:tt21031816;urn:tvmaze:episode:2509337
 urn:westphall:episode:e5fcdd2d47bc6,Episode,Joey's Hideaway Cabin,3,18,1964-01-25,wikidata,urn:wikidata:Q114517802;urn:imdb:tt0616262
-urn:westphall:episode:e5fcf797bdb44,Episode,series finale,,,,,
+urn:westphall:episode:e5fcf797bdb44,Episode,The Last One,6,22,1988-05-25,tvmaze,urn:tvmaze:episode:289774;urn:imdb:tt0707986
 urn:westphall:episode:e5fd9433c46ed,Episode,The Nigerian Job,1,1,2008-12-07,wikidata,urn:wikidata:Q7754043;urn:imdb:tt1287615
 urn:westphall:episode:e604c38cb22d8,Episode,To Serve Man,3,24,1962-03-02,wikidata,urn:wikidata:Q1911630;urn:imdb:tt0734684
 urn:westphall:episode:e604f0d75878a,Episode,Rin Tin Tin Meets Mister President,2,7,1955-10-21,tvmaze,urn:imdb:tt0506205;urn:tvmaze:episode:541323
-urn:westphall:episode:e60585518e1f3,Episode,first episode of the third season,,,,,
+urn:westphall:episode:e60585518e1f3,Episode,Episode 1,3,1,2020-02-25,tvmaze,urn:tvmaze:episode:1801575;urn:imdb:tt10540650
 urn:westphall:episode:e609247e94c32,Episode,Sideshow,7,15,,wikidata,urn:wikidata:Q51133091;urn:imdb:tt0604414
 urn:westphall:episode:e60c1ccd3591e,Episode,The Game,5,6,1991-10-28,tvmaze,urn:imdb:tt0708798;urn:tvmaze:episode:44561
 urn:westphall:episode:e60d0f30e512d,Episode,Video Game Frankini Dance Off,,,,,
@@ -804,7 +773,6 @@ urn:westphall:episode:e65e2f2b1abdb,Episode,Planet of the Dead,30,15,2009-04-11,
 urn:westphall:episode:e65f219aa9a33,Episode,"¿Matteo se va del Roller?, sobre ruedas",3,7,2018-04-24,tvmaze,urn:imdb:tt8084806;urn:tvmaze:episode:1484865
 urn:westphall:episode:e662042fed8f8,Episode,The Devil's Godson,3,3,1959-10-18,tvmaze,urn:imdb:tt0544348;urn:tvmaze:episode:965128
 urn:westphall:episode:e663bb6097ef7,Episode,The Operation,1,16,1993-05-08,wikidata,urn:wikidata:Q114527448;urn:imdb:tt0565439
-urn:westphall:episode:e665ffe2c6236,Episode,Season 1,,,,,
 urn:westphall:episode:e66694b986d23,Episode,Free Fall,1,7,2009-12-04,wikidata,urn:wikidata:Q114535581;urn:imdb:tt1524036
 urn:westphall:episode:e666d69581c5b,Episode,"The November Plan, Part I",1,1,1976-02-03,tvmaze,urn:imdb:tt0542116;urn:tvmaze:episode:1044168
 urn:westphall:episode:e6688b08e08e4,Episode,Parenthood,2,14,2012-02-17,wikidata,urn:wikidata:Q114531621;urn:imdb:tt2179387
@@ -833,7 +801,6 @@ urn:westphall:episode:e691b011477fe,Episode,Miracle at Middle Creek,3,25,1996-05
 urn:westphall:episode:e6960360e6829,Episode,Doppelgänger II,3,8,,wikidata,urn:wikidata:Q52668034;urn:imdb:tt0749657
 urn:westphall:episode:e696843872769,Episode,"Dreadful Sorry, Clementine",2,10,1971-11-18,wikidata,urn:wikidata:Q114494474;urn:imdb:tt0508535
 urn:westphall:episode:e69ee19d6b1ba,Episode,The Apartment,1,8,1992-11-11,wikidata,urn:wikidata:Q114524032;urn:imdb:tt0638937
-urn:westphall:episode:e69fe9a4af4db,Episode,four episodes,,,,,
 urn:westphall:episode:e6a34b324bc70,Episode,Trauma,,,,,
 urn:westphall:episode:e6a6069a424da,Episode,The Impractical Joker,2,21,1966-11-16,tvmaze,urn:imdb:tt0519527;urn:tvmaze:episode:95519
 urn:westphall:episode:e6a6dcaaac5da,Episode,Outlaws,1,16,2005-02-16,wikidata,urn:wikidata:Q515906;urn:imdb:tt0636288
@@ -861,7 +828,6 @@ urn:westphall:episode:e6dbebbaa0f17,Episode,Las Vegas to New York,,,,,
 urn:westphall:episode:e6de70b0223e1,Episode,The Rescue,7,4,1960-10-02,wikidata,urn:wikidata:Q114550524;urn:imdb:tt0625622
 urn:westphall:episode:e6e15bf8e8f1e,Episode,Chapter Six: An Exorcism in Greendale,1,6,2018-10-26,wikidata,urn:wikidata:Q61056068;urn:imdb:tt7697922
 urn:westphall:episode:e6e3e5acb8831,Episode,The Vampiric Puppet Lamentation,1,10,2008-08-18,tvmaze,urn:imdb:tt1256987;urn:tvmaze:episode:103391
-urn:westphall:episode:e6e461182b9b9,Episode,sixth episode,,,,,
 urn:westphall:episode:e6eb94002cd41,Episode,Arcadia,3,2,2016-01-10,tvmaze,urn:imdb:tt4809030;urn:tvmaze:episode:524207
 urn:westphall:episode:e6f04aa3b89f7,Episode,The Manicoid Teleportation Conundrum,1,4,2008-07-07,tvmaze,urn:imdb:tt1241124;urn:tvmaze:episode:103385
 urn:westphall:episode:e6f543a0e9da7,Episode,Versus Zoom,2,18,2016-04-19,wikidata,urn:wikidata:Q24049333;urn:imdb:tt5068324
@@ -887,7 +853,7 @@ urn:westphall:episode:e719f32fa4b73,Episode,Ryan's Servin' Playdate,3,29,2020-11
 urn:westphall:episode:e71ecbbeb596c,Episode,A Man Alone,1,4,1993-01-17,tvmaze,urn:imdb:tt0708494;urn:tvmaze:episode:44810
 urn:westphall:episode:e720278021158,Episode,Blasts from the Past,,,,,
 urn:westphall:episode:e7225a998439b,Episode,In the Shadow of Two Gunmen (Part II),2,2,2000-10-04,wikidata,urn:wikidata:Q6012863;urn:imdb:tt0745640
-urn:westphall:episode:e7277ecb1dc71,Episode,finale,,,,,
+urn:westphall:episode:e7277ecb1dc71,Episode,The Last Newhart,8,24,1990-05-21,tvmaze,urn:tvmaze:episode:134242;urn:imdb:tt0660024
 urn:westphall:episode:e7295b4fa9cd6,Episode,Travel Day,1,16,2012-02-16,wikidata,urn:wikidata:Q114549511;urn:imdb:tt2136561
 urn:westphall:episode:e7295bd920003,Episode,"No Brain, No Pain",,,1992-03-15,wikidata,urn:wikidata:Q143049248;urn:imdb:tt0569399
 urn:westphall:episode:e72ae60b42763,Episode,War of the Robots,1,20,1966-02-09,wikidata,urn:wikidata:Q114490774;urn:imdb:tt0636256
@@ -931,7 +897,7 @@ urn:westphall:episode:e77ffbe01d5b8-22,Episode,Leaving Orlando,9,22,1997-05-07,t
 urn:westphall:episode:e77ffbe01d5b8-23,Episode,Leaving Orlando,9,23,1997-05-07,tvmaze,urn:tvmaze:episode:425804;urn:tvmaze:episode:425805;urn:tvmaze:episode:425806
 urn:westphall:episode:e780b328716ac,Episode,Kimmy Steps on a Crack!,3,5,2017-05-19,wikidata,urn:wikidata:Q114552469;urn:imdb:tt6400930
 urn:westphall:episode:e782026daf862,Episode,Flesh and Blood,7,,2000-11-29,wikidata,urn:wikidata:Q8563741;urn:imdb:tt0394912
-urn:westphall:episode:e782613ac9601,Episode,unnamed 160th,,,,,
+urn:westphall:episode:e782613ac9601,Episode,Episode 80,2,80,2018-10-12,tvmaze,urn:tvmaze:episode:1767647;urn:imdb:tt10718074
 urn:westphall:episode:e785e73711c47,Episode,Kiss and Tell,4,6,1993-10-04,wikidata,urn:wikidata:Q114531170;urn:imdb:tt0527203
 urn:westphall:episode:e7861625d3d3e,Episode,#FirstClassProblems,1,32,2014-04-26,wikidata,urn:wikidata:Q112127452;urn:imdb:tt3508946
 urn:westphall:episode:e78a80e7d36ef,Episode,Here Comes the Son,9,20,1989-04-27,wikidata,urn:wikidata:Q114475395;urn:imdb:tt0567424
@@ -962,7 +928,6 @@ urn:westphall:episode:e7c5ce1673654,Episode,These Are the Days,1,23,1998-05-18,w
 urn:westphall:episode:e7c6c88f27a65,Episode,Episode 6,32,6,2017-09-30,tvmaze,urn:imdb:tt7177214;urn:tvmaze:episode:1315356
 urn:westphall:episode:e7c86e1b10504-20,Episode,The Bridge of Lions Affair,2,20,1966-02-04,tvmaze,urn:tvmaze:episode:173474;urn:tvmaze:episode:173475
 urn:westphall:episode:e7c86e1b10504-21,Episode,The Bridge of Lions Affair,2,21,1966-02-04,tvmaze,urn:tvmaze:episode:173474;urn:tvmaze:episode:173475
-urn:westphall:episode:e7cc067d19240,Episode,Dan Anthony and Tom Knight (as Clyde Langer and Luke Smith),,,,,
 urn:westphall:episode:e7cca17ffcd89,Episode,The Freeze,3,11,1968-12-22,wikidata,urn:wikidata:Q142967837;urn:imdb:tt0649318
 urn:westphall:episode:e7cd6c67c249e,Episode,Here's Another Fine Mess,1,17,1983-03-06,tvmaze,urn:imdb:tt0644159;urn:tvmaze:episode:708449
 urn:westphall:episode:e7ce9ead6f498,Episode,Bill Russell's Bedsheets,2,1,2021-03-28,wikidata,urn:wikidata:Q142960413;urn:imdb:tt10740716
@@ -1006,7 +971,7 @@ urn:westphall:episode:e81b9bc179f1c,Episode,Nothing to Fear,1,8,1987-03-08,wikid
 urn:westphall:episode:e826facdfe47a,Episode,Bionic Dog,4,4,2015-04-08,wikidata,urn:wikidata:Q114513643;urn:imdb:tt4352438
 urn:westphall:episode:e8286ebf985fd,Episode,Happy Birthdays,1,3,2002-04-10,wikidata,urn:wikidata:Q142964085;urn:imdb:tt0587219
 urn:westphall:episode:e828d6bdbe165,Episode,Barry Goldberg's Day Off,2,14,2015-02-25,wikidata,urn:wikidata:Q51723648;urn:imdb:tt4143702
-urn:westphall:episode:e82ae5237465c,Episode,series finale,,,,,
+urn:westphall:episode:e82ae5237465c,Episode,The Eleventh Hour (2),5,12,2002-12-20,tvmaze,urn:tvmaze:episode:432357;urn:imdb:tt1308531
 urn:westphall:episode:e82df7e4d1ab2,Episode,MIA/NYC - NonStop,2,23,2004-05-17,wikidata,urn:wikidata:Q18515664;urn:imdb:tt0534818
 urn:westphall:episode:e83365754e2be,Episode,The Secret Rebel,,,,,
 urn:westphall:episode:e834aa9402d55,Episode,Why Her?,2,6,2015-07-18,wikidata,urn:wikidata:Q114526525;urn:imdb:tt4172976
@@ -1074,7 +1039,6 @@ urn:westphall:episode:e89c385051c58,Episode,Pilot,,,,,
 urn:westphall:episode:e89da1c561693,Episode,Mr. Bevis,1,33,1960-06-03,wikidata,urn:wikidata:Q3488509;urn:imdb:tt0734591
 urn:westphall:episode:e8a1305046f1b,Episode,Old Flames,8,15,1996-02-05,wikidata,urn:wikidata:Q114517659;urn:imdb:tt0653840
 urn:westphall:episode:e8a188135b5af,Episode,Everybody Hates Playboy,1,20,2006-04-27,wikidata,urn:wikidata:Q114484424;urn:imdb:tt0776976
-urn:westphall:episode:e8a1f6a28a3fc,Episode,episode of Reading Rainbow,,,,,
 urn:westphall:episode:e8a27828165f2,Episode,We Is Us,1,1,2025-11-07,wikidata,urn:wikidata:Q136724092;urn:imdb:tt30759782
 urn:westphall:episode:e8a282637bda9,Episode,Prey,3,3,2016-01-17,tvmaze,urn:imdb:tt4839470;urn:tvmaze:episode:524208
 urn:westphall:episode:e8a73c2e90bd0,Episode,Motel California,3,6,2013-07-08,wikidata,urn:wikidata:Q114547609;urn:imdb:tt2939832
@@ -1088,7 +1052,6 @@ urn:westphall:episode:e8b524a50bed0,Episode,Emeralds Are Not a Girl's Best Frien
 urn:westphall:episode:e8bec7efa07aa,Episode,Taxi Dance,2,9,2008-12-07,wikidata,urn:wikidata:Q51127627;urn:imdb:tt1327572
 urn:westphall:episode:e8bf45c83b9b7,Episode,LA X,6,,2010-02-02,wikidata,urn:wikidata:Q905992
 urn:westphall:episode:e8bfe9551eda3,Episode,Rain,1,9,,wikidata,urn:wikidata:Q52287422;urn:imdb:tt0707958
-urn:westphall:episode:e8c6c60cb10ad,Episode,an episode,,,,,
 urn:westphall:episode:e8c819fd65405,Episode,Birthday in the Big House,1,7,1994-11-03,tvmaze,urn:imdb:tt1643788;urn:tvmaze:episode:979094
 urn:westphall:episode:e8c83dc09fb9b,Episode,Deception,4,2,2002-10-04,wikidata,urn:wikidata:Q13571698;urn:imdb:tt0629640
 urn:westphall:episode:e8c86c13a92a0,Episode,I Can't Quit You,2,9,2012-12-06,wikidata,urn:wikidata:Q114530958;urn:imdb:tt2560052
@@ -1133,7 +1096,6 @@ urn:westphall:episode:e90eec89fc481,Episode,Beat Your Heart Out,5,14,2009-02-05,
 urn:westphall:episode:e913146fa5fee,Episode,The Sonny Also Rises,1,2,1988-11-02,tvmaze,urn:imdb:tt0718127;urn:tvmaze:episode:1173260
 urn:westphall:episode:e9141c1c7b5f0,Episode,Yellow Fever,4,6,2008-10-23,wikidata,urn:wikidata:Q1466141;urn:imdb:tt1222613
 urn:westphall:episode:e916450cab08c,Episode,Atom Bomb,1,4,2018-03-19,wikidata,urn:wikidata:Q110013986;urn:imdb:tt7602454
-urn:westphall:episode:e91773d3a211e,Episode,Earth-203,,,,,
 urn:westphall:episode:e9183f5119928,Episode,Lady Vic,3,6,2021-09-02,wikidata,urn:wikidata:Q142937145;urn:imdb:tt14135952
 urn:westphall:episode:e9188ef47f36e,Episode,"It's a Fierce, White-Hot Mighty Love",2,4,2008-08-04,wikidata,urn:wikidata:Q114462326;urn:imdb:tt1083387
 urn:westphall:episode:e91e44980c6e6,Episode,Take It Personal,1,10,2016-09-30,wikidata,urn:wikidata:Q55805769;urn:imdb:tt4179776
@@ -1216,10 +1178,9 @@ urn:westphall:episode:e9ccb2d7bab50,Episode,Good Luck Jessie: NYC Christmas,4,17
 urn:westphall:episode:e9d0e58258f5a-1,Episode,Pilot,1,1,1984-09-16,tvmaze,urn:tvmaze:episode:979147;urn:tvmaze:episode:979148
 urn:westphall:episode:e9d0e58258f5a-2,Episode,Pilot,1,2,1984-09-16,tvmaze,urn:tvmaze:episode:979147;urn:tvmaze:episode:979148
 urn:westphall:episode:e9d1d87dbca84,Episode,The Day Howard Moved In,4,8,1990-01-26,wikidata,urn:wikidata:Q114499646;urn:imdb:tt0771458
-urn:westphall:episode:e9d45c6d8f9bf,Episode,untitled seventh episode,,,,,
+urn:westphall:episode:e9d45c6d8f9bf,Episode,Episode Seven,1,7,2014-11-13,tvmaze,urn:tvmaze:episode:32263;urn:imdb:tt3671998
 urn:westphall:episode:e9d61f3cfa94a,Episode,Welcome to Earth-2,2,13,2016-02-09,wikidata,urn:wikidata:Q24049316;urn:imdb:tt5028206
 urn:westphall:episode:e9da4d6799b45,Episode,"Sex, Lies and Politics",2,16,1999-03-01,wikidata,urn:wikidata:Q105640003;urn:imdb:tt0510340
-urn:westphall:episode:e9db073e2f34a,Episode,series finale,,,,,
 urn:westphall:episode:e9dc0557ce085,Episode,Zip It,3,4,2014-03-10,wikidata,urn:wikidata:Q114485440;urn:imdb:tt3221584
 urn:westphall:episode:e9dc9cc2ddfab,Episode,The Lost Dutchman,2,18,1961-02-14,tvmaze,urn:imdb:tt0624783;urn:tvmaze:episode:312162
 urn:westphall:episode:e9de4bff6c5a7,Episode,The Unwilling Warrior,,,,,
@@ -1227,7 +1188,6 @@ urn:westphall:episode:e9de6f5247be8,Episode,Exorcising Jennie,4,4,,wikidata,urn:
 urn:westphall:episode:e9def9db4f996,Episode,Night of the Living Nightmare,1,15,2014-04-14,wikidata,urn:wikidata:Q114539574;urn:imdb:tt3598664
 urn:westphall:episode:e9e2534d619b0,Episode,More Changes,,,,,
 urn:westphall:episode:e9e26e32e8ca4,Episode,Silver Birch,3,4,2022-10-13,wikidata,urn:wikidata:Q143019277;urn:imdb:tt15699292
-urn:westphall:episode:e9e3b5862bdb4,Episode,season 4,,,,,
 urn:westphall:episode:e9e773a6ab90f,Episode,The Gothowitz Deviation,3,3,2009-10-05,wikidata,urn:wikidata:Q51477354;urn:imdb:tt1494210
 urn:westphall:episode:e9e87e108e71c,Episode,Son of a Gypsy,1,16,1966-12-26,wikidata,urn:wikidata:Q114534142;urn:imdb:tt0650700
 urn:westphall:episode:e9eb134279942,Episode,Gideon's Crossover,5,16,2001-03-11,wikidata,urn:wikidata:Q114486215;urn:imdb:tt0677765
@@ -1243,7 +1203,6 @@ urn:westphall:episode:e9fa7af7bc283,Episode,Day 8: 9:00 P.M. - 10:00 P.M.,8,6,20
 urn:westphall:episode:e9fceb0c6575d,Episode,Say My Name,5,7,2012-08-26,wikidata,urn:wikidata:Q7428985;urn:imdb:tt2301467
 urn:westphall:episode:e9fdcab96af38,Episode,The Book of War: Chapter Two: Freedom Ain't Free,3,15,2020-03-02,wikidata,urn:wikidata:Q109985493;urn:imdb:tt11725714
 urn:westphall:episode:ea00b90b773f8,Episode,The Beautiful Lie,,,,,
-urn:westphall:episode:ea02e73470c0d,Episode,1978,,,,,
 urn:westphall:episode:ea03532210ec1,Episode,The Ransom of Richard Redstone,5,13,1997-02-22,wikidata,urn:wikidata:Q56087651;urn:imdb:tt0601429
 urn:westphall:episode:ea063bd8c8c0a,Episode,Have I Got a Girl for Hoodoo,,,,imdb,urn:imdb:tt1134280
 urn:westphall:episode:ea0c20223d598,Episode,Little Sister Don't Cha,2,2,1983-10-13,tvmaze,urn:wikidata:Q114495013;urn:imdb:tt0539795;urn:tvmaze:episode:51421
@@ -1295,7 +1254,6 @@ urn:westphall:episode:ea78897038791,Episode,Captain Bellybuster and the Speed Fa
 urn:westphall:episode:ea78b87d21b8d,Episode,The Sehlat Who Ate Its Tail,3,6,2025-08-14,tvmaze,urn:imdb:tt27335229;urn:tvmaze:episode:3269790
 urn:westphall:episode:ea79412a9001a,Episode,Take My Son Please,2,3,1992-06-14,tvmaze,urn:imdb:tt0877931;urn:tvmaze:episode:1599156
 urn:westphall:episode:ea79bc499fee3,Episode,Requiem For a Dead Briard,10,3,,wikidata,urn:wikidata:Q51162540;urn:imdb:tt0642359
-urn:westphall:episode:ea7aed48e9ed5,Episode,1994,,,,,
 urn:westphall:episode:ea7db0c57743b,Episode,Head Cheese,4,11,2008-08-25,wikidata,urn:wikidata:Q122258430;urn:imdb:tt1137934
 urn:westphall:episode:ea8077d6173ea,Episode,Étude in Black,2,1,1972-09-17,wikidata,urn:wikidata:Q66759156;urn:imdb:tt0068398
 urn:westphall:episode:ea82626fc0b62,Episode,The Day the Rebs Took Lincoln,,,,,
@@ -1343,7 +1301,6 @@ urn:westphall:episode:eae22073517c2,Episode,Bang Bang,6,23,2006-05-11,wikidata,u
 urn:westphall:episode:eae3176457efb,Episode,Murray's Shirt,,,,,
 urn:westphall:episode:eae84a13a820b,Episode,Bloodletting,2,2,2011-10-23,wikidata,urn:wikidata:Q4927960;urn:imdb:tt1804266
 urn:westphall:episode:eaea7b7e1db48,Episode,401 Unauthorized,4,1,2019-10-06,wikidata,urn:wikidata:Q105644893;urn:imdb:tt7748418
-urn:westphall:episode:eaec0f8ee75b2,Episode,1985,,,,,
 urn:westphall:episode:eaed78baad687,Episode,The Clotharian Contamination Protocol,1,11,2008-08-25,tvmaze,urn:imdb:tt1262766;urn:tvmaze:episode:103392
 urn:westphall:episode:eaedbc66d7ec0,Episode,Spin Doctor,1,14,1992-10-27,tvmaze,urn:imdb:tt0581646;urn:tvmaze:episode:162495
 urn:westphall:episode:eaee1e0d6d636,Episode,Someone to Count On,1,21,2002-04-29,wikidata,urn:wikidata:Q114519487;urn:imdb:tt0550706
@@ -1363,7 +1320,7 @@ urn:westphall:episode:eb083311b4fd0,Episode,Part 1: The Key and the Clock,1,1,20
 urn:westphall:episode:eb083893b5f30,Episode,Ki'is Don't Lie,3,3,1982-10-07,wikidata,urn:wikidata:Q18145598;urn:imdb:tt0639671
 urn:westphall:episode:eb0853014d739,Episode,Victory of the Daleks,31,3,2010-04-17,wikidata,urn:wikidata:Q2617010;urn:imdb:tt1577258
 urn:westphall:episode:eb0bdfaf6e788,Episode,All About Her,3,12,2018-01-22,wikidata,urn:wikidata:Q58010718;urn:imdb:tt6552872
-urn:westphall:episode:eb0d62c46d179,Episode,untitled second episode of the first season,,,,,
+urn:westphall:episode:eb0d62c46d179,Episode,untitled second episode of the first season,1,2,,reading,
 urn:westphall:episode:eb0e04482a0dc,Episode,Divided We Stand,,,,,
 urn:westphall:episode:eb11eb4da2146,Episode,Potts Don't Fail Me Now,1,8,1990-11-21,tvmaze,urn:imdb:tt0545853;urn:tvmaze:episode:962708
 urn:westphall:episode:eb125e5c5f50a-17,Episode,The Horns of Nimon,17,17,1979-12-22,wikidata,urn:wikidata:Q22342386;urn:wikidata:Q22342387;urn:wikidata:Q22342388;urn:wikidata:Q22342389
@@ -1389,7 +1346,7 @@ urn:westphall:episode:eb3061023aa41,Episode,Ohne Ausweg,,,,,
 urn:westphall:episode:eb30652fb362c,Episode,Mind Over Mayhem,3,6,1974-02-10,wikidata,urn:wikidata:Q66920981;urn:imdb:tt0071347
 urn:westphall:episode:eb30ec740730b,Episode,Colonel Mustard in the Library with a Luger,,,,imdb,urn:imdb:tt0805829
 urn:westphall:episode:eb31090833362,Episode,The Ghost Who Made A Spectre Of Himself,8,7,,wikidata,urn:wikidata:Q51050166;urn:imdb:tt0523241
-urn:westphall:episode:eb33fbb6d2127,Episode,the last episode of Family Matters,,,,,
+urn:westphall:episode:eb33fbb6d2127,Episode,Lost in Space (2),9,22,1998-07-17,tvmaze,urn:tvmaze:episode:109016;urn:imdb:tt0577145
 urn:westphall:episode:eb38a7e3d830e,Episode,Parts,6,22,2005-05-17,wikidata,urn:wikidata:Q14046610;urn:imdb:tt0629699
 urn:westphall:episode:eb38b96288d80-10,Episode,The Power of the Daleks,4,10,1966-11-05,wikidata,urn:wikidata:Q22341878;urn:wikidata:Q22341879;urn:wikidata:Q22341880;urn:wikidata:Q22341881;urn:wikidata:Q22341882;urn:wikidata:Q22341883
 urn:westphall:episode:eb38b96288d80-11,Episode,The Power of the Daleks,4,11,1966-11-05,wikidata,urn:wikidata:Q22341878;urn:wikidata:Q22341879;urn:wikidata:Q22341880;urn:wikidata:Q22341881;urn:wikidata:Q22341882;urn:wikidata:Q22341883
@@ -1400,7 +1357,6 @@ urn:westphall:episode:eb38b96288d80-9,Episode,The Power of the Daleks,4,9,1966-1
 urn:westphall:episode:eb4051c6fd3b2,Episode,"Tonight, Tonight",3,,,wikidata,urn:wikidata:Q58516913
 urn:westphall:episode:eb4065b52e774,Episode,Big Time Halloween,2,5,2010-10-22,wikidata,urn:wikidata:Q114523612;urn:imdb:tt1720641
 urn:westphall:episode:eb42dfe6e932a,Episode,The Operative,1,3,2014-10-05,wikidata,urn:wikidata:Q114492191;urn:imdb:tt3911066
-urn:westphall:episode:eb49df9577bd4,Episode,3 episodes,,,,,
 urn:westphall:episode:eb4c2691948b7,Episode,A Better Human Being,4,13,2012-02-17,wikidata,urn:wikidata:Q4655431;urn:imdb:tt2125859
 urn:westphall:episode:eb4e6487129ac,Episode,Love Boat Angels,4,,,wikidata,urn:wikidata:Q64051136;urn:imdb:tt0539230
 urn:westphall:episode:eb4f5d7f60f80,Episode,The Princess,3,3,1972-09-29,wikidata,urn:wikidata:Q114478111;urn:imdb:tt0664305
@@ -1550,7 +1506,6 @@ urn:westphall:episode:ec8c7328b9e79,Episode,Hunting Trip,2,10,2009-11-19,wikidat
 urn:westphall:episode:ec9157e20bab7,Episode,Milagro,6,18,1999-04-18,wikidata,urn:wikidata:Q6850417;urn:imdb:tt0751159
 urn:westphall:episode:ec91770563dee,Episode,Caroline and the Bad Back,1,4,1995-10-12,wikidata,urn:wikidata:Q114532866;urn:imdb:tt0536726
 urn:westphall:episode:ec918ecc9b282,Episode,Bradley Holds His Own,,,,imdb,urn:imdb:tt0900473
-urn:westphall:episode:ec94184fe69f0,Episode,episode,,,,,
 urn:westphall:episode:ec987c968a4cf,Episode,"Fairway, My Lovely",1,2,2007-03-22,tvmaze,urn:imdb:tt0898425;urn:tvmaze:episode:295212
 urn:westphall:episode:ec9ab7bf1e442,Episode,Operation Righteous Cowboy Lightning,5,12,2011-01-27,wikidata,urn:wikidata:Q7097463;urn:imdb:tt1635809
 urn:westphall:episode:eca422a7cbd47,Episode,Angels in Vegas,3,,,wikidata,urn:wikidata:Q64048709;urn:imdb:tt0539177
@@ -1565,12 +1520,10 @@ urn:westphall:episode:ecc393648dcd1,Episode,Who Killed the Jackpot?,2,30,1965-04
 urn:westphall:episode:ecca54175d34c,Episode,Bully and Billy,1,3,1982-10-24,tvmaze,urn:imdb:tt0742357;urn:tvmaze:episode:136198
 urn:westphall:episode:eccb915480e0d,Episode,The Stan Plan,2,13,1998-02-10,tvmaze,urn:imdb:tt0705483;urn:tvmaze:episode:2121641
 urn:westphall:episode:ecce5a3e3c288,Episode,The Adventure of the Wary Witness,1,15,1976-01-25,tvmaze,urn:imdb:tt0570465;urn:tvmaze:episode:233186
-urn:westphall:episode:eccf46c7a6a70,Episode,fourth season opening,,,,,
 urn:westphall:episode:ecd071194b01f,Episode,A Simple Investigation,5,17,1997-03-31,tvmaze,urn:imdb:tt0708495;urn:tvmaze:episode:44921
 urn:westphall:episode:ecd6afe7bd6a5,Episode,The Beast from the Belly of a Boeing,1,13,,wikidata,urn:wikidata:Q48709642;urn:imdb:tt0504202
 urn:westphall:episode:ecd6befcb71f7,Episode,Art Isn't Easy,4,5,2007-10-28,wikidata,urn:wikidata:Q725725;urn:imdb:tt1002862
 urn:westphall:episode:ecd717a54a7ba,Episode,Quarantine,,,2021-09-16,wikidata,urn:wikidata:Q142974227;urn:imdb:tt13018074
-urn:westphall:episode:ecdb3a6dc08de,Episode,second season,,,,,
 urn:westphall:episode:ecdbb173a084b,Episode,Irish Crown Affair,1,11,,wikidata,urn:wikidata:Q58214486;urn:imdb:tt0684730
 urn:westphall:episode:ece0fb0a4e83d,Episode,"Happy Birthday, Matty",,,2026-03-09,wikidata,urn:wikidata:Q142984348;urn:imdb:tt38744452
 urn:westphall:episode:ece130e51d1db,Episode,The Lone Barone,3,9,,wikidata,urn:wikidata:Q51159392;urn:imdb:tt0574250
@@ -1614,7 +1567,6 @@ urn:westphall:episode:ed241d35cbe28,Episode,The Gas Station Show,6,23,,wikidata,
 urn:westphall:episode:ed24902f1d22b,Episode,The Night the Cylons Landed: Part 2,1,8,,wikidata,urn:wikidata:Q4675961;urn:imdb:tt0585503
 urn:westphall:episode:ed274e756d566,Episode,A Kiss Before Lying,1,4,1993-09-12,wikidata,urn:wikidata:Q114507280;urn:imdb:tt0634020
 urn:westphall:episode:ed296615943eb,Episode,Inna Gadda Sabrina,2,8,1997-11-07,wikidata,urn:wikidata:Q142931285;urn:imdb:tt0693068
-urn:westphall:episode:ed298b93e1768,Episode,unknown,,,,,
 urn:westphall:episode:ed2a012b7b55e,Episode,The Quality of Mercy,2,11,2017-05-14,wikidata,urn:wikidata:Q114493459;urn:imdb:tt6018250
 urn:westphall:episode:ed2a259cbb512,Episode,Kerplunk,2,13,2009-03-11,wikidata,urn:wikidata:Q111333890;urn:imdb:tt1131721
 urn:westphall:episode:ed2af6823c852,Episode,Smack is Back,3,7,1996-11-07,wikidata,urn:wikidata:Q108529085;urn:imdb:tt0659839
@@ -1634,11 +1586,9 @@ urn:westphall:episode:ed383183e74da,Episode,The Pull,1,8,2008-10-22,wikidata,urn
 urn:westphall:episode:ed3a8c9bacf58,Episode,Quaran-kini,1,6,2020-05-09,wikidata,urn:wikidata:Q124515207;urn:imdb:tt12053210
 urn:westphall:episode:ed3ad95980bf6,Episode,Quintessential Deckerstar,3,23,2018-05-07,wikidata,urn:wikidata:Q58010809;urn:imdb:tt8253134
 urn:westphall:episode:ed3b199e1adfe,Episode,Operation Mainbrace,,,2020-03-24,wikidata,urn:wikidata:Q142962726;urn:imdb:tt10999854
-urn:westphall:episode:ed3c0dab0c35a,Episode,2007 season,,,,,
 urn:westphall:episode:ed4188bc39320,Episode,Game,4,1,2017-01-08,tvmaze,urn:imdb:tt5433634;urn:tvmaze:episode:1015271
 urn:westphall:episode:ed41aa788c8a0,Episode,Wake Up Little Suzy,2,19,1992-02-24,tvmaze,urn:wikidata:Q114552126;urn:imdb:tt0527251;urn:tvmaze:episode:108597
 urn:westphall:episode:ed4484f2077c6,Episode,The Passersby,3,4,1961-10-06,wikidata,urn:wikidata:Q5075921;urn:imdb:tt0734671
-urn:westphall:episode:ed455b6d8b8a9,Episode,2 episodes,,,,,
 urn:westphall:episode:ed45fce182750,Episode,Pilot,,,1988-12-29,wikidata,urn:wikidata:Q143097227;urn:imdb:tt0752052
 urn:westphall:episode:ed480eea3ee9b,Episode,Peter Lorre / Joanie Sommers Show,,,,,
 urn:westphall:episode:ed4943f1acf64,Episode,Over a Barrel,5,13,2017-01-29,wikidata,urn:wikidata:Q111143188;urn:imdb:tt6343002
@@ -1662,7 +1612,6 @@ urn:westphall:episode:ed63878f23854,Episode,My Old Man,1,19,2002-04-09,wikidata,
 urn:westphall:episode:ed65a7d71cb40,Episode,The Many Loves of Mike Duff,2,7,1992-07-12,tvmaze,urn:imdb:tt0877926;urn:tvmaze:episode:1599160
 urn:westphall:episode:ed68528e3d078,Episode,Forty Acres and a Fool,3,15,2001-02-19,wikidata,urn:wikidata:Q114465310;urn:imdb:tt0608140
 urn:westphall:episode:ed6aa94f5cbfc,Episode,Tracy Does Conan,1,7,2006-12-07,wikidata,urn:wikidata:Q7831726;urn:imdb:tt0876931
-urn:westphall:episode:ed6b79d1e1124,Episode,Two of a Kind,,,,,
 urn:westphall:episode:ed6d3c8c50e16,Episode,Escobar Gallardo,1,13,2003-10-21,wikidata,urn:wikidata:Q111441599;urn:imdb:tt0661171
 urn:westphall:episode:ed6f3aa6d5b15,Episode,Lucy Upsets the Williams Household,6,14,1959-01-05,tvmaze,urn:wikidata:Q114494908;urn:imdb:tt0640001;urn:tvmaze:episode:604311
 urn:westphall:episode:ed6faf132b9c1,Episode,Casino Week,,,2025-03-20,wikidata,urn:wikidata:Q143038501;urn:imdb:tt33157385
@@ -1674,12 +1623,11 @@ urn:westphall:episode:ed82d1513cf42,Episode,Namaste No More,1,10,2010-05-04,wiki
 urn:westphall:episode:ed85340b76e00,Episode,The Uncle From V.A.L.,4,7,2001-11-03,wikidata,urn:wikidata:Q114520018;urn:imdb:tt0738626
 urn:westphall:episode:ed853be07ed40,Episode,Requiem,4,1,1984-09-28,wikidata,urn:wikidata:Q114542130;urn:imdb:tt0575992
 urn:westphall:episode:ed865e1a12d9a,Episode,The Miracle Job,1,4,2008-12-23,wikidata,urn:wikidata:Q59165038;urn:imdb:tt1290273
-urn:westphall:episode:ed8b89b97567c,Episode,1949 film,,,,,
 urn:westphall:episode:ed8f2aee5b60e,Episode,Honor Among Thieves,4,7,2014-11-11,wikidata,urn:wikidata:Q51236405;urn:imdb:tt4069160
 urn:westphall:episode:ed8f45f816163,Episode,Alienville,,,2006-02-01,wikidata,urn:wikidata:Q143056534;urn:imdb:tt0723049
 urn:westphall:episode:ed90c06d322c1,Episode,Colony,2,16,1995-02-10,wikidata,urn:wikidata:Q13567052;urn:imdb:tt0751093
 urn:westphall:episode:ed922bf1d4660,Episode,& associés,2,10,2015-01-30,tvmaze,urn:imdb:tt3922174;urn:tvmaze:episode:578408
-urn:westphall:episode:ed938256c3e1e,Episode,(unnamed) tenth episode of the second series,,,,,
+urn:westphall:episode:ed938256c3e1e,Episode,Episode 10,2,10,1984-07-30,tvmaze,urn:tvmaze:episode:1279958;urn:imdb:tt0899384
 urn:westphall:episode:ed9566e940fec,Episode,Chuck Versus First Class,3,5,2010-01-25,wikidata,urn:wikidata:Q5115755;urn:imdb:tt1518910
 urn:westphall:episode:ed96cffcda696,Episode,The Return,1,19,2012-04-22,wikidata,urn:wikidata:Q7760374;urn:imdb:tt2104522
 urn:westphall:episode:ed970e578ec35,Episode,A Nation Turns Its Lonely Eyes to You,3,2,1994-09-26,wikidata,urn:wikidata:Q114494043;urn:imdb:tt1643186
@@ -1710,19 +1658,16 @@ urn:westphall:episode:edbf09cccbb13,Episode,Killerball,3,18,2008-04-24,wikidata,
 urn:westphall:episode:edc11d512f4f6,Episode,Cinderella and the Dragon,2,6,2017-04-12,wikidata,urn:wikidata:Q114528991;urn:imdb:tt6397648
 urn:westphall:episode:edc1c4add0e43,Episode,Kidnapped!,2,5,1991-05-12,wikidata,urn:wikidata:Q27877493;urn:imdb:tt0614731
 urn:westphall:episode:edc64d9158bc9,Episode,Daleks in Manhattan,29,4,2007-04-21,wikidata,urn:wikidata:Q2749947;urn:imdb:tt0993186
-urn:westphall:episode:edc7fbf91c0e3,Episode,that same episode,,,,,
 urn:westphall:episode:edc9cfd930bc4,Episode,Took,5,7,2008-02-17,wikidata,urn:wikidata:Q7824022;urn:imdb:tt0977184
 urn:westphall:episode:edcd707216552,Episode,Eye of the Beholder,7,18,1994-02-28,tvmaze,urn:imdb:tt0708711;urn:tvmaze:episode:44625
 urn:westphall:episode:edcf28d74c5fa,Episode,"Beethoven, Presley, and Me",4,24,1963-03-13,wikidata,urn:wikidata:Q114551946;urn:imdb:tt1023668
 urn:westphall:episode:edd10c8633529,Episode,Robert's Invention,1,4,2011-10-16,tvmaze,urn:imdb:tt3522844;urn:tvmaze:episode:982789
-urn:westphall:episode:edd263dc064a6,Episode,What Happens in Vegas Dies in Boston,,,,,
 urn:westphall:episode:edd5871738dc4,Episode,The Man from Emperor,4,5,1964-10-21,wikidata,urn:wikidata:Q114519034;urn:imdb:tt0559832
 urn:westphall:episode:edd6d09db63de,Episode,Bring The Pain,2,5,2005-10-23,wikidata,urn:wikidata:Q50322638;urn:imdb:tt0592905
 urn:westphall:episode:edd76146c945c,Episode,Ascension,3,22,2016-05-17,wikidata,urn:wikidata:Q27230486;urn:imdb:tt4899794
 urn:westphall:episode:edd76b9bf4f0b,Episode,Rebels with Causes,3,7,1994-11-11,wikidata,urn:wikidata:Q114507379;urn:imdb:tt0674714
 urn:westphall:episode:eddae6d135cdc,Episode,The Changeling,2,3,1967-09-29,wikidata,urn:wikidata:Q3488816;urn:imdb:tt0708454
 urn:westphall:episode:edde60fc2b4b9,Episode,The Witches of Pennbrook,5,5,1997-10-31,wikidata,urn:wikidata:Q114493678;urn:imdb:tt0530965
-urn:westphall:episode:edde6c16edf5a,Episode,2007 charity crossover episode,,,,,
 urn:westphall:episode:eddeeeccc4f24,Episode,Tori the Zombie,1,6,2010-05-08,wikidata,urn:wikidata:Q114502628;urn:imdb:tt1627878
 urn:westphall:episode:ede2e60b3d4a1,Episode,Crisis on Infinite Earths: Part Five,5,0,2020-01-14,wikidata,urn:wikidata:Q90351738;urn:imdb:tt9724506
 urn:westphall:episode:ede316c8bebe7,Episode,Jack Gets in the Game,2,2,2007-10-11,wikidata,urn:wikidata:Q6112697;urn:imdb:tt1001584
@@ -1732,7 +1677,6 @@ urn:westphall:episode:ede49eb28f0c5,Episode,Bad Dad,1,3,2013-10-10,wikidata,urn:
 urn:westphall:episode:ede5847449f7c,Episode,Lucy in the Sky with Diamonds,,,,,
 urn:westphall:episode:ede5d0b9d0138,Episode,Together Again,3,20,2014-05-02,wikidata,urn:wikidata:Q114478741;urn:imdb:tt3611256
 urn:westphall:episode:ede82d4bfeccd,Episode,Here There Be Dragons,1,3,2001-07-21,tvmaze,urn:imdb:tt0540963;urn:tvmaze:episode:243210
-urn:westphall:episode:edec36e40380d,Episode,Clean Sweep,,,,,
 urn:westphall:episode:edeca5fc24263,Episode,The Tattler,6,3,2019-01-24,wikidata,urn:wikidata:Q96409648;urn:imdb:tt8408772
 urn:westphall:episode:edef613cbb3d9,Episode,Lahey v. Commonwealth of Pennsylvania,4,13,2018-03-01,wikidata,urn:wikidata:Q60967062;urn:imdb:tt7861424
 urn:westphall:episode:edf37d2d0e974,Episode,Island of Chance,5,22,1967-04-07,wikidata,urn:wikidata:Q143050485;urn:imdb:tt0693485
@@ -1791,7 +1735,6 @@ urn:westphall:episode:ee5e35357b580,Episode,iParty with Victorious,4,10,2011-06-
 urn:westphall:episode:ee61860ab49d0,Episode,Honey's First Job,2,2,1992-06-07,tvmaze,urn:imdb:tt0600901;urn:tvmaze:episode:1599155
 urn:westphall:episode:ee63c56a9f2ca,Episode,4B or not 4B,1,2,1993-09-28,wikidata,urn:wikidata:Q51261913;urn:imdb:tt0656214
 urn:westphall:episode:ee6651bec08a2,Episode,Boston,3,1,2014-11-09,wikidata,urn:wikidata:Q112302165;urn:imdb:tt3251486
-urn:westphall:episode:ee67d49bcecab,Episode,all episodes,,,,,
 urn:westphall:episode:ee69c27789de6,Episode,Spiral,1,13,,wikidata,urn:wikidata:Q7577717;urn:imdb:tt1707723
 urn:westphall:episode:ee6a4218b6ad2,Episode,A Marital Mix-Up,7,37,,wikidata,urn:wikidata:Q59190395;urn:imdb:tt1641187
 urn:westphall:episode:ee6b06ef1465e,Episode,First Vampire Friend,1,11,2025-10-17,wikidata,urn:wikidata:Q136419641;urn:imdb:tt38364155
@@ -1811,7 +1754,6 @@ urn:westphall:episode:ee83d2466b2d6,Episode,Charlie Shakes it Up,,,,,
 urn:westphall:episode:ee8444009c859,Episode,Rage,1,6,2021-05-12,wikidata,urn:wikidata:Q143062010;urn:imdb:tt13459636
 urn:westphall:episode:ee86aff1d923a,Episode,Ava,3,8,2015-11-22,wikidata,urn:wikidata:Q48458391;urn:imdb:tt4371320
 urn:westphall:episode:ee86cc003225d,Episode,Episode 6,1,6,2015-02-26,tvmaze,urn:imdb:tt3871952;urn:tvmaze:episode:151823
-urn:westphall:episode:ee87c7c582e66,Episode,2007,,,,,
 urn:westphall:episode:ee88b98103cf2,Episode,iHire an Idiot,4,7,2011-02-12,wikidata,urn:wikidata:Q114530382;urn:imdb:tt1756338
 urn:westphall:episode:ee8a1f023f3b2,Episode,Mob Street,4,5,1998-02-12,wikidata,urn:wikidata:Q108529109;urn:imdb:tt0659824
 urn:westphall:episode:ee8a2d68e885a,Episode,Flashes of Darknonda,,,,,
@@ -1838,10 +1780,8 @@ urn:westphall:episode:eec095306c6c2,Episode,Lean on Me,2,2,2021-08-15,wikidata,u
 urn:westphall:episode:eec21dacba66a,Episode,East-Street,,,,,
 urn:westphall:episode:eec2ce6936498,Episode,The Palindrome Reversal Palindrome,1,12,2008-09-01,tvmaze,urn:imdb:tt1265453;urn:tvmaze:episode:103393
 urn:westphall:episode:eec34c8e03a75,Episode,Respawn,5,23,2011-05-05,wikidata,urn:wikidata:Q7315850;urn:imdb:tt1868106
-urn:westphall:episode:eec3e527f9c45,Episode,3 different 2-part episodes,,,,,
 urn:westphall:episode:eec466c692c91,Episode,Fadeout,8,10,2020-01-28,wikidata,urn:wikidata:Q84060420;urn:imdb:tt9700192
 urn:westphall:episode:eec5366fbc850,Episode,The Option Period,,,2006-11-20,wikidata,urn:wikidata:Q143017323;urn:imdb:tt0896414
-urn:westphall:episode:eec98f9af91e2,Episode,1977,,,,,
 urn:westphall:episode:eecd23711e7ac,Episode,Peace Patrol,5,35,1959-05-03,wikidata,urn:wikidata:Q114542489;urn:imdb:tt0625573
 urn:westphall:episode:eed0247450267,Episode,MAIT Team,2,15,1979-01-13,wikidata,urn:wikidata:Q114530234;urn:imdb:tt0534485
 urn:westphall:episode:eed87819b0fca,Episode,About a Poker Night,1,7,,wikidata,urn:wikidata:Q52270520;urn:imdb:tt3494170
@@ -1851,7 +1791,6 @@ urn:westphall:episode:eedaf3f3bc81d,Episode,Samantha for the Defense,3,14,,wikid
 urn:westphall:episode:eedccd3b12a0d,Episode,The Eagle,3,18,1997-01-04,tvmaze,urn:imdb:tt5977066;urn:tvmaze:episode:2116789
 urn:westphall:episode:eee3f2cd02d6c,Episode,Musso & Frank,1,8,1990-10-28,wikidata,urn:wikidata:Q114517367;urn:imdb:tt0669698
 urn:westphall:episode:eee626660fb57,Episode,It's a Totally Happening Life,3,16,1992-12-16,wikidata,urn:wikidata:Q2604843;urn:imdb:tt0522845
-urn:westphall:episode:eee708c21fe0a,Episode,"Chandler and Joey tried to impress CITC's Caroline with Ross' baby, Ben",,,,,
 urn:westphall:episode:eeea882d77bc5,Episode,The Measure of a Man,2,9,1989-02-13,tvmaze,urn:imdb:tt0708807;urn:tvmaze:episode:44490
 urn:westphall:episode:eeeb4753da332,Episode,The Glass Dart Board,4,2,1975-09-18,wikidata,urn:wikidata:Q114533218;urn:imdb:tt0711579
 urn:westphall:episode:eef7676bbe0f8,Episode,Sunday: Doomsday,1,3,1973-02-25,wikidata,urn:wikidata:Q114493873;urn:imdb:tt0518924
@@ -1862,7 +1801,6 @@ urn:westphall:episode:ef00612885dcb,Episode,The Package,1,8,2016-05-12,wikidata,
 urn:westphall:episode:ef049af7daadc,Episode,Checkin' Out,4,11,2006-07-28,wikidata,urn:wikidata:Q114462924;urn:imdb:tt0768594
 urn:westphall:episode:ef06b686d9992,Episode,Suicide Squad,6,18,2019-05-16,wikidata,urn:wikidata:Q107292974;urn:imdb:tt9093042
 urn:westphall:episode:ef0875c6a6766,Episode,The King and I,3,4,1994-10-01,wikidata,urn:wikidata:Q114522566;urn:imdb:tt0685126
-urn:westphall:episode:ef091ffcf6e05,Episode,first episode,,,,,
 urn:westphall:episode:ef0caddf177f0,Episode,Storm Front,4,,2004-10-15,wikidata,urn:wikidata:Q7620128;urn:imdb:tt0572240
 urn:westphall:episode:ef0d425a53676,Episode,They Came from Outer Space,3,4,1993-01-28,tvmaze,urn:imdb:tt0877987;urn:tvmaze:episode:551676
 urn:westphall:episode:ef0e19876c128,Episode,Pandora's Box,3,6,1994-11-03,wikidata,urn:wikidata:Q114482845;urn:imdb:tt0638918
@@ -1898,7 +1836,6 @@ urn:westphall:episode:ef41343b3622e,Episode,Better to Have Loved and Flossed,2,8
 urn:westphall:episode:ef415bc9ee41a,Episode,Young Guns,2,1,1999-09-24,wikidata,urn:wikidata:Q114471663;urn:imdb:tt0608210
 urn:westphall:episode:ef435995c9380,Episode,Prince of Wails,1,4,1995-04-12,wikidata,urn:wikidata:Q143010605;urn:imdb:tt0702757
 urn:westphall:episode:ef4586c262004,Episode,Scatter Point,2,5,,wikidata,urn:wikidata:Q51268724;urn:imdb:tt1082943
-urn:westphall:episode:ef4736638dc9b,Episode,1966,,,,,
 urn:westphall:episode:ef473c949c02c,Episode,George Gets Cross Over Freddie,5,19,2006-03-22,wikidata,urn:wikidata:Q142970582;urn:imdb:tt0780245
 urn:westphall:episode:ef4b25a9a9cd3,Episode,Hassle in the Castle,1,3,1969-09-27,tvmaze,urn:imdb:tt0907033;urn:tvmaze:episode:225682
 urn:westphall:episode:ef5256c7c5461,Episode,Stage to Tucson,,,,,
@@ -1914,7 +1851,6 @@ urn:westphall:episode:ef5d6ed409746,Episode,Torched,2,22,2016-07-25,wikidata,urn
 urn:westphall:episode:ef5f1462fbe80,Episode,A Piece of the Action,2,51,1967-03-01,tvmaze,urn:imdb:tt0519447;urn:tvmaze:episode:95579
 urn:westphall:episode:ef5f26d4a5f8b,Episode,I Love Your Work,,,,,
 urn:westphall:episode:ef60a4c7f8668,Episode,Chapter 66,6,1,2018-11-02,wikidata,urn:wikidata:Q58836716;urn:imdb:tt7538918
-urn:westphall:episode:ef631ed6b2a19,Episode,three crossover episodes with the same name,,,,,
 urn:westphall:episode:ef657586ae07c,Episode,Rescue Mission,,,,,
 urn:westphall:episode:ef657f3369cde,Episode,Fractures,4,6,,wikidata,urn:wikidata:Q50627650;urn:imdb:tt2358813
 urn:westphall:episode:ef6751b446738,Episode,Interface,7,3,1993-10-04,tvmaze,urn:imdb:tt0708737;urn:tvmaze:episode:44610
@@ -1940,7 +1876,7 @@ urn:westphall:episode:ef845412f267f,Episode,Secretary to the Stars / Julie's Dec
 urn:westphall:episode:ef84d7d806b4a,Episode,Weasels on Deck,1,22,,wikidata,urn:wikidata:Q16647836;urn:imdb:tt1750158
 urn:westphall:episode:ef854ebc67591,Episode,The Leak,1,17,2008-05-13,wikidata,urn:wikidata:Q114502045;urn:imdb:tt1218888
 urn:westphall:episode:ef859251286ca,Episode,Round Two,2,2,2012-03-11,wikidata,urn:wikidata:Q114510878;urn:imdb:tt2098038
-urn:westphall:episode:ef8737ad76b37,Episode,The first episode,,,,,
+urn:westphall:episode:ef8737ad76b37,Episode,Lucy Takes a Cruise to Havana,1,1,1957-11-06,tvmaze,urn:tvmaze:episode:657492
 urn:westphall:episode:ef8b6f7586bbe-5,Episode,The Curse of Peladon,9,5,1972-01-29,wikidata,urn:wikidata:Q22342066;urn:wikidata:Q22342067;urn:wikidata:Q22342068;urn:wikidata:Q22342069
 urn:westphall:episode:ef8b6f7586bbe-6,Episode,The Curse of Peladon,9,6,1972-01-29,wikidata,urn:wikidata:Q22342066;urn:wikidata:Q22342067;urn:wikidata:Q22342068;urn:wikidata:Q22342069
 urn:westphall:episode:ef8b6f7586bbe-7,Episode,The Curse of Peladon,9,7,1972-01-29,wikidata,urn:wikidata:Q22342066;urn:wikidata:Q22342067;urn:wikidata:Q22342068;urn:wikidata:Q22342069
@@ -1980,7 +1916,6 @@ urn:westphall:episode:efd614fadfc36,Episode,Cooler,2,15,2013-01-29,wikidata,urn:
 urn:westphall:episode:efd83e62a4171,Episode,Doppelbuchung,2,7,1991-11-21,tvmaze,urn:imdb:tt0696061;urn:tvmaze:episode:1865996
 urn:westphall:episode:efdb6861ecae8,Episode,The Trial,2,6,1967-10-10,wikidata,urn:wikidata:Q143099284;urn:imdb:tt0612012
 urn:westphall:episode:efe164a2e192c,Episode,Avatar,6,1,1997-10-05,wikidata,urn:wikidata:Q56087665;urn:imdb:tt0601340
-urn:westphall:episode:efe33e322e730,Episode,third season,,,,,
 urn:westphall:episode:efe3ab5d4190c,Episode,Left Field,4,2,2012-09-18,wikidata,urn:wikidata:Q51572400;urn:imdb:tt2341068
 urn:westphall:episode:efe5a8505f755,Episode,The Sultan of Swat,1,12,1983-01-05,tvmaze,urn:imdb:tt0717336;urn:tvmaze:episode:576770
 urn:westphall:episode:efe751b09ac87,Episode,Something Good Coming (Part 2),2,22,,wikidata,urn:wikidata:Q51258906;urn:imdb:tt5130462

@@ -1,2 +1,2 @@
-urn:ID,:LABEL,name,commit,licence,licence_url,attribution,changes
-urn:westphall:release:westphall-f52229c,Release,westphall-f52229c,f52229c,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,"Tommy Westphall universe data, assembled by The Assembly from the Tommy Westphall Universe wiki (CC BY-SA) and other sources; see sources.csv","restructured into works, figments, occurrences and claims; see prov.jsonld and report.json"
+urn:ID,:LABEL,name:string,commit:string,licence:string,licence_url:string,attribution:string,changes:string
+urn:westphall:release:westphall-1ed0b41,Release,westphall-1ed0b41,1ed0b41,CC BY-SA 4.0,https://creativecommons.org/licenses/by-sa/4.0/,"Tommy Westphall universe data, compiled by Jordan Armstrong from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA) and other sources; see nodes/source.csv","restructured into works, figments, occurrences and claims; see prov.jsonld and report.json"

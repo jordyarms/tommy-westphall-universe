@@ -1,0 +1,625 @@
+{
+ "schema": "https://neo4j.com/docs/ontology-graph-spec/2.0.0/schema.json",
+ "version": "2.0.0",
+ "id": "westphall-model-4",
+ "name": "Tommy Westphall universe, model 4",
+ "description": "Generated from model.arrows.json. A node's first label says what it is; the others are optional labels to filter by. Dates are ISO 8601 strings.",
+ "nodes": {
+  "Work": {
+   "label": "Work",
+   "labels": {
+    "identifier": "Work",
+    "optional": [
+     "Film",
+     "TVFilm",
+     "ShortFilm",
+     "DirectToVideo",
+     "Series",
+     "Miniseries",
+     "WebSeries",
+     "TVSpecial",
+     "UnsoldPilot",
+     "Literature",
+     "Comic",
+     "Collection"
+    ]
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "title": {
+     "type": "STRING",
+     "description": "title of the work as the sources give it"
+    },
+    "year": {
+     "type": "INTEGER",
+     "description": "earliest year on its Wikidata item (publication, start or inception)"
+    },
+    "form_from": {
+     "type": "STRING",
+     "description": "where its form labels came from: wiki category, wikidata class, or reading (the claim text, or the wiki page it is on, says it)"
+    },
+    "traits": {
+     "type": "LIST<STRING>",
+     "description": "animated, part animated, anthology, reality or sketch comedy, from Wikidata; empty means not known, not none"
+    },
+    "on_wiki": {
+     "type": "BOOLEAN",
+     "description": "it has its own page on the wiki"
+    },
+    "wiki_url": {
+     "type": "STRING",
+     "description": "its page on the wiki"
+    },
+    "only_connection": {
+     "type": "LIST<STRING>",
+     "description": "the wiki's Noncontiguous, Disputed or Unsubstantiated category, where that is its only connection"
+    },
+    "wikidata_status": {
+     "type": "STRING",
+     "description": "how its Wikidata match was settled: auto, read, review or none"
+    },
+    "urns": {
+     "type": "LIST<STRING>",
+     "description": "its ids elsewhere as URNs: urn:wikidata, urn:imdb, urn:tmdb, urn:tvmaze, urn:eidr"
+    }
+   }
+  },
+  "Episode": {
+   "label": "Episode",
+   "labels": {
+    "identifier": "Episode",
+    "optional": []
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "title": {
+     "type": "STRING",
+     "description": "title as the matched database gives it"
+    },
+    "season": {
+     "type": "INTEGER",
+     "description": "its season"
+    },
+    "number": {
+     "type": "INTEGER",
+     "description": "its number in the season"
+    },
+    "aired": {
+     "type": "STRING",
+     "description": "its first air date"
+    },
+    "source": {
+     "type": "STRING",
+     "description": "where the match came from: wikidata, tvmaze or imdb"
+    },
+    "urns": {
+     "type": "LIST<STRING>",
+     "description": "its ids elsewhere as URNs: urn:wikidata, urn:imdb, urn:tvmaze:episode"
+    }
+   }
+  },
+  "Figment": {
+   "label": "Figment",
+   "labels": {
+    "identifier": "Figment",
+    "optional": [
+     "Character",
+     "Person",
+     "Place",
+     "Organization",
+     "Brand",
+     "Object",
+     "ConceptDesign",
+     "Event",
+     "Concept",
+     "Universe",
+     "Nonfiction"
+    ]
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "name": {
+     "type": "STRING",
+     "description": "name as the sources give it"
+    },
+    "scope": {
+     "type": "STRING",
+     "description": "how its identity was decided: wiki page, home work, name, reading or claim"
+    },
+    "role_kind": {
+     "type": "STRING",
+     "description": ":Character only: fictional, historical, legendary, generic, generic_intended, self or not_a_role"
+    },
+    "wiki_url": {
+     "type": "STRING",
+     "description": "its page on the wiki, where it has one"
+    },
+    "urns": {
+     "type": "LIST<STRING>",
+     "description": "its ids elsewhere as URNs: urn:wikidata, urn:imdb (a person)"
+    }
+   }
+  },
+  "Occurrence": {
+   "label": "Occurrence",
+   "labels": {
+    "identifier": "Occurrence",
+    "optional": [
+     "Appearance",
+     "Mention",
+     "Prop",
+     "Footage",
+     "Performance",
+     "Adaptation",
+     "Carried"
+    ]
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "role": {
+     "type": "STRING",
+     "description": "guest, regular, adapted (a universe retold in a canon of its own) or unknown"
+    },
+    "derivation": {
+     "type": "STRING",
+     "description": ":Carried only: the source's word, spin-off, sequel, prequel, revival, remake, reboot, franchise …"
+    },
+    "backdoor_pilot": {
+     "type": "LIST<STRING>",
+     "description": ":Carried only: the episodes the sources name as its backdoor pilot, as written"
+    },
+    "intent": {
+     "type": "STRING",
+     "description": "did the makers mean it: intended, convenience, or as assessed"
+    },
+    "intent_basis": {
+     "type": "STRING",
+     "description": "why intent has its value: default from the kind, or assessed"
+    }
+   }
+  },
+  "Claim": {
+   "label": "Claim",
+   "labels": {
+    "identifier": "Claim",
+    "optional": [
+     "Review"
+    ]
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "url": {
+     "type": "STRING",
+     "description": "where it is: the wiki page at its revision, a Gow and Crowe file, a Wikidata item, or a review's evidence (a page or clip)"
+    },
+    "section": {
+     "type": "STRING",
+     "description": "the heading or page it sits under"
+    },
+    "quote": {
+     "type": "STRING",
+     "description": "the wiki sentence it was read from (CC BY-SA); empty for Gow and Crowe"
+    },
+    "quote_context": {
+     "type": "STRING",
+     "description": "the sentence before, where the quote alone does not name both works"
+    },
+    "kind": {
+     "type": "STRING",
+     "description": "what it asserts as read: westphall, lineage, brand, complication, disputed, non-westphall, other or unknown; for a review, confirm, correct or reject"
+    },
+    "connection_type": {
+     "type": "STRING",
+     "description": "the wiki's type of connection, from the heading it sits under"
+    },
+    "reviewer": {
+     "type": "STRING",
+     "description": ":Review only: the reviewer's GitHub handle"
+    },
+    "evidence_sha256": {
+     "type": "STRING",
+     "description": "the hash of the evidence at url, where captured"
+    }
+   }
+  },
+  "Source": {
+   "label": "Source",
+   "labels": {
+    "identifier": "Source",
+    "optional": []
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "title": {
+     "type": "STRING",
+     "description": "its title"
+    },
+    "author": {
+     "type": "STRING",
+     "description": "who made it"
+    },
+    "licence": {
+     "type": "STRING",
+     "description": "its licence"
+    },
+    "licence_url": {
+     "type": "STRING",
+     "description": "the licence's text"
+    },
+    "url": {
+     "type": "STRING",
+     "description": "where it is"
+    },
+    "captured": {
+     "type": "STRING",
+     "description": "when it was captured"
+    },
+    "used_for": {
+     "type": "STRING",
+     "description": "what this data takes from it"
+    }
+   }
+  },
+  "Step": {
+   "label": "Step",
+   "labels": {
+    "identifier": "Step",
+    "optional": []
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "method": {
+     "type": "STRING",
+     "description": "script, model, reading or review"
+    },
+    "detail": {
+     "type": "STRING",
+     "description": "the rule, the model or the reading"
+    },
+    "description": {
+     "type": "STRING",
+     "description": "what it did"
+    },
+    "rows_made": {
+     "type": "INTEGER",
+     "description": "how many rows it made"
+    },
+    "commit": {
+     "type": "STRING",
+     "description": "the commit that recorded its results"
+    },
+    "started": {
+     "type": "STRING",
+     "description": "when it started"
+    },
+    "ended": {
+     "type": "STRING",
+     "description": "when it ended"
+    },
+    "prompt_sha256": {
+     "type": "STRING",
+     "description": "for a model run or reading, the hash of its instructions"
+    },
+    "results_sha256": {
+     "type": "STRING",
+     "description": "the hash of its results"
+    }
+   }
+  },
+  "Release": {
+   "label": "Release",
+   "labels": {
+    "identifier": "Release",
+    "optional": []
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "name": {
+     "type": "STRING",
+     "description": "the release name, westphall-<commit>"
+    },
+    "commit": {
+     "type": "STRING",
+     "description": "the build's commit"
+    },
+    "licence": {
+     "type": "STRING",
+     "description": "the licence"
+    },
+    "licence_url": {
+     "type": "STRING",
+     "description": "the licence's text"
+    },
+    "attribution": {
+     "type": "STRING",
+     "description": "the attribution the licence asks for"
+    },
+    "changes": {
+     "type": "STRING",
+     "description": "the changes made to the sources, as the licence asks"
+    }
+   }
+  },
+  "Question": {
+   "label": "Question",
+   "labels": {
+    "identifier": "Question",
+    "optional": []
+   },
+   "properties": {
+    "urn": {
+     "type": "STRING",
+     "description": "this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
+     "key": true
+    },
+    "asks": {
+     "type": "STRING",
+     "description": "the question, in words"
+    },
+    "topic": {
+     "type": "STRING",
+     "description": "what kind: wikidata match, episode match, identity, kind, …"
+    },
+    "options": {
+     "type": "LIST<STRING>",
+     "description": "answers to choose from, where there are some (Wikidata URNs, best first)"
+    },
+    "option_labels": {
+     "type": "LIST<STRING>",
+     "description": "their labels"
+    },
+    "option_notes": {
+     "type": "LIST<STRING>",
+     "description": "what tells them apart: description, year, score"
+    },
+    "raised": {
+     "type": "STRING",
+     "description": "when it was raised"
+    }
+   }
+  }
+ },
+ "relationships": {
+  "PRESENTS_Occurrence_Figment": {
+   "type": "PRESENTS",
+   "from": {
+    "node": "Occurrence"
+   },
+   "to": {
+    "node": "Figment"
+   },
+   "properties": {}
+  },
+  "ORIGINATES_Work_Figment": {
+   "type": "ORIGINATES",
+   "from": {
+    "node": "Work"
+   },
+   "to": {
+    "node": "Figment"
+   },
+   "properties": {}
+  },
+  "CONTAINS_Episode_Occurrence": {
+   "type": "CONTAINS",
+   "from": {
+    "node": "Episode"
+   },
+   "to": {
+    "node": "Occurrence"
+   },
+   "properties": {
+    "as_written": {
+     "type": "STRING",
+     "description": "the episode as the claim writes it"
+    },
+    "match": {
+     "type": "STRING",
+     "description": "how it was matched: auto, read, parts (a story in several episodes) or found (the claim named none)"
+    }
+   }
+  },
+  "HAS_PART_Work_Episode": {
+   "type": "HAS_PART",
+   "from": {
+    "node": "Work"
+   },
+   "to": {
+    "node": "Episode"
+   },
+   "properties": {}
+  },
+  "ASSERTS_Claim_Occurrence": {
+   "type": "ASSERTS",
+   "from": {
+    "node": "Claim"
+   },
+   "to": {
+    "node": "Occurrence"
+   },
+   "properties": {
+    "mode": {
+     "type": "STRING",
+     "description": "how this claim says the figment occurs (it may disagree with other claims)"
+    },
+    "role": {
+     "type": "STRING",
+     "description": "the role this claim gives"
+    },
+    "derivation": {
+     "type": "STRING",
+     "description": "the derivation this claim gives"
+    },
+    "basis": {
+     "type": "STRING",
+     "description": "why it was read so"
+    },
+    "field": {
+     "type": "STRING",
+     "description": "for a review that corrects: the property corrected"
+    },
+    "value": {
+     "type": "STRING",
+     "description": "the corrected value"
+    }
+   }
+  },
+  "FROM_Claim_Source": {
+   "type": "FROM",
+   "from": {
+    "node": "Claim"
+   },
+   "to": {
+    "node": "Source"
+   },
+   "properties": {}
+  },
+  "MADE_BY_Claim_Step": {
+   "type": "MADE_BY",
+   "from": {
+    "node": "Claim"
+   },
+   "to": {
+    "node": "Step"
+   },
+   "properties": {
+    "stage": {
+     "type": "STRING",
+     "description": "extraction (taking the statement from the text) or reading (what it asserts)"
+    }
+   }
+  },
+  "RECORDED_IN_Step_Release": {
+   "type": "RECORDED_IN",
+   "from": {
+    "node": "Step"
+   },
+   "to": {
+    "node": "Release"
+   },
+   "properties": {}
+  },
+  "CONTAINS_Work_Occurrence": {
+   "type": "CONTAINS",
+   "from": {
+    "node": "Work"
+   },
+   "to": {
+    "node": "Occurrence"
+   },
+   "properties": {}
+  },
+  "CONTESTS_Claim_Claim": {
+   "type": "CONTESTS",
+   "from": {
+    "node": "Claim"
+   },
+   "to": {
+    "node": "Claim"
+   },
+   "properties": {
+    "why": {
+     "type": "STRING",
+     "description": "what it disputes: a bad reading, a wrong episode, …"
+    }
+   }
+  },
+  "ANSWERS_Claim_Question": {
+   "type": "ANSWERS",
+   "from": {
+    "node": "Claim"
+   },
+   "to": {
+    "node": "Question"
+   },
+   "properties": {}
+  },
+  "RAISED_ON_Question_Work": {
+   "type": "RAISED_ON",
+   "from": {
+    "node": "Question"
+   },
+   "to": {
+    "node": "Work"
+   },
+   "properties": {}
+  },
+  "RAISED_ON_Question_Occurrence": {
+   "type": "RAISED_ON",
+   "from": {
+    "node": "Question"
+   },
+   "to": {
+    "node": "Occurrence"
+   },
+   "properties": {}
+  },
+  "RAISED_ON_Question_Figment": {
+   "type": "RAISED_ON",
+   "from": {
+    "node": "Question"
+   },
+   "to": {
+    "node": "Figment"
+   },
+   "properties": {}
+  },
+  "RAISES_Claim_Question": {
+   "type": "RAISES",
+   "from": {
+    "node": "Claim"
+   },
+   "to": {
+    "node": "Question"
+   },
+   "properties": {}
+  },
+  "MEMBER_OF_Figment_Figment": {
+   "type": "MEMBER_OF",
+   "from": {
+    "node": "Figment"
+   },
+   "to": {
+    "node": "Figment"
+   },
+   "properties": {
+    "basis": {
+     "type": "STRING",
+     "description": "why the member is of the group, as read"
+    }
+   }
+  }
+ }
+}

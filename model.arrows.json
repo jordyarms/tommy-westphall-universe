@@ -69,13 +69,17 @@
         "Series",
         "Miniseries",
         "WebSeries",
-        "TVSpecial"
+        "TVSpecial",
+        "UnsoldPilot",
+        "Literature",
+        "Comic",
+        "Collection"
       ],
       "properties": {
         "urn": "string | this node's own stable URN (urn:westphall:…); the only id of ours, and never a reference",
         "title": "string | title of the work as the sources give it",
         "year": "integer | earliest year on its Wikidata item (publication, start or inception)",
-        "form_from": "string | where its form labels came from: wiki category or wikidata",
+        "form_from": "string | where its form labels came from: wiki category, wikidata class, or reading (the claim text, or the wiki page it is on, says it)",
         "traits": "list | animated, part animated, anthology, reality or sketch comedy, from Wikidata; empty means not known, not none",
         "on_wiki": "boolean | it has its own page on the wiki",
         "wiki_url": "string | its page on the wiki",
@@ -160,6 +164,7 @@
         "Prop",
         "Footage",
         "Performance",
+        "Adaptation",
         "Carried"
       ],
       "properties": {
@@ -428,6 +433,24 @@
       "toId": "n2",
       "type": "RAISED_ON",
       "properties": {},
+      "style": {}
+    },
+    {
+      "id": "r10",
+      "fromId": "n4",
+      "toId": "n8",
+      "type": "RAISES",
+      "properties": {},
+      "style": {}
+    },
+    {
+      "id": "r11",
+      "fromId": "n2",
+      "toId": "n2",
+      "type": "MEMBER_OF",
+      "properties": {
+        "basis": "string | why the member is of the group, as read"
+      },
       "style": {}
     }
   ]

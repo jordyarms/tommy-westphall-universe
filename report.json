@@ -1,89 +1,110 @@
 {
  "files": {
-  "nodes/work.csv": 4758,
-  "nodes/episode.csv": 1997,
-  "nodes/figment.csv": 3925,
-  "nodes/occurrence.csv": 11519,
-  "nodes/claim.csv": 11754,
+  "nodes/work.csv": 4671,
+  "nodes/episode.csv": 1932,
+  "nodes/figment.csv": 3716,
+  "nodes/occurrence.csv": 11119,
+  "nodes/claim.csv": 11244,
   "nodes/source.csv": 7,
-  "nodes/step.csv": 28,
+  "nodes/step.csv": 33,
   "nodes/release.csv": 1,
-  "nodes/question.csv": 1052,
-  "edges/asserts.csv": 23105,
-  "edges/contains.csv": 11599,
-  "edges/from.csv": 11754,
-  "edges/has_part.csv": 1997,
-  "edges/made_by.csv": 23112,
-  "edges/originates.csv": 3346,
-  "edges/presents.csv": 11519,
-  "edges/raised_on.csv": 1246,
-  "edges/recorded_in.csv": 28
+  "nodes/question.csv": 1038,
+  "edges/asserts.csv": 22479,
+  "edges/contains.csv": 11199,
+  "edges/from.csv": 11244,
+  "edges/has_part.csv": 1932,
+  "edges/made_by.csv": 22062,
+  "edges/member_of.csv": 28,
+  "edges/originates.csv": 3337,
+  "edges/presents.csv": 11119,
+  "edges/raised_on.csv": 1254,
+  "edges/raises.csv": 292,
+  "edges/recorded_in.csv": 33
+ },
+ "works read": {
+  "not a work": 1,
+  "the same as": 1,
+  "year": 1
+ },
+ "wikidata matches read": {
+  "a shared candidate read as this work's item": 13
  },
  "wikidata matches dropped (automatic, to an episode, company, list, literary work or meteor shower)": {
-  "works": 17,
-  "read as the wrong item": 1
+  "read as the wrong item": 2,
+  "works": 16
  },
  "work forms": {
-  "no form known": 199,
+  "no form known": 101,
+  "read from the claim text or its wiki page": 101,
   "from the Wikidata item's class": 7,
   "from type, no format": 1
  },
  "work years": {
-  "from the Wikidata item, where the release had none": 4,
+  "from the Wikidata item, where the release had none": 15,
   "item year disagrees with the title's, not taken": 1
+ },
+ "work ids removed by reading (held by another work)": {
+  "urns": 4
  },
  "work formats with no label": {
   "television (unspecified)": 6,
   "television pilot": 1
  },
- "work ids removed by reading (held by another work)": {
-  "urns": 3
+ "works added by reading": {
+  "a figment's first appearance, from Wikidata": 21
+ },
+ "episodes read": {
+  "is": 15,
+  "not one episode": 49,
+  "the same as": 13
  },
  "episodes": {
   "stories in parts, split": 26,
-  "dropped: nothing occurs in it": 58
+  "dropped: nothing occurs in it": 61
  },
  "figments merged": {
   "claim-scoped: same name, kind and works": 93,
-  "read as the same (same name, home and kind)": 107
+  "read as the same (same name, home and kind)": 347
  },
  "figments labelled by reading": {
-  "Universe": 40,
-  "Organization": 10,
-  "Concept": 47,
+  "Universe": 35,
+  "Organization": 9,
+  "Concept": 43,
   "Brand": 12,
-  "Character": 74,
-  "Object": 7,
+  "Character": 40,
   "Event": 29,
-  "Place": 6,
+  "Place": 7,
+  "Object": 8,
   "Event;Nonfiction": 6,
-  "Person;Nonfiction": 2,
+  "Person;Nonfiction": 3,
   "Brand;Nonfiction": 4,
   "ConceptDesign": 1
  },
  "figments with no kind label": {
-  "not a figment (its claims name works but no figment)": 114,
-  "unsettled by reading": 14
- },
- "figments not recorded (read)": {
-  "a performer (not recorded)": 22,
-  "an author or studio (analysis only)": 20
+  "not a figment (its claims name works but no figment)": 115,
+  "unsettled by reading": 10
  },
  "figments relabelled by reading": {
-  "Character": 20,
-  "Object": 2,
-  "Organization": 3,
-  "Character;Nonfiction": 15,
+  "Brand": 16,
+  "Character": 38,
+  "Event": 3,
+  "Organization": 11,
+  "Object": 5,
+  "Character;Nonfiction": 10,
   "Person;Nonfiction": 2,
-  "Brand": 5,
-  "Place": 1,
-  "Concept": 1,
-  "Event": 1
+  "Place": 2,
+  "Concept": 3
+ },
+ "figments not recorded (read)": {
+  "a performer (not recorded)": 27,
+  "an author or studio (analysis only)": 20
  },
  "figment homes by reading": {
-  "the extraction's home replaced": 5,
-  "applied": 104,
-  "not applied: already has a home": 22
+  "the extraction's home replaced": 64,
+  "applied": 173,
+  "not applied: already has a home": 30,
+  "not applied: figment or work gone": 37,
+  "a further home (its first appearance)": 29
  },
  "figments from not-works": {
   "thing": 20,
@@ -92,31 +113,56 @@
   "franchise": 1
  },
  "figments made by a re-pointing reading": {
-  "Character": 4
+  "Character": 5
  },
  "appearances re-pointed by reading": {
-  "re-pointed, with an occurrence in the speaker's work": 7
+  "re-pointed, with an occurrence in the speaker's work": 12
+ },
+ "appearances split by reading": {
+  "a named character's appearance": 76,
+  "group appearance replaced by its named characters": 42
+ },
+ "figments made by a split reading": {
+  "Character": 4
+ },
+ "figments made from TVmaze guest characters": {
+  "characters": 72
+ },
+ "appearances from TVmaze guest characters": {
+  "named characters' appearances": 134
  },
  "occurrences excluded": {
-  "its figment was read as no figment: a Question asks what connects the works": 259,
+  "its figment was read as no figment: a Question asks what connects the works": 261,
   "author (analysis only)": 86,
-  "in a home read as wrong, and not there": 1,
-  "its figment was read as a performer (not recorded)": 50,
+  "in a home read as wrong, and not there": 5,
+  "its figment was read as a performer (not recorded)": 62,
   "in a name read as not a work": 35,
   "its figment was read as an author or studio (analysis only)": 44,
-  "read as not there": 8,
-  "read as not recorded": 1,
+  "read as not there": 15,
+  "read as not recorded": 4,
   "... of which in one work only (no question)": 7
  },
  "occurrences in a home read as wrong, kept as a guest's": {
-  "occurrences": 4
+  "occurrences": 52
+ },
+ "homes": {
+  "a work originating a nonfiction figment: dropped": 99
+ },
+ "homes from the home role": {
+  "several works: left without a home": 45,
+  "one work: at home there": 106
  },
  "occurrences in the figment's home, as Appearance (the mode is the other work's)": {
-  "home work": 2774,
-  "home role, no home work": 462
+  "home work": 2926,
+  "home role, no home work": 369
  },
- "occurrence modes with no label": {
-  "other": 128
+ "occurrences labelled by reading": {
+  "Adaptation": 87,
+  "Appearance": 308,
+  "Mention": 36,
+  "Prop": 93,
+  "Footage": 6,
+  "Performance": 1
  },
  "occurrences of a named universe, carried": {
   "prop_or_logo": 66,
@@ -124,24 +170,24 @@
   "in_character": 15,
   "mentioned": 4
  },
- "occurrences labelled by reading": {
-  "Mention": 11,
-  "Appearance": 89,
-  "Prop": 5,
-  "Footage": 1
+ "occurrence modes with no label": {
+  "other": 18
  },
  "occurrences": {
-  "appearances kept": 9903,
-  "merged into another (same figment and work or episode)": 828
+  "appearances kept": 10048,
+  "merged into another (same figment and work or episode)": 1281
  },
  "lineage": {
-  "no direction: the earlier work as the original": 831,
-  "no direction or year order: both originate the universe": 68,
-  "works in a cycle of lineage": 63,
+  "kind read again (model/readings4/lineage.csv)": 17,
+  "added where a quote states it (model/readings4/lineage.csv)": 10,
+  "no direction: the earlier work as the original": 829,
+  "no direction or year order: both originate the universe": 67,
+  "works in a cycle of lineage": 0,
   "universes with more than three co-origins, named for one and a count": 3,
-  "immediate parent not kept (the parent has a parent of its own)": 679
+  "immediate parent not kept (the parent has a parent of its own)": 604
  },
  "lineage excluded": {
+  "read as stating no lineage (model/readings4/lineage.csv)": 19,
   "fewer than two works": 2,
   "the same work at both ends": 3,
   "new canon with no direction or year order": 3,
@@ -151,41 +197,66 @@
   "character already occurs in the new work": 21,
   "lineage not kept or with no direction": 6
  },
+ "claims": {
+  "split by reading step": 123,
+  "one statement written as several claims: merged": 717
+ },
  "asserts": {
-  "to an occurrence": 15761,
-  "to a universe's occurrences": 3104
+  "to an occurrence": 15901,
+  "to a universe's occurrences": 3094,
+  "the quote does not say how (a bare list entry)": 1996
  },
  "asserts excluded": {
-  "its appearance was excluded": 579,
-  "its lineage was excluded": 12
- },
- "claims": {
-  "split by reading step": 50
+  "its appearance was excluded": 654,
+  "its lineage was excluded": 32
  },
  "wikidata lineage": {
-  "claims": 546
+  "claims": 480,
+  "read as the order of release, not lineage: a question": 66,
+  "read as one work carrying on the other": 21
  },
  "questions": {
+  "lineage (Wikidata's follows read as the order of release)": 44,
   "wikidata match": 848,
-  "wikidata match (an automatic match to an episode, company, list, literary work or meteor shower was dropped)": 18,
+  "wikidata match (an automatic match to an episode, company, list, literary work or meteor shower was dropped)": 17,
   "what connects (a claim names both works, no figment)": 87,
-  "what connects (a claim names the works, read as no figment)": 94,
-  "what figment (a reading left it unsettled)": 5
+  "what connects (a figment read as not in a work it speaks of)": 5,
+  "what connects (a claim names the works, read as no figment)": 94
+ },
+ "figment ids from Wikidata": {
+  "held id read as the wrong item: removed": 20,
+  "read": 25,
+  "Brand": 9,
+  "Character": 72,
+  "read as the wrong item": 10,
+  "Object": 6,
+  "Place": 28
+ },
+ "members": {
+  "figment of a group figment": 28
+ },
+ "questions raised from claims": {
+  "with claims": 186
  },
  "questions not raised": {
-  "a figment read as not in a work it speaks of, and another figment connects the works": 8
+  "a figment read as not in a work it speaks of, and another figment connects the works": 9
  },
  "figments dropped (nothing presents them, no home)": {
-  "claim": 66,
-  "name": 56,
+  "claim": 71,
+  "name": 60,
   "home work": 1,
   "named where a work was expected": 40
  },
  "reviews": {
   "rows": 0
  },
+ "works left out": {
+  "nothing occurs in them or comes from them": 106,
+  "their episodes": 0,
+  "questions raised only on them": 57
+ },
  "checks": {
-  "occurrences": 11519,
+  "occurrences": 11119,
   "occurrences not presenting exactly one figment": 0,
   "occurrences with no container": 0,
   "occurrences no claim asserts": 0
@@ -193,54 +264,61 @@
  "relate": {
   "check": false,
   "store": "westphall.rl",
-  "nodes": 35041,
-  "relationships": 87706,
+  "nodes": 33761,
+  "relationships": 84979,
   "nodes_by_label": {
-   "Appearance": 5384,
-   "Brand": 254,
-   "Carried": 1875,
-   "Character": 2015,
-   "Claim": 11754,
-   "Concept": 48,
+   "Adaptation": 87,
+   "Appearance": 5359,
+   "Brand": 260,
+   "Carried": 1796,
+   "Character": 1893,
+   "Claim": 11244,
+   "Collection": 2,
+   "Comic": 10,
+   "Concept": 46,
    "ConceptDesign": 1,
    "DirectToVideo": 30,
-   "Episode": 1997,
-   "Event": 36,
-   "Figment": 3925,
-   "Film": 2857,
-   "Footage": 24,
-   "Mention": 1063,
+   "Episode": 1932,
+   "Event": 38,
+   "Figment": 3716,
+   "Film": 2866,
+   "Footage": 28,
+   "Literature": 9,
+   "Mention": 968,
    "Miniseries": 44,
-   "Nonfiction": 184,
-   "Object": 427,
-   "Occurrence": 11519,
-   "Organization": 13,
-   "Performance": 6,
+   "Nonfiction": 159,
+   "Object": 397,
+   "Occurrence": 11119,
+   "Organization": 20,
+   "Performance": 7,
    "Person": 29,
-   "Place": 357,
-   "Prop": 2409,
-   "Question": 1052,
+   "Place": 329,
+   "Prop": 2249,
+   "Question": 1038,
    "Release": 1,
    "Series": 1697,
-   "ShortFilm": 92,
+   "ShortFilm": 89,
    "Source": 7,
-   "Step": 28,
-   "TVFilm": 314,
-   "TVSpecial": 2,
-   "Universe": 740,
-   "WebSeries": 3,
-   "Work": 4758
+   "Step": 33,
+   "TVFilm": 332,
+   "TVSpecial": 3,
+   "Universe": 703,
+   "UnsoldPilot": 5,
+   "WebSeries": 6,
+   "Work": 4671
   },
   "relationships_by_type": {
-   "ASSERTS": 23105,
-   "CONTAINS": 11599,
-   "FROM": 11754,
-   "HAS_PART": 1997,
-   "MADE_BY": 23112,
-   "ORIGINATES": 3346,
-   "PRESENTS": 11519,
-   "RAISED_ON": 1246,
-   "RECORDED_IN": 28
+   "ASSERTS": 22479,
+   "CONTAINS": 11199,
+   "FROM": 11244,
+   "HAS_PART": 1932,
+   "MADE_BY": 22062,
+   "MEMBER_OF": 28,
+   "ORIGINATES": 3337,
+   "PRESENTS": 11119,
+   "RAISED_ON": 1254,
+   "RAISES": 292,
+   "RECORDED_IN": 33
   },
   "indexes": [],
   "schema": [
@@ -764,6 +842,27 @@
    },
    {
     "kind": "relationships",
+    "tag": "MEMBER_OF",
+    "files": [
+     "edges/member_of.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     },
+     {
+      "name": "basis",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
     "tag": "ORIGINATES",
     "files": [
      "edges/originates.csv"
@@ -815,6 +914,23 @@
    },
    {
     "kind": "relationships",
+    "tag": "RAISES",
+    "files": [
+     "edges/raises.csv"
+    ],
+    "columns": [
+     {
+      "name": ":START_ID()",
+      "type": "string"
+     },
+     {
+      "name": ":END_ID()",
+      "type": "string"
+     }
+    ]
+   },
+   {
+    "kind": "relationships",
     "tag": "RECORDED_IN",
     "files": [
      "edges/recorded_in.csv"
@@ -836,11 +952,17 @@
    "rows": [],
    "truncated": false
   },
-  "elapsed_ms": 229,
-  "peak_rss_bytes": 34209792
+  "elapsed_ms": 261,
+  "peak_rss_bytes": 34865152
  },
  "lists": {
   "dropped wikidata matches": [
+   [
+    "u3c4d773141c6",
+    "Absolutely Fabulous: 20th Anniversary",
+    "Q56275554",
+    "Q13406463"
+   ],
    [
     "ubc58eff785da",
     "Bleeding Hearts",
@@ -912,12 +1034,6 @@
     "Open House",
     "Q2919720",
     "Q21191270"
-   ],
-   [
-    "w7153",
-    "Paramount+",
-    "Q159846",
-    "Q1762059;Q2537117;Q368290"
    ],
    [
     "u8f3afcd3fae9",
@@ -1049,6 +1165,10 @@
     "author"
    ],
    [
+    "a0953478b240b",
+    "home read as wrong, and not there"
+   ],
+   [
     "a099f71dd95a3",
     "no figment"
    ],
@@ -1121,6 +1241,10 @@
     "author"
    ],
    [
+    "a12db85ec13af",
+    "read as not there"
+   ],
+   [
     "a133ae0c1cee3",
     "not recorded: an author or studio (analysis only)"
    ],
@@ -1155,6 +1279,10 @@
    [
     "a153d085bfd81",
     "not recorded: an author or studio (analysis only)"
+   ],
+   [
+    "a15856658b41a",
+    "home read as wrong, and not there"
    ],
    [
     "a15bb8830871b",
@@ -1265,6 +1393,10 @@
     "author"
    ],
    [
+    "a24c573dce173",
+    "no figment"
+   ],
+   [
     "a25a1fc1dfa4e",
     "not recorded: an author or studio (analysis only)"
    ],
@@ -1333,6 +1465,10 @@
     "no figment"
    ],
    [
+    "a29d8894eb7c0",
+    "read as not recorded"
+   ],
+   [
     "a29da952d60a0",
     "author"
    ],
@@ -1347,6 +1483,10 @@
    [
     "a2d410baf8bb5",
     "no figment"
+   ],
+   [
+    "a2d5ce5b50021",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a2e0a1a910bec",
@@ -1541,6 +1681,10 @@
     "no figment"
    ],
    [
+    "a45c782fd615f",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a46165021d275",
     "no figment"
    ],
@@ -1551,6 +1695,10 @@
    [
     "a46f278405eb1",
     "not a work: New York Star"
+   ],
+   [
+    "a4730a36de7b3",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a474753195b2a",
@@ -1570,6 +1718,10 @@
    ],
    [
     "a49c49ac0f75e",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a4a0d3dcda545",
     "not recorded: a performer (not recorded)"
    ],
    [
@@ -1629,6 +1781,10 @@
     "no figment"
    ],
    [
+    "a4e5157fca0dd",
+    "home read as wrong, and not there"
+   ],
+   [
     "a4e74a986fd01",
     "no figment"
    ],
@@ -1647,6 +1803,10 @@
    [
     "a506aba249f64",
     "no figment"
+   ],
+   [
+    "a51351e67d837",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a51acbd99df0b",
@@ -1821,6 +1981,10 @@
     "no figment"
    ],
    [
+    "a649da31583ec",
+    "read as not recorded"
+   ],
+   [
     "a65fa5cb36361",
     "author"
    ],
@@ -1977,6 +2141,10 @@
     "not recorded: an author or studio (analysis only)"
    ],
    [
+    "a78058996347f",
+    "read as not there"
+   ],
+   [
     "a794b61368f6b",
     "no figment"
    ],
@@ -1997,8 +2165,16 @@
     "no figment"
    ],
    [
+    "a7c07a4a3416e",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a7cd4b8e99de9",
     "not a work: Delta Glen"
+   ],
+   [
+    "a7cfd050732aa",
+    "home read as wrong, and not there"
    ],
    [
     "a7d749dd0e738",
@@ -2027,6 +2203,10 @@
    [
     "a7ff86089412b",
     "not recorded: a performer (not recorded)"
+   ],
+   [
+    "a80c302c9d750",
+    "read as not there"
    ],
    [
     "a811b8a97ad67",
@@ -2101,6 +2281,10 @@
     "no figment"
    ],
    [
+    "a8a5b8c2a37aa",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "a8b654a8f6ad0",
     "no figment"
    ],
@@ -2133,6 +2317,10 @@
     "no figment"
    ],
    [
+    "a917d0b8dc9eb",
+    "read as not there"
+   ],
+   [
     "a9223e333ac01",
     "no figment"
    ],
@@ -2153,12 +2341,20 @@
     "no figment"
    ],
    [
+    "a94c568e8c3fc",
+    "read as not recorded"
+   ],
+   [
     "a94dd3adf7357",
     "no figment"
    ],
    [
     "a951e39dd8194",
     "no figment"
+   ],
+   [
+    "a952db07228ca",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "a96e2d6f95456",
@@ -2257,6 +2453,14 @@
     "no figment"
    ],
    [
+    "aa60e5617a430",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
+    "aa618044927b9",
+    "read as not there"
+   ],
+   [
     "aa6e2d6d6f1e7",
     "author"
    ],
@@ -2325,6 +2529,10 @@
     "not recorded: a performer (not recorded)"
    ],
    [
+    "aaeb548f87473",
+    "not recorded: a performer (not recorded)"
+   ],
+   [
     "aaf4484f964ed",
     "no figment"
    ],
@@ -2347,6 +2555,10 @@
    [
     "ab158d786d9b2",
     "no figment"
+   ],
+   [
+    "ab2b2e98fd199",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "ab2d2a042b632",
@@ -2405,6 +2617,10 @@
     "not a work: Oceanic Airlines"
    ],
    [
+    "ab9e21c5cf84a",
+    "read as not there"
+   ],
+   [
     "abb485074162f",
     "author"
    ],
@@ -2423,6 +2639,10 @@
    [
     "abc57c25fbef3",
     "no figment"
+   ],
+   [
+    "abc9b34da07f6",
+    "not recorded: a performer (not recorded)"
    ],
    [
     "abd649e94f9ad",
@@ -2621,6 +2841,10 @@
     "not a work: Max Lopez"
    ],
    [
+    "ad7fa2fef6ccf",
+    "read as not there"
+   ],
+   [
     "ad850a18d8161",
     "not a work: Ernie"
    ],
@@ -2658,6 +2882,10 @@
    ],
    [
     "adde5482e9bce",
+    "no figment"
+   ],
+   [
+    "ade26db060072",
     "no figment"
    ],
    [
@@ -2927,452 +3155,56 @@
   ],
   "occurrences with no label": [
    [
-    "urn:westphall:occurrence:a004e97881c4a",
-    "a004e97881c4a"
-   ],
-   [
-    "urn:westphall:occurrence:a027fa27fd5cd",
-    "a027fa27fd5cd"
-   ],
-   [
     "urn:westphall:occurrence:a031535e1e865",
     "a031535e1e865"
-   ],
-   [
-    "urn:westphall:occurrence:ac3fee4b23a48",
-    "a05cbf9cae25f;a9aab6e91e460"
-   ],
-   [
-    "urn:westphall:occurrence:a086447c2e0cd",
-    "a086447c2e0cd"
-   ],
-   [
-    "urn:westphall:occurrence:a09b5cd272427",
-    "a09b5cd272427"
-   ],
-   [
-    "urn:westphall:occurrence:aab2011f5e900",
-    "a0ae49e332f22;a3d0aef23ba12"
-   ],
-   [
-    "urn:westphall:occurrence:a0b4ce38cb27c",
-    "a0b4ce38cb27c"
-   ],
-   [
-    "urn:westphall:occurrence:a0c48857713e9",
-    "a0c48857713e9"
    ],
    [
     "urn:westphall:occurrence:a0d74e5e5761d",
     "a0d74e5e5761d"
    ],
    [
-    "urn:westphall:occurrence:a123e3693ef5f",
-    "a123e3693ef5f"
-   ],
-   [
-    "urn:westphall:occurrence:a1863d887d90d",
-    "a1863d887d90d"
-   ],
-   [
-    "urn:westphall:occurrence:a1ce683826bda",
-    "a1ce683826bda"
-   ],
-   [
-    "urn:westphall:occurrence:a204dd754695d",
-    "a204dd754695d"
-   ],
-   [
     "urn:westphall:occurrence:a22c49158af99",
     "a22c49158af99"
-   ],
-   [
-    "urn:westphall:occurrence:a284a4580cfef",
-    "a284a4580cfef"
-   ],
-   [
-    "urn:westphall:occurrence:a2b502f4fd39d",
-    "a2b502f4fd39d"
-   ],
-   [
-    "urn:westphall:occurrence:a2b72a5998e0f",
-    "a2b72a5998e0f"
-   ],
-   [
-    "urn:westphall:occurrence:a2bf4e7e14e83",
-    "a2bf4e7e14e83"
-   ],
-   [
-    "urn:westphall:occurrence:a2dc3929d634c",
-    "a2dc3929d634c"
-   ],
-   [
-    "urn:westphall:occurrence:a30961e302e21",
-    "a30961e302e21"
-   ],
-   [
-    "urn:westphall:occurrence:a30accf122dc3",
-    "a30accf122dc3"
-   ],
-   [
-    "urn:westphall:occurrence:a30cc0ad94816",
-    "a30cc0ad94816"
-   ],
-   [
-    "urn:westphall:occurrence:a32e8f8a96797",
-    "a32e8f8a96797"
-   ],
-   [
-    "urn:westphall:occurrence:a3ced6efac30c",
-    "a3ced6efac30c"
    ],
    [
     "urn:westphall:occurrence:a3e1ad2756198",
     "a3e1ad2756198"
    ],
    [
-    "urn:westphall:occurrence:a3eb3a63d8773",
-    "a3eb3a63d8773"
-   ],
-   [
-    "urn:westphall:occurrence:a3fe4d3701fd1",
-    "a3fe4d3701fd1"
-   ],
-   [
-    "urn:westphall:occurrence:a3fea88abc386",
-    "a3fea88abc386"
-   ],
-   [
-    "urn:westphall:occurrence:a418a8134864d",
-    "a418a8134864d"
-   ],
-   [
-    "urn:westphall:occurrence:a41e5f65db859",
-    "a41e5f65db859"
-   ],
-   [
     "urn:westphall:occurrence:a4670d0cbe17e",
     "a4670d0cbe17e"
-   ],
-   [
-    "urn:westphall:occurrence:a472ffda8e2c6",
-    "a472ffda8e2c6"
-   ],
-   [
-    "urn:westphall:occurrence:a4795047b0744",
-    "a4795047b0744"
-   ],
-   [
-    "urn:westphall:occurrence:a4804b6ee95f6",
-    "a4804b6ee95f6"
    ],
    [
     "urn:westphall:occurrence:a4fdd0a62aa79",
     "a4fdd0a62aa79"
    ],
    [
-    "urn:westphall:occurrence:a516daa1c6523",
-    "a516daa1c6523"
-   ],
-   [
-    "urn:westphall:occurrence:a53e77865724a",
-    "a53e77865724a"
-   ],
-   [
-    "urn:westphall:occurrence:a5857ce2de411",
-    "a5857ce2de411"
-   ],
-   [
-    "urn:westphall:occurrence:a590451f5fd77",
-    "a590451f5fd77"
-   ],
-   [
-    "urn:westphall:occurrence:a617b1b6d950a",
-    "a617b1b6d950a"
-   ],
-   [
-    "urn:westphall:occurrence:a681732f23b34",
-    "a681732f23b34"
-   ],
-   [
-    "urn:westphall:occurrence:a6aa8463ec1e9",
-    "a6aa8463ec1e9"
-   ],
-   [
-    "urn:westphall:occurrence:a6f87ccd50fff",
-    "a6f87ccd50fff"
-   ],
-   [
-    "urn:westphall:occurrence:a73ff6b3666b4",
-    "a73ff6b3666b4"
-   ],
-   [
-    "urn:westphall:occurrence:a7574aa90d8ee",
-    "a7574aa90d8ee"
-   ],
-   [
-    "urn:westphall:occurrence:a77cb04ba9d7b",
-    "a77cb04ba9d7b"
-   ],
-   [
-    "urn:westphall:occurrence:a7b2b21fad48b",
-    "a7b2b21fad48b"
-   ],
-   [
-    "urn:westphall:occurrence:a7d384e2382e9",
-    "a7d384e2382e9"
-   ],
-   [
-    "urn:westphall:occurrence:a801e4b0d830f",
-    "a801e4b0d830f"
-   ],
-   [
-    "urn:westphall:occurrence:a831c18ef7d48",
-    "a831c18ef7d48"
-   ],
-   [
-    "urn:westphall:occurrence:a83afd7408a43",
-    "a83afd7408a43"
-   ],
-   [
     "urn:westphall:occurrence:a87790033e952",
     "a87790033e952"
-   ],
-   [
-    "urn:westphall:occurrence:a8834f0396927",
-    "a8834f0396927"
    ],
    [
     "urn:westphall:occurrence:a8b42212fc4e1",
     "a8b42212fc4e1"
    ],
    [
-    "urn:westphall:occurrence:a8cecf36d2dc7",
-    "a8cecf36d2dc7"
-   ],
-   [
-    "urn:westphall:occurrence:a8dd5c519a05a",
-    "a8dd5c519a05a"
-   ],
-   [
-    "urn:westphall:occurrence:a903d2b8872c9",
-    "a903d2b8872c9"
-   ],
-   [
-    "urn:westphall:occurrence:a90a00c8ea074",
-    "a90a00c8ea074"
-   ],
-   [
-    "urn:westphall:occurrence:a9778edb3986f",
-    "a9778edb3986f"
-   ],
-   [
-    "urn:westphall:occurrence:a9adc8827ad83",
-    "a9adc8827ad83"
-   ],
-   [
-    "urn:westphall:occurrence:a9d5b73137b7f",
-    "a9d5b73137b7f"
-   ],
-   [
-    "urn:westphall:occurrence:a9df383a3093d",
-    "a9df383a3093d"
-   ],
-   [
-    "urn:westphall:occurrence:a9f2d02ddb043",
-    "a9f2d02ddb043"
-   ],
-   [
-    "urn:westphall:occurrence:aa0c00e808c7d",
-    "aa0c00e808c7d"
-   ],
-   [
-    "urn:westphall:occurrence:aa2bf0cd518fa",
-    "aa2bf0cd518fa"
-   ],
-   [
-    "urn:westphall:occurrence:aa3eb51eeda3b",
-    "aa3eb51eeda3b"
-   ],
-   [
-    "urn:westphall:occurrence:aa75455e161ab",
-    "aa75455e161ab"
-   ],
-   [
     "urn:westphall:occurrence:aa9c17664d138",
     "aa9c17664d138"
-   ],
-   [
-    "urn:westphall:occurrence:aa9d61e81e79c",
-    "aa9d61e81e79c"
-   ],
-   [
-    "urn:westphall:occurrence:aabdbb014f4ec",
-    "aabdbb014f4ec"
-   ],
-   [
-    "urn:westphall:occurrence:aafc440284308",
-    "aafc440284308"
-   ],
-   [
-    "urn:westphall:occurrence:ab08fca7358ad",
-    "ab08fca7358ad"
-   ],
-   [
-    "urn:westphall:occurrence:ab1db082f7669",
-    "ab1db082f7669"
-   ],
-   [
-    "urn:westphall:occurrence:ab391d6fc3392",
-    "ab391d6fc3392"
-   ],
-   [
-    "urn:westphall:occurrence:ab6f864bdaf60",
-    "ab6f864bdaf60"
-   ],
-   [
-    "urn:westphall:occurrence:ab840b551a16f",
-    "ab840b551a16f"
-   ],
-   [
-    "urn:westphall:occurrence:aba76d451e264",
-    "aba76d451e264"
-   ],
-   [
-    "urn:westphall:occurrence:abcbfffe5b975",
-    "abcbfffe5b975"
-   ],
-   [
-    "urn:westphall:occurrence:ac083cba91e9c",
-    "ac083cba91e9c"
    ],
    [
     "urn:westphall:occurrence:ac1e166f258a7",
     "ac1e166f258a7"
    ],
    [
-    "urn:westphall:occurrence:ac247efda3b64",
-    "ac247efda3b64"
-   ],
-   [
-    "urn:westphall:occurrence:ac27a06674918",
-    "ac27a06674918"
-   ],
-   [
-    "urn:westphall:occurrence:ac6100cd146c9",
-    "ac6100cd146c9"
-   ],
-   [
-    "urn:westphall:occurrence:ac67dd97b56e5",
-    "ac67dd97b56e5"
-   ],
-   [
-    "urn:westphall:occurrence:ac938cb7a2423",
-    "ac938cb7a2423"
-   ],
-   [
-    "urn:westphall:occurrence:acc6c91f6faa4",
-    "acc6c91f6faa4"
-   ],
-   [
     "urn:westphall:occurrence:ad00c705dbaac",
     "ad00c705dbaac"
-   ],
-   [
-    "urn:westphall:occurrence:ad1087d27e628",
-    "ad1087d27e628"
-   ],
-   [
-    "urn:westphall:occurrence:ad2a49a947573",
-    "ad2a49a947573"
-   ],
-   [
-    "urn:westphall:occurrence:ad3e641f660b2",
-    "ad3e641f660b2"
-   ],
-   [
-    "urn:westphall:occurrence:ad3e7c662fac2",
-    "ad3e7c662fac2"
-   ],
-   [
-    "urn:westphall:occurrence:ad7b6c1830d85",
-    "ad7b6c1830d85"
-   ],
-   [
-    "urn:westphall:occurrence:ad97de4b81297",
-    "ad97de4b81297"
-   ],
-   [
-    "urn:westphall:occurrence:adb43e1304a97",
-    "adb43e1304a97"
-   ],
-   [
-    "urn:westphall:occurrence:addde3153c9ca",
-    "addde3153c9ca"
-   ],
-   [
-    "urn:westphall:occurrence:ade9b926b0532",
-    "ade9b926b0532"
    ],
    [
     "urn:westphall:occurrence:ae026850ca538",
     "ae026850ca538"
    ],
    [
-    "urn:westphall:occurrence:ae24547a4d478",
-    "ae24547a4d478"
-   ],
-   [
-    "urn:westphall:occurrence:ae30f4377249e",
-    "ae30f4377249e"
-   ],
-   [
-    "urn:westphall:occurrence:ae36732a437e4",
-    "ae36732a437e4"
-   ],
-   [
-    "urn:westphall:occurrence:ae3cf8eb9eb6a",
-    "ae3cf8eb9eb6a"
-   ],
-   [
-    "urn:westphall:occurrence:aeb2aa968f537",
-    "aeb2aa968f537"
-   ],
-   [
     "urn:westphall:occurrence:aec0913be3536",
     "aec0913be3536"
-   ],
-   [
-    "urn:westphall:occurrence:aedb0a62a99ac",
-    "aedb0a62a99ac"
-   ],
-   [
-    "urn:westphall:occurrence:af09bd39c3054",
-    "af09bd39c3054"
-   ],
-   [
-    "urn:westphall:occurrence:af101443a74d2",
-    "af101443a74d2"
-   ],
-   [
-    "urn:westphall:occurrence:af3b828ab834d",
-    "af3b828ab834d"
-   ],
-   [
-    "urn:westphall:occurrence:af3c46a9440d6",
-    "af3c46a9440d6"
-   ],
-   [
-    "urn:westphall:occurrence:afa8a88d062bb",
-    "afa8a88d062bb"
-   ],
-   [
-    "urn:westphall:occurrence:afb5b5d080a63",
-    "afb5b5d080a63"
-   ],
-   [
-    "urn:westphall:occurrence:afeeb7da71d99",
-    "afeeb7da71d99"
    ],
    [
     "urn:westphall:occurrence:affe5264248ec",
@@ -3380,6 +3212,82 @@
    ]
   ],
   "excluded lineage": [
+   [
+    "l0bb386af73e3",
+    "read as stating no lineage"
+   ],
+   [
+    "l122509e03331",
+    "read as stating no lineage"
+   ],
+   [
+    "l1e79865427fc",
+    "read as stating no lineage"
+   ],
+   [
+    "l253709d75828",
+    "read as stating no lineage"
+   ],
+   [
+    "l30d2bd067ce4",
+    "read as stating no lineage"
+   ],
+   [
+    "l316a55054bf1",
+    "read as stating no lineage"
+   ],
+   [
+    "l3b9061025b57",
+    "read as stating no lineage"
+   ],
+   [
+    "l41bf78ff3ec1",
+    "read as stating no lineage"
+   ],
+   [
+    "l4c477243ffb4",
+    "read as stating no lineage"
+   ],
+   [
+    "l53250c275e6d",
+    "read as stating no lineage"
+   ],
+   [
+    "l65dac95c3155",
+    "read as stating no lineage"
+   ],
+   [
+    "l666efb523464",
+    "read as stating no lineage"
+   ],
+   [
+    "l79e885cc066d",
+    "read as stating no lineage"
+   ],
+   [
+    "l83a5ba16434b",
+    "read as stating no lineage"
+   ],
+   [
+    "laa3b026d109d",
+    "read as stating no lineage"
+   ],
+   [
+    "lb76b5b3d62be",
+    "read as stating no lineage"
+   ],
+   [
+    "ld26bbe668423",
+    "read as stating no lineage"
+   ],
+   [
+    "ldeece5cfa2fc",
+    "read as stating no lineage"
+   ],
+   [
+    "le3d97c3541b6",
+    "read as stating no lineage"
+   ],
    [
     "l14875b316d6d",
     "fewer than two works"
@@ -3420,26 +3328,358 @@
     "le99afaee822f",
     "noncontiguous with no direction or year order"
    ]
+  ],
+  "works left out: nothing occurs in them or comes from them": [
+   [
+    "u02b55d17b229"
+   ],
+   [
+    "u0786496655e2"
+   ],
+   [
+    "u0a8b5472ea0c"
+   ],
+   [
+    "u0f249346e772"
+   ],
+   [
+    "u0f652e44182c"
+   ],
+   [
+    "u12fa4943978b"
+   ],
+   [
+    "u133b0913a6a1"
+   ],
+   [
+    "u1376af92b883"
+   ],
+   [
+    "u147c7be106ed"
+   ],
+   [
+    "u1609430322d2"
+   ],
+   [
+    "u16decb2ab3ab"
+   ],
+   [
+    "u18b7b1bdc5e7"
+   ],
+   [
+    "u1f927f440f0d"
+   ],
+   [
+    "u24765b4c90fc"
+   ],
+   [
+    "u25079fe249e1"
+   ],
+   [
+    "u2604dfc2112d"
+   ],
+   [
+    "u2797f5232665"
+   ],
+   [
+    "u27fa76f0c8db"
+   ],
+   [
+    "u29f48bc5bca0"
+   ],
+   [
+    "u2aaa93136d9c"
+   ],
+   [
+    "u2d02e0eb61e9"
+   ],
+   [
+    "u2f51ad4259eb"
+   ],
+   [
+    "u2fd58f778aae"
+   ],
+   [
+    "u33f49d21a35c"
+   ],
+   [
+    "u365a9c469c1e"
+   ],
+   [
+    "u36ddec9143af"
+   ],
+   [
+    "u42a9307eb4c9"
+   ],
+   [
+    "u46a808c25b82"
+   ],
+   [
+    "u480fdf2cd15b"
+   ],
+   [
+    "u48cc713e1cd8"
+   ],
+   [
+    "u4aee0e9bb049"
+   ],
+   [
+    "u4c978fdc5993"
+   ],
+   [
+    "u537bb8d0c0d5"
+   ],
+   [
+    "u54f04d18526c"
+   ],
+   [
+    "u55d1f06293de"
+   ],
+   [
+    "u563fa58e941a"
+   ],
+   [
+    "u57a852a2fd53"
+   ],
+   [
+    "u57de4dfc404d"
+   ],
+   [
+    "u58ee63cd25e3"
+   ],
+   [
+    "u5cfa90a485d0"
+   ],
+   [
+    "u5eaa9bdba3f7"
+   ],
+   [
+    "u5f5e33c2abef"
+   ],
+   [
+    "u5f7d5a88f24e"
+   ],
+   [
+    "u632477bbbbe5"
+   ],
+   [
+    "u63e37a0d1d51"
+   ],
+   [
+    "u6656018ac96d"
+   ],
+   [
+    "u673ba6347781"
+   ],
+   [
+    "u68d7f29fde98"
+   ],
+   [
+    "u6bcc11531340"
+   ],
+   [
+    "u6c946599584b"
+   ],
+   [
+    "u6f05ad0430a6"
+   ],
+   [
+    "u6fa9f4d61986"
+   ],
+   [
+    "u739c341c0b7f"
+   ],
+   [
+    "u7585aac8d9f7"
+   ],
+   [
+    "u78002cffdaeb"
+   ],
+   [
+    "u7811cf896f87"
+   ],
+   [
+    "u7880d3e805fd"
+   ],
+   [
+    "u7a535573f325"
+   ],
+   [
+    "u7fdc79160cb2"
+   ],
+   [
+    "u83520c2013a7"
+   ],
+   [
+    "u86e101580235"
+   ],
+   [
+    "u9403705bbb2a"
+   ],
+   [
+    "u9ce0088235c2"
+   ],
+   [
+    "ua00849680d45"
+   ],
+   [
+    "ua3eda0f7e14a"
+   ],
+   [
+    "ua5171404e831"
+   ],
+   [
+    "ua7b49ee58fc7"
+   ],
+   [
+    "uaa9df5e76c60"
+   ],
+   [
+    "uab309281317f"
+   ],
+   [
+    "uacd033dc8649"
+   ],
+   [
+    "uae9d89ff1527"
+   ],
+   [
+    "ub34eaffb6d0e"
+   ],
+   [
+    "ub3789478d8c6"
+   ],
+   [
+    "ubeb6290f3e18"
+   ],
+   [
+    "uc161030d7db3"
+   ],
+   [
+    "uc29a431a4c2e"
+   ],
+   [
+    "uc479d5cbc3c5"
+   ],
+   [
+    "ucaa6f6af205d"
+   ],
+   [
+    "ucd4f476f4909"
+   ],
+   [
+    "ud27ac335ee1d"
+   ],
+   [
+    "ud61cf913a24a"
+   ],
+   [
+    "ud67720c91f2f"
+   ],
+   [
+    "ud6a2e9581b96"
+   ],
+   [
+    "ud755ff88bb29"
+   ],
+   [
+    "ud9fb037a9849"
+   ],
+   [
+    "udcb702973e3c"
+   ],
+   [
+    "ude5c1ab99308"
+   ],
+   [
+    "udffc9a9686e8"
+   ],
+   [
+    "ue2119aaa3240"
+   ],
+   [
+    "ue59807ef35b1"
+   ],
+   [
+    "ue63ba51ba84d"
+   ],
+   [
+    "ueee92cdccab1"
+   ],
+   [
+    "uf17ef484ef75"
+   ],
+   [
+    "uf69c38bbe7d0"
+   ],
+   [
+    "w2784"
+   ],
+   [
+    "w5245"
+   ],
+   [
+    "w5665"
+   ],
+   [
+    "w5922"
+   ],
+   [
+    "w6239"
+   ],
+   [
+    "w6259"
+   ],
+   [
+    "w6260"
+   ],
+   [
+    "w6784"
+   ],
+   [
+    "w6863"
+   ],
+   [
+    "w6945"
+   ],
+   [
+    "w6946"
+   ],
+   [
+    "w6974"
+   ]
   ]
  },
  "pairs": {
   "old pairs": 37115,
-  "new pairs": 43394,
+  "new pairs": 43820,
   "lost": {
-   "no figment": 28,
-   "a source names both works but no figment: now a Question": 29,
-   "unexplained": 3,
+   "no figment": 29,
+   "unexplained": 15,
+   "read as stating no lineage": 2,
+   "read as not there": 6,
+   "a source names both works but no figment: now a Question": 19,
+   "not recorded | read as stating no lineage": 2,
    "the same work at both ends": 3,
+   "home read as wrong, and not there": 2,
    "remake with no direction or year order": 2,
-   "not recorded": 4,
+   "not recorded": 7,
    "read as not recorded": 1,
    "a source names both works but no figment: now a Question | no figment": 1
   },
   "gained": {
-   "share a figment the old table did not pair": 127,
-   "share a universe only": 6223
+   "share a figment the old table did not pair": 694,
+   "share a universe only": 6100
   },
   "unexplained lost": [
+   [
+    "urn:westphall:work:ucd4f476f4909",
+    "urn:westphall:work:w2246"
+   ],
+   [
+    "urn:westphall:work:u480fdf2cd15b",
+    "urn:westphall:work:w3579"
+   ],
    [
     "urn:westphall:work:w2843",
     "urn:westphall:work:w5223"
@@ -3449,8 +3689,48 @@
     "urn:westphall:work:w5223"
    ],
    [
+    "urn:westphall:work:u5eaa9bdba3f7",
+    "urn:westphall:work:w2280"
+   ],
+   [
     "urn:westphall:work:w3066",
     "urn:westphall:work:w5223"
+   ],
+   [
+    "urn:westphall:work:w2764",
+    "urn:westphall:work:w3194"
+   ],
+   [
+    "urn:westphall:work:w2764",
+    "urn:westphall:work:w5100"
+   ],
+   [
+    "urn:westphall:work:u78002cffdaeb",
+    "urn:westphall:work:w2257"
+   ],
+   [
+    "urn:westphall:work:w5330",
+    "urn:westphall:work:w6784"
+   ],
+   [
+    "urn:westphall:work:uab309281317f",
+    "urn:westphall:work:w2156"
+   ],
+   [
+    "urn:westphall:work:u48cc713e1cd8",
+    "urn:westphall:work:w2792"
+   ],
+   [
+    "urn:westphall:work:u57de4dfc404d",
+    "urn:westphall:work:w2917"
+   ],
+   [
+    "urn:westphall:work:u0a8b5472ea0c",
+    "urn:westphall:work:w4165"
+   ],
+   [
+    "urn:westphall:work:u7811cf896f87",
+    "urn:westphall:work:w4046"
    ]
   ]
  }
