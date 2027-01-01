@@ -1,4 +1,4 @@
-# Tommy Westphall universe: crossover graph (westphall-1ed0b41)
+# Tommy Westphall universe: crossover graph (westphall-b6c1266)
 
 **Status: request for comments.** A second public draft, on a new model, open to challenge. Does it serve your purposes? See [Request for comments](#request-for-comments).
 
@@ -31,6 +31,51 @@ The shape at its centre is a stepping stone. A **figment** (a character, place, 
 
 ```text
 (:Work)-[:HAS_PART]->(:Episode)-[:CONTAINS]->(:Occurrence)-[:PRESENTS]->(:Figment)<-[:ORIGINATES]-(:Work)
+```
+
+The whole model, drawn from `model.arrows.json` (the labels under each name are the kinds it can be):
+
+```mermaid
+---
+config:
+  flowchart:
+    wrappingWidth: 400
+---
+flowchart TB
+    Work["<b>Work</b><br/><small>Film · TVFilm · ShortFilm</small><br/><small>DirectToVideo · Series · Miniseries</small><br/><small>WebSeries · TVSpecial · UnsoldPilot</small><br/><small>Literature · Comic · Collection</small>"]
+    Episode["<b>Episode</b>"]
+    Figment["<b>Figment</b><br/><small>Character · Person · Place</small><br/><small>Organization · Brand · Object</small><br/><small>ConceptDesign · Event · Concept</small><br/><small>Universe · Nonfiction</small>"]
+    Occurrence["<b>Occurrence</b><br/><small>Appearance · Mention · Prop</small><br/><small>Footage · Performance · Adaptation</small><br/><small>Carried</small>"]
+    Claim["<b>Claim</b><br/><small>Review</small>"]
+    Source["<b>Source</b>"]
+    Step["<b>Step</b>"]
+    Release["<b>Release</b>"]
+    Question["<b>Question</b>"]
+    Work -- HAS_PART --> Episode
+    Work -- ORIGINATES --> Figment
+    Work -- CONTAINS --> Occurrence
+    Episode -- CONTAINS --> Occurrence
+    Figment -- MEMBER_OF --> Figment
+    Occurrence -- PRESENTS --> Figment
+    Claim -- ASSERTS --> Occurrence
+    Claim -- CONTESTS --> Claim
+    Claim -- FROM --> Source
+    Claim -- MADE_BY --> Step
+    Claim -- ANSWERS · RAISES --> Question
+    Step -- RECORDED_IN --> Release
+    Question -- RAISED_ON --> Work
+    Question -- RAISED_ON --> Figment
+    Question -- RAISED_ON --> Occurrence
+    classDef k0 fill:#2B6CB0,stroke:#2B6CB0,color:#ffffff
+    class Work,Episode k0
+    classDef k1 fill:#2F855A,stroke:#2F855A,color:#ffffff
+    class Figment k1
+    classDef k2 fill:#68A57E,stroke:#68A57E,color:#ffffff
+    class Occurrence k2
+    classDef k3 fill:#975A16,stroke:#975A16,color:#ffffff
+    class Claim,Source,Step,Release k3
+    classDef k4 fill:#4A5568,stroke:#4A5568,color:#ffffff
+    class Question k4
 ```
 
 ### Seeing the model in arrows.app
@@ -98,7 +143,7 @@ This repository holds the data only, one commit and tag per release; the tag is 
 
 ```sh
 git submodule add https://github.com/jordyarms/tommy-westphall-universe.git data/westphall
-git -C data/westphall checkout westphall-1ed0b41
+git -C data/westphall checkout westphall-b6c1266
 ```
 
 `nodes/` holds one UTF-8 CSV per kind of node and `edges/` one per kind of relationship, in the bulk-import form graph databases share: a node's `urn:ID` and stacked `:LABEL`s (joined with `;`), a relationship's `:START_ID` and `:END_ID`, and typed columns (`title:string`, `year:int`, `traits:string[]` with list items joined by `;`). To load them into [Relate](https://relatedb.ai):
@@ -134,12 +179,12 @@ relate query --database westphall.rl < conformance.cypher
 
 ## Downloads
 
-Attached to each [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-1ed0b41):
+Attached to each [GitHub release](https://github.com/jordyarms/tommy-westphall-universe/releases/tag/westphall-b6c1266):
 
-- [`westphall-1ed0b41.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-1ed0b41/westphall-1ed0b41.rl.gz) (2.0 MB), sha256 `5713c3fd2fa237452b3b0eb5612d9734f6da2cf3187f14a1ecbe3c68ee604383`
-- [`westphall-1ed0b41.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-1ed0b41/westphall-1ed0b41.sqlite.gz) (3.9 MB), sha256 `be60bdb7e8a29ea66c4c6f94216dc9e377379c1bf980a78c3b967c7bd20c7fea`
+- [`westphall-b6c1266.rl.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-b6c1266/westphall-b6c1266.rl.gz) (2.0 MB), sha256 `6e19f371440aab892778fcc0f735e9c217bf0bd882b9dd82abd62d32b2dd4607`
+- [`westphall-b6c1266.sqlite.gz`](https://github.com/jordyarms/tommy-westphall-universe/releases/download/westphall-b6c1266/westphall-b6c1266.sqlite.gz) (3.9 MB), sha256 `4c440901146e7e896533986e5d827d367f79ea1bab03ac47a986be27eb9190d9`
 
-The Relate file is the graph, ready for openCypher queries: `gunzip` it and run `relate query "MATCH (w:Work) RETURN count(w)" -d westphall-1ed0b41.rl`. The SQLite file has one table per CSV file, with the same columns.
+The Relate file is the graph, ready for openCypher queries: `gunzip` it and run `relate query "MATCH (w:Work) RETURN count(w)" -d westphall-b6c1266.rl`. The SQLite file has one table per CSV file, with the same columns.
 
 ## Filtering
 

@@ -56,8 +56,8 @@
     {
       "id": "n0",
       "position": {
-        "x": 2652.1080805811757,
-        "y": 1399.6204895708752
+        "x": 3235.3285882255886,
+        "y": 1314.026205675509
       },
       "caption": "",
       "labels": [
@@ -89,14 +89,15 @@
       },
       "style": {
         "node-color": "#2B6CB0",
-        "border-color": "#2B6CB0"
+        "border-color": "#2B6CB0",
+        "outside-position": "right"
       }
     },
     {
       "id": "n1",
       "position": {
-        "x": 2387.3478434919325,
-        "y": 1246.7610954166914
+        "x": 2079.519513079935,
+        "y": 1739.4388126323418
       },
       "caption": "",
       "labels": [
@@ -113,14 +114,15 @@
       },
       "style": {
         "node-color": "#2B6CB0",
-        "border-color": "#2B6CB0"
+        "border-color": "#2B6CB0",
+        "outside-position": "right"
       }
     },
     {
       "id": "n2",
       "position": {
-        "x": 2387.3478434919275,
-        "y": 1552.4798837250619
+        "x": 2079.519513079935,
+        "y": 888.6135987186758
       },
       "caption": "",
       "labels": [
@@ -147,14 +149,15 @@
       },
       "style": {
         "node-color": "#2F855A",
-        "border-color": "#2F855A"
+        "border-color": "#2F855A",
+        "outside-position": "right"
       }
     },
     {
       "id": "n3",
       "position": {
-        "x": 2122.5876064026793,
-        "y": 1399.6204895708754
+        "x": 975.0020658177887,
+        "y": 1356.7517815009417
       },
       "caption": "",
       "labels": [
@@ -177,14 +180,15 @@
       },
       "style": {
         "node-color": "#68A57E",
-        "border-color": "#68A57E"
+        "border-color": "#68A57E",
+        "outside-position": "left"
       }
     },
     {
       "id": "n4",
       "position": {
-        "x": 2122.5876064026793,
-        "y": 942.5876064026792
+        "x": 948.0690217620133,
+        "y": -283.5402717571283
       },
       "caption": "",
       "labels": [
@@ -204,14 +208,15 @@
       },
       "style": {
         "node-color": "#975A16",
-        "border-color": "#975A16"
+        "border-color": "#975A16",
+        "outside-position": "top-right"
       }
     },
     {
       "id": "n5",
       "position": {
-        "x": 2122.5876064026793,
-        "y": 719.0196657174447
+        "x": 1386.589315045729,
+        "y": -962.9642739745066
       },
       "caption": "",
       "labels": [
@@ -229,14 +234,15 @@
       },
       "style": {
         "node-color": "#975A16",
-        "border-color": "#975A16"
+        "border-color": "#975A16",
+        "outside-position": "right"
       }
     },
     {
       "id": "n6",
       "position": {
-        "x": 1784.7924941564993,
-        "y": 942.5876064026792
+        "x": 367.13312369813843,
+        "y": -962.9642739745066
       },
       "caption": "",
       "labels": [
@@ -256,14 +262,15 @@
       },
       "style": {
         "node-color": "#975A16",
-        "border-color": "#975A16"
+        "border-color": "#975A16",
+        "outside-position": "right"
       }
     },
     {
       "id": "n7",
       "position": {
-        "x": 1494.5775800211175,
-        "y": 942.5876064026792
+        "x": 367.13312369813843,
+        "y": -1380.3425380663973
       },
       "caption": "",
       "labels": [
@@ -280,14 +287,15 @@
       },
       "style": {
         "node-color": "#975A16",
-        "border-color": "#975A16"
+        "border-color": "#975A16",
+        "outside-position": "right"
       }
     },
     {
       "id": "n8",
       "position": {
-        "x": 2820.539390194831,
-        "y": 1568.0517991845304
+        "x": 2082.3488011693303,
+        "y": 128.31811070523204
       },
       "caption": "",
       "labels": [
@@ -304,7 +312,8 @@
       },
       "style": {
         "node-color": "#4A5568",
-        "border-color": "#4A5568"
+        "border-color": "#4A5568",
+        "outside-position": "right"
       }
     }
   ],
@@ -334,10 +343,12 @@
         "as_written": "string | the episode as the claim writes it",
         "match": "string | how it was matched: auto, read, parts (a story in several episodes) or found (the claim named none)"
       },
-      "style": {}
+      "style": {
+        "detail-orientation": "horizontal"
+      }
     },
     {
-      "id": "n4",
+      "id": "n3",
       "fromId": "n0",
       "toId": "n1",
       "type": "HAS_PART",
@@ -345,7 +356,7 @@
       "style": {}
     },
     {
-      "id": "n6",
+      "id": "n4",
       "fromId": "n4",
       "toId": "n3",
       "type": "ASSERTS",
@@ -357,10 +368,12 @@
         "field": "string | for a review that corrects: the property corrected",
         "value": "string | the corrected value"
       },
-      "style": {}
+      "style": {
+        "detail-orientation": "horizontal"
+      }
     },
     {
-      "id": "n7",
+      "id": "n5",
       "fromId": "n4",
       "toId": "n5",
       "type": "FROM",
@@ -368,17 +381,19 @@
       "style": {}
     },
     {
-      "id": "n8",
+      "id": "n6",
       "fromId": "n4",
       "toId": "n6",
       "type": "MADE_BY",
       "properties": {
         "stage": "string | extraction (taking the statement from the text) or reading (what it asserts)"
       },
-      "style": {}
+      "style": {
+        "detail-orientation": "horizontal"
+      }
     },
     {
-      "id": "n9",
+      "id": "n7",
       "fromId": "n6",
       "toId": "n7",
       "type": "RECORDED_IN",
@@ -386,7 +401,7 @@
       "style": {}
     },
     {
-      "id": "r3",
+      "id": "n8",
       "fromId": "n0",
       "toId": "n3",
       "type": "CONTAINS",
@@ -394,17 +409,19 @@
       "style": {}
     },
     {
-      "id": "r0",
+      "id": "n9",
       "fromId": "n4",
       "toId": "n4",
       "type": "CONTESTS",
       "properties": {
         "why": "string | what it disputes: a bad reading, a wrong episode, …"
       },
-      "style": {}
+      "style": {
+        "detail-orientation": "horizontal"
+      }
     },
     {
-      "id": "r1",
+      "id": "n10",
       "fromId": "n4",
       "toId": "n8",
       "type": "ANSWERS",
@@ -412,7 +429,7 @@
       "style": {}
     },
     {
-      "id": "r2",
+      "id": "n11",
       "fromId": "n8",
       "toId": "n0",
       "type": "RAISED_ON",
@@ -420,7 +437,7 @@
       "style": {}
     },
     {
-      "id": "r4",
+      "id": "n12",
       "fromId": "n8",
       "toId": "n3",
       "type": "RAISED_ON",
@@ -428,7 +445,7 @@
       "style": {}
     },
     {
-      "id": "r5",
+      "id": "n13",
       "fromId": "n8",
       "toId": "n2",
       "type": "RAISED_ON",
@@ -436,7 +453,7 @@
       "style": {}
     },
     {
-      "id": "r10",
+      "id": "n14",
       "fromId": "n4",
       "toId": "n8",
       "type": "RAISES",
@@ -444,7 +461,7 @@
       "style": {}
     },
     {
-      "id": "r11",
+      "id": "n15",
       "fromId": "n2",
       "toId": "n2",
       "type": "MEMBER_OF",

@@ -952,8 +952,8 @@
    "rows": [],
    "truncated": false
   },
-  "elapsed_ms": 261,
-  "peak_rss_bytes": 34865152
+  "elapsed_ms": 317,
+  "peak_rss_bytes": 35241984
  },
  "lists": {
   "dropped wikidata matches": [

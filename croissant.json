@@ -56,7 +56,7 @@
   },
   "description": "compiler: the data comes from the sources in isBasedOn, credited claim by claim"
  },
- "citeAs": "Jordan Armstrong (The Administration of Wonder), compiler, Tommy Westphall universe crossover graph, release westphall-1ed0b41. Compiled from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb ids for links back to IMDb.",
+ "citeAs": "Jordan Armstrong (The Administration of Wonder), compiler, Tommy Westphall universe crossover graph, release westphall-b6c1266. Compiled from the Tommy Westphall Universe wiki (Fandom contributors, CC BY-SA 3.0), the Gow and Crowe crossover lists (Keith Gow and Ash Crowe), Wikidata (CC0) and TVmaze (CC BY-SA 4.0), with IMDb ids for links back to IMDb.",
  "isBasedOn": [
   {
    "@type": "CreativeWork",
@@ -108,13 +108,13 @@
    "url": "https://www.wikidata.org"
   }
  ],
- "name": "westphall-1ed0b41",
- "version": "westphall-1ed0b41",
+ "name": "westphall-b6c1266",
+ "version": "westphall-b6c1266",
  "description": "The Tommy Westphall universe as a graph: films and television works, the figments (characters, places, brands, universes...) that turn up in more than one, each occurrence, and the claims that say so, with their sources and the steps that made them.",
  "dateCreated": "2026-12-30T19:51:42Z",
  "isLiveDataset": false,
  "prov:wasGeneratedBy": {
-  "@id": "urn:westphall:westphall-1ed0b41:act/package4"
+  "@id": "urn:westphall:westphall-b6c1266:act/package4"
  },
  "distribution": [
   {
@@ -202,7 +202,7 @@
    "@id": "edges/recorded_in.csv",
    "name": "edges/recorded_in.csv",
    "contentUrl": "edges/recorded_in.csv",
-   "sha256": "65307795be409d8624a8f7694510461a219de353f68c374120922558d4cbcd49",
+   "sha256": "0834816d04885d2f5ce4081f7461c293a23fe57100986f9dc2d2109267b46b9e",
    "encodingFormat": "text/csv"
   },
   {
@@ -250,7 +250,7 @@
    "@id": "nodes/release.csv",
    "name": "nodes/release.csv",
    "contentUrl": "nodes/release.csv",
-   "sha256": "385cba7c9340afa387a94f92e313477927402363b6dabe84c1bf2190c7bdaca0",
+   "sha256": "cae3ce4424b227997951dc3a4acf0454dfa0696bd55ac5682a327437c465abef",
    "encodingFormat": "text/csv"
   },
   {

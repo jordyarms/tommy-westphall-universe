@@ -1,6 +1,6 @@
 {
- "name": "westphall-1ed0b41",
- "commit": "1ed0b41",
+ "name": "westphall-b6c1266",
+ "commit": "b6c1266",
  "model": "draft 4.5",
  "source_release": "westphall-5d27e8d",
  "licence": "CC BY-SA 4.0",
@@ -47,7 +47,7 @@
   },
   "edges/recorded_in.csv": {
    "rows": 33,
-   "sha256": "65307795be409d8624a8f7694510461a219de353f68c374120922558d4cbcd49"
+   "sha256": "0834816d04885d2f5ce4081f7461c293a23fe57100986f9dc2d2109267b46b9e"
   },
   "nodes/claim.csv": {
    "rows": 11244,
@@ -71,7 +71,7 @@
   },
   "nodes/release.csv": {
    "rows": 1,
-   "sha256": "385cba7c9340afa387a94f92e313477927402363b6dabe84c1bf2190c7bdaca0"
+   "sha256": "cae3ce4424b227997951dc3a4acf0454dfa0696bd55ac5682a327437c465abef"
   },
   "nodes/source.csv": {
    "rows": 7,
@@ -86,10 +86,10 @@
    "sha256": "8c77faa7ee2932e7ef56e0c836b511365f6ccee17e16f59b6d25b9c43af9b1b8"
   },
   "model.arrows.json": {
-   "sha256": "18772bc174d30d85f4f895ea4d39abdabc285d0be7b7b63ea98d87b45cb92be4"
+   "sha256": "e13b21b4653b869fdcec30d5fa4e274b3463a3f601dec114fb7b528d667a418f"
   },
   "README.md": {
-   "sha256": "038b46543309bcc0f1b1915614684daf34a68078729720e4eb5dfd96a5d95b8f"
+   "sha256": "efc5efcb260b40999b9b6662fd675933e469216035db5ec0b25dafc22016bc46"
   },
   "METHOD.md": {
    "sha256": "7a3848c400173189819ff56d0906a77ac709a719c7ba3ac2995518d3d54ef3d7"
@@ -98,13 +98,13 @@
    "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
   },
   "NOTICE": {
-   "sha256": "d4b1a299d7b309532d398e3246914888852823bbb775295341e085a99d1e39ed"
+   "sha256": "d9f756e2e72eb06fcee10b9f2ff1d233d60c375b2f7704ed70c2d6f1462914e9"
   },
   "prov.jsonld": {
-   "sha256": "fd1cb8894be141129d9189f93657713afc864abefd4d4a9dcad179ee77fe5b38"
+   "sha256": "2f9dd4470aaed65dd95c9ddc19c0fc1033e535b6b6d513923dd3f79326632c41"
   },
   "croissant.json": {
-   "sha256": "901617e1cd3c88b9cfef73f13c4b7a456153d9d6abce608381b4ed17f516af55"
+   "sha256": "9a631a5e13f4a9adebe98d00399ed2047e50c773bc5951acf549755d241e9872"
   },
   "ontology.json": {
    "sha256": "f94845d54f226dcd8ee38c41f623a876f87523bd0424954a7889a7cee78d57de"
@@ -113,17 +113,17 @@
    "sha256": "b91787c634a7b2b0318572746d38b3a72edab8846a95bb63ce709a449efc76c1"
   },
   "report.json": {
-   "sha256": "e87771303a1a715205110e8f46d6c198775cc1337ae40ba6c949329d93c83bb5"
+   "sha256": "adb63d3ee98dc4e3616b3864fdb7cd4dfa229dfb9bc0c6e1bb2757732395a378"
   }
  },
  "downloads": {
-  "westphall-1ed0b41.rl.gz": {
-   "bytes": 1977634,
-   "sha256": "5713c3fd2fa237452b3b0eb5612d9734f6da2cf3187f14a1ecbe3c68ee604383"
+  "westphall-b6c1266.rl.gz": {
+   "bytes": 1977644,
+   "sha256": "6e19f371440aab892778fcc0f735e9c217bf0bd882b9dd82abd62d32b2dd4607"
   },
-  "westphall-1ed0b41.sqlite.gz": {
-   "bytes": 3936301,
-   "sha256": "be60bdb7e8a29ea66c4c6f94216dc9e377379c1bf980a78c3b967c7bd20c7fea"
+  "westphall-b6c1266.sqlite.gz": {
+   "bytes": 3936306,
+   "sha256": "4c440901146e7e896533986e5d827d367f79ea1bab03ac47a986be27eb9190d9"
   }
  }
 }

@@ -4,7 +4,7 @@
   "xsd": "http://www.w3.org/2001/XMLSchema#",
   "schema": "https://schema.org/",
   "dct": "http://purl.org/dc/terms/",
-  "wp": "urn:westphall:westphall-1ed0b41:",
+  "wp": "urn:westphall:westphall-b6c1266:",
   "sha256": "wp:sha256",
   "rows": "wp:rows",
   "commit": "wp:commit",
@@ -1273,7 +1273,7 @@
     }
    ],
    "dct:description": "converted the source release to model 4 (tools/convert4.py)",
-   "commit": "1ed0b41",
+   "commit": "b6c1266",
    "code_sha256": "1428aec950af26cd472b959c920d02ed1405c507eb55db2a53337eb21372b0c1",
    "source_release": "westphall-5d27e8d",
    "source_namespace": "urn:westphall:westphall-5d27e8d:"
@@ -1287,7 +1287,7 @@
    "dct:description": "read the claim text of each figment the extraction left without a kind and gave it a label, or left it unsettled with a question (model/readings4/figments.csv)",
    "rows": 557,
    "results_sha256": "98ccfe79d791f2e2ed33a3e519d8966de5a8844feb93ee96686c3863fab0bc77",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:act/figment-homes",
@@ -1299,7 +1299,7 @@
    "rows": 599,
    "results_sha256": "ab759a8ea752d25b16148a15f6ae6821871db7055bd19149526c1474447cc954",
    "merges_sha256": "5a8932a34be75cbebfe769159a37a8fe848812bd285c2e48d2c2d22a8397e2d3",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:act/episode-readings",
@@ -1310,7 +1310,7 @@
    "dct:description": "read the episodes the extraction named by a placeholder: those naming no one episode leave their occurrences in the work; those the source names by place became that episode, with title, season, number and air date from TVmaze (CC BY-SA 4.0) (model/readings4/episodes.csv)",
    "rows": 77,
    "results_sha256": "0889b3027234c4e75e859a905ac45cd2947c8a94e2fba986916619ce9e02947c",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:act/lineage-readings",
@@ -1321,7 +1321,7 @@
    "dct:description": "read each pair of works whose lineage rests only on Wikidata's follows or followed by: one carries on the other, or only the order of release or broadcast, which raises a question (model/readings4/wikidata-lineage.csv)",
    "rows": 87,
    "results_sha256": "122362abf0c8f0570c4ceb785d91824d80fb5e2b8c48aa42f8f4e009a416d19d",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:act/splits",
@@ -1332,7 +1332,7 @@
    "dct:description": "split a group figment whose quote names its characters into those characters (model/readings4/splits.csv)",
    "rows": 30,
    "results_sha256": "908d7f3a05f15092d7f65889977c7410765d90a7061194a7b2b99cccdaae5b34",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:act/members",
@@ -1343,7 +1343,7 @@
    "dct:description": "read which figments belong to a group figment (MEMBER_OF) (model/readings4/members.csv)",
    "rows": 28,
    "results_sha256": "8c25491c94649df14e8f67a77243edcb5c2bf770a5f5ce73cfb44a43dbda18c6",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:act/figment-urns",
@@ -1354,7 +1354,7 @@
    "dct:description": "entity resolution: a figment's Wikidata id where Wikidata ties an item of the same name and a fitting class to one of the figment's own works; only the id is taken (tools/figment_urns4.py)",
    "rows": 554,
    "results_sha256": "7351cdb934755bb2cbfafc94ede737c420f274e378cc60c3297ba5570d3ce068",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:act/package4",
@@ -1366,7 +1366,7 @@
     "@id": "wp:act/convert4"
    },
    "dct:description": "this package (tools/package4.py)",
-   "commit": "1ed0b41"
+   "commit": "b6c1266"
   },
   {
    "@id": "wp:file/edges/asserts.csv",
@@ -1707,7 +1707,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "65307795be409d8624a8f7694510461a219de353f68c374120922558d4cbcd49"
+   "sha256": "0834816d04885d2f5ce4081f7461c293a23fe57100986f9dc2d2109267b46b9e"
   },
   {
    "@id": "wp:file/nodes/claim.csv",
@@ -1893,7 +1893,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "385cba7c9340afa387a94f92e313477927402363b6dabe84c1bf2190c7bdaca0"
+   "sha256": "cae3ce4424b227997951dc3a4acf0454dfa0696bd55ac5682a327437c465abef"
   },
   {
    "@id": "wp:file/nodes/source.csv",
@@ -2017,7 +2017,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "18772bc174d30d85f4f895ea4d39abdabc285d0be7b7b63ea98d87b45cb92be4"
+   "sha256": "e13b21b4653b869fdcec30d5fa4e274b3463a3f601dec114fb7b528d667a418f"
   },
   {
    "@id": "wp:file/README.md",
@@ -2048,7 +2048,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "038b46543309bcc0f1b1915614684daf34a68078729720e4eb5dfd96a5d95b8f"
+   "sha256": "efc5efcb260b40999b9b6662fd675933e469216035db5ec0b25dafc22016bc46"
   },
   {
    "@id": "wp:file/METHOD.md",
@@ -2110,7 +2110,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "d4b1a299d7b309532d398e3246914888852823bbb775295341e085a99d1e39ed"
+   "sha256": "d9f756e2e72eb06fcee10b9f2ff1d233d60c375b2f7704ed70c2d6f1462914e9"
   },
   {
    "@id": "wp:file/report.json",
@@ -2141,7 +2141,7 @@
      "@id": "wp:source/wikidata"
     }
    ],
-   "sha256": "e87771303a1a715205110e8f46d6c198775cc1337ae40ba6c949329d93c83bb5"
+   "sha256": "adb63d3ee98dc4e3616b3864fdb7cd4dfa229dfb9bc0c6e1bb2757732395a378"
   }
  ]
 }
